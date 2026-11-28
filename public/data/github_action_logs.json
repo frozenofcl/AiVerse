@@ -1,5 +1,48 @@
 [
   {
+    "id": "action_1795901375713_z1ybk",
+    "created_at": "2026-11-28T21:29:35.713Z",
+    "timestamp": "2026-11-28T21:29:35.713Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 538 entries audited, 3 new asset(s) queued",
+    "details": "Ingested 3 asset(s): Qwen3.5 4B, Ricursive: Ripple 65B Preview, GigaChat4-708B-A41B. Checked health for 25 links (3 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 57411ms.",
+    "metadata": {
+      "totalCatalogEntries": 538,
+      "newlyIngestedCount": 3,
+      "newlyIngested": [
+        {
+          "name": "Qwen3.5 4B",
+          "type": "Model",
+          "org": "Alibaba (Qwen)"
+        },
+        {
+          "name": "Ricursive: Ripple 65B Preview",
+          "type": "Model",
+          "org": "Ricursive AI"
+        },
+        {
+          "name": "GigaChat4-708B-A41B",
+          "type": "Model",
+          "org": "ai-sage"
+        }
+      ],
+      "brokenLinks": 3,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 57411,
+      "runId": "46191758754",
+      "runNumber": "161",
+      "sha": "d258849",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1795873760216_4p6hk",
     "created_at": "2026-11-28T13:49:20.216Z",
     "timestamp": "2026-11-28T13:49:20.216Z",

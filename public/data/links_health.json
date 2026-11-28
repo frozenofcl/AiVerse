@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-11-28T13:48:35.429Z",
+  "timestamp": "2026-11-28T21:28:39.981Z",
   "checked": 25,
   "healthy": 22,
   "broken": 3,
   "issues": [
     {
-      "name": "DeepSeek Chat",
-      "url": "https://chat.deepseek.com",
+      "name": "Lovable.dev",
+      "url": "https://lovable.dev",
       "status": 403
     },
     {
-      "name": "Meta AI",
-      "url": "https://www.meta.ai",
+      "name": "Leonardo.ai",
+      "url": "https://leonardo.ai",
       "status": 403
     },
     {
-      "name": "LMSYS Chatbot Arena Conversations",
-      "url": "https://chat.lmsys.org",
-      "status": "Network Error"
+      "name": "ERNIE Bot",
+      "url": "https://yiyan.baidu.com",
+      "status": 404
     }
   ]
 }

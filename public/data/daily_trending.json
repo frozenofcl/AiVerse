@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T13:48:35.201Z",
+  "timestamp": "2026-11-28T21:28:39.775Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 6536,
+      "likes": 6597,
       "downloads": 177012,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
@@ -67,7 +67,7 @@
     {
       "id": "SulphurAI/Sulphur-3",
       "author": "SulphurAI",
-      "likes": 1403,
+      "likes": 1448,
       "downloads": 759937,
       "pipeline_tag": "open-weights",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
@@ -76,7 +76,7 @@
     {
       "id": "inworld/voice-isolator",
       "author": "Inworld AI",
-      "likes": 1021,
+      "likes": 1053,
       "downloads": 22810,
       "pipeline_tag": "audio-to-audio",
       "url": "https://huggingface.co/inworld/voice-isolator",
@@ -85,7 +85,7 @@
     {
       "id": "Lightricks/LTX-2.5",
       "author": "Lightricks",
-      "likes": 13781,
+      "likes": 13836,
       "downloads": 3088512,
       "pipeline_tag": "image-to-video",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
@@ -112,7 +112,7 @@
     {
       "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
       "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic conten...",
-      "upvotes": 2,
+      "upvotes": 3,
       "arxiv_id": "2611.30723",
       "url": "https://huggingface.co/papers/2611.30723",
       "githubRepo": null
@@ -128,7 +128,7 @@
     {
       "title": "Revisiting LLMs as Context Engineers",
       "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing ...",
-      "upvotes": 5,
+      "upvotes": 6,
       "arxiv_id": "2611.30494",
       "url": "https://huggingface.co/papers/2611.30494",
       "githubRepo": "https://github.com/costa-nus/LCEBench"

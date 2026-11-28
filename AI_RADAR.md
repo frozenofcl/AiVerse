@@ -2,7 +2,7 @@
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Sat, 28 Nov 2026 13:49:20 GMT`*
+*Last Synchronized: `Sat, 28 Nov 2026 21:29:35 GMT`*
 
 ---
 
@@ -10,26 +10,26 @@
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **G9v3-3B** (`Model` • *AI9Stars*)
-> Frontier Research model by AI9Stars benchmarked on Artificial Analysis and a verified 131k Context window.
-
-- 🏷️ **Domain & License**: `Research` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Context Window: 131k Context, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/g9v3-3b](https://artificialanalysis.ai/models/g9v3-3b)
-
-### **Gemini Omni 1.1 Flash** (`Model` • *Google DeepMind*)
-> Gemini Omni 1.1 Flash is Google's native multimodal video generation and editing model, the generally available successor to Gemini Omni Flash Preview.
-
-- 🏷️ **Domain & License**: `Multimodal` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 131k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/google/gemini-omni-1.1-flash](https://openrouter.ai/google/gemini-omni-1.1-flash)
-
-### **Sulphur-3** (`Model` • *SulphurAI*)
-> Open-weights NLP model developed by SulphurAI.
+### **Qwen3.5 4B** (`Model` • *Alibaba (Qwen)*)
+> Frontier NLP model by Alibaba (Qwen) benchmarked on Artificial Analysis and a verified 262k Context window.
 
 - 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 1,403, Downloads: 759,937`
-- 🔗 **Resource Link**: [https://huggingface.co/SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3)
+- ⚡ **Metrics**: `Context Window: 262k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/qwen3-5-4b](https://artificialanalysis.ai/models/qwen3-5-4b)
+
+### **Ricursive: Ripple 65B Preview** (`Model` • *Ricursive AI*)
+> Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.
+
+- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/ricursiveai/ripple-65b-preview](https://openrouter.ai/ricursiveai/ripple-65b-preview)
+
+### **GigaChat4-708B-A41B** (`Model` • *ai-sage*)
+> Open-weights NLP model developed by ai-sage (708B params).
+
+- 🏷️ **Domain & License**: `NLP` • `MIT` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 145, Downloads: 644`
+- 🔗 **Resource Link**: [https://huggingface.co/ai-sage/GigaChat4-708B-A41B](https://huggingface.co/ai-sage/GigaChat4-708B-A41B)
 
 ---
 
@@ -54,10 +54,10 @@
 | **LingSante 3.1 Air VL** | `OpenRouter` | InclusionAI (Cloud Model API) | ❤️ 120 · 📥 131,072 | [View](https://openrouter.ai/inclusionai/lingsante-3.1-air-vl) |
 | **Solar Mini 4.5 (Preview)** | `OpenRouter` | Upstage (Cloud Model API) | ❤️ 120 · 📥 524,288 | [View](https://openrouter.ai/upstage/solar-mini-4-5) |
 | **MiMo-V2.6-Flash-MOPD** | `OpenRouter` | Xiaomi (MiMo) (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd) |
-| **thinkingmachines/Inkling-2-Mini** | `Hugging Face` | Thinking Machines (image-text-to-text) | ❤️ 6,536 · 📥 177,012 | [View](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
-| **SulphurAI/Sulphur-3** | `Hugging Face` | SulphurAI (open-weights) | ❤️ 1,403 · 📥 759,937 | [View](https://huggingface.co/SulphurAI/Sulphur-3) |
-| **inworld/voice-isolator** | `Hugging Face` | Inworld AI (audio-to-audio) | ❤️ 1,021 · 📥 22,810 | [View](https://huggingface.co/inworld/voice-isolator) |
-| **Lightricks/LTX-2.5** | `Hugging Face` | Lightricks (image-to-video) | ❤️ 13,781 · 📥 3,088,512 | [View](https://huggingface.co/Lightricks/LTX-2.5) |
+| **thinkingmachines/Inkling-2-Mini** | `Hugging Face` | Thinking Machines (image-text-to-text) | ❤️ 6,597 · 📥 177,012 | [View](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| **SulphurAI/Sulphur-3** | `Hugging Face` | SulphurAI (open-weights) | ❤️ 1,448 · 📥 759,937 | [View](https://huggingface.co/SulphurAI/Sulphur-3) |
+| **inworld/voice-isolator** | `Hugging Face` | Inworld AI (audio-to-audio) | ❤️ 1,053 · 📥 22,810 | [View](https://huggingface.co/inworld/voice-isolator) |
+| **Lightricks/LTX-2.5** | `Hugging Face` | Lightricks (image-to-video) | ❤️ 13,836 · 📥 3,088,512 | [View](https://huggingface.co/Lightricks/LTX-2.5) |
 
 
 ---
@@ -69,9 +69,9 @@
 | :--- | :--- | :--- | :--- |
 | **LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing** | 👍 4 | LayoutRecall is a multi-round 3D layout-controlled image editor that preserves object appearance across edits by storing and retrieving latents in 3D box coordinate systems and conditioning a FLUX.2 editor with geometry-aligned memory. | [Read](https://huggingface.co/papers/2611.33885) |
 | **Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning** | 👍 2 | Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We i... | [Read](https://huggingface.co/papers/2611.30025) |
-| **BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models** | 👍 2 | Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic conten... | [Read](https://huggingface.co/papers/2611.30723) |
+| **BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models** | 👍 3 | Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic conten... | [Read](https://huggingface.co/papers/2611.30723) |
 | **Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries** | 👍 1 | Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contributi... | [Read](https://huggingface.co/papers/2611.27112) |
-| **Revisiting LLMs as Context Engineers** | 👍 5 | As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing ... | [Read](https://huggingface.co/papers/2611.30494) |
+| **Revisiting LLMs as Context Engineers** | 👍 6 | As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing ... | [Read](https://huggingface.co/papers/2611.30494) |
 
 
 ---
