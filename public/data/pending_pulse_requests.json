@@ -1,5 +1,87 @@
 [
   {
+    "name": "Ming-Image-0.2-Design",
+    "type": "Model",
+    "summary": "Open-weights Image Generation model developed by InclusionAI.",
+    "task": "Image Generation",
+    "license": "MIT",
+    "year": 2026,
+    "org": "InclusionAI",
+    "size": "Open Weights",
+    "architecture": "InclusionAI text to image architecture with open weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"inclusionAI/Ming-Image-0.2-Design\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"inclusionAI/Ming-Image-0.2-Design\")",
+    "benchmarks": "Hugging Face Likes: 246, Downloads: 923",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+    "citations": [
+      {
+        "text": "inclusionAI/Ming-Image-0.2-Design on Hugging Face",
+        "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+      }
+    ],
+    "description": "Open-weights Image Generation model developed by InclusionAI.",
+    "created_at": "2026-11-29T13:55:02.049Z"
+  },
+  {
+    "name": "Motif Technologies: Motif 3",
+    "type": "Model",
+    "summary": "Motif 3 is a Mixture-of-Experts language model from Motif Technologies, with 314B total and 13.2B active parameters.",
+    "task": "NLP",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "motif-technologies",
+    "size": "262k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 262k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"motif-technologies/motif-3\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 262k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/motif-technologies/motif-3",
+    "citations": [
+      {
+        "text": "Motif Technologies: Motif 3 on OpenRouter",
+        "url": "https://openrouter.ai/motif-technologies/motif-3"
+      }
+    ],
+    "description": "Motif 3 is a Mixture-of-Experts language model from Motif Technologies, with 314B total and 13.2B active parameters.",
+    "created_at": "2026-11-29T13:55:02.049Z"
+  },
+  {
+    "name": "Olmo 3 7B Think",
+    "type": "Model",
+    "summary": "Frontier Research model by Allen Institute for AI benchmarked on Artificial Analysis and a verified 66k Context window.",
+    "task": "Research",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "Allen Institute for AI",
+    "size": "66k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by Allen Institute for AI, featuring native 66k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/olmo-3-7b-think",
+    "benchmarks": "Context Window: 66k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/olmo-3-7b-think",
+    "citations": [
+      {
+        "text": "Olmo 3 7B Think on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/olmo-3-7b-think"
+      },
+      {
+        "text": "Olmo 3 7B Think Inference Providers",
+        "url": "https://artificialanalysis.ai/models/olmo-3-7b-think/providers"
+      }
+    ],
+    "description": "Frontier Research model by Allen Institute for AI benchmarked on Artificial Analysis and a verified 66k Context window.",
+    "created_at": "2026-11-29T13:55:02.049Z"
+  },
+  {
     "name": "TinyStories",
     "type": "Dataset",
     "summary": "Dataset containing synthetically generated (by GPT-3.5 and GPT-4) short stories that only use a small vocabulary. Described in the following paper: The models referred to in the paper were trained on TinyStories-train.txt (the file tinystories-valid.txt can be used for validation loss). These models can be found on Huggingface, at roneneldan/TinyStories-1M/3M/8M/28M/33M/1Layer-21M. Additional resources: tinystories_all_data.tar.gz - contains a superset of… See the full description on the dataset page:.",

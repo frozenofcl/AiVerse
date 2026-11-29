@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T02:45:21.627Z",
+  "timestamp": "2026-11-29T13:55:02.068Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,8 +58,8 @@
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 6618,
-      "downloads": 177012,
+      "likes": 6678,
+      "downloads": 211843,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "source": "Hugging Face"
@@ -67,8 +67,8 @@
     {
       "id": "SulphurAI/Sulphur-3",
       "author": "SulphurAI",
-      "likes": 1457,
-      "downloads": 759937,
+      "likes": 1482,
+      "downloads": 888085,
       "pipeline_tag": "open-weights",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "source": "Hugging Face"
@@ -76,8 +76,8 @@
     {
       "id": "inworld/voice-isolator",
       "author": "Inworld AI",
-      "likes": 1054,
-      "downloads": 22810,
+      "likes": 1059,
+      "downloads": 25148,
       "pipeline_tag": "audio-to-audio",
       "url": "https://huggingface.co/inworld/voice-isolator",
       "source": "Hugging Face"
@@ -85,8 +85,8 @@
     {
       "id": "Lightricks/LTX-2.5",
       "author": "Lightricks",
-      "likes": 13860,
-      "downloads": 3088512,
+      "likes": 13903,
+      "downloads": 3063511,
       "pipeline_tag": "image-to-video",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "source": "Hugging Face"
@@ -104,7 +104,7 @@
     {
       "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
       "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We i...",
-      "upvotes": 2,
+      "upvotes": 3,
       "arxiv_id": "2611.30025",
       "url": "https://huggingface.co/papers/2611.30025",
       "githubRepo": "https://github.com/yumakemore/DAWIN"
@@ -120,7 +120,7 @@
     {
       "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
       "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contributi...",
-      "upvotes": 1,
+      "upvotes": 2,
       "arxiv_id": "2611.27112",
       "url": "https://huggingface.co/papers/2611.27112",
       "githubRepo": null
@@ -128,7 +128,7 @@
     {
       "title": "Revisiting LLMs as Context Engineers",
       "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing ...",
-      "upvotes": 6,
+      "upvotes": 7,
       "arxiv_id": "2611.30494",
       "url": "https://huggingface.co/papers/2611.30494",
       "githubRepo": "https://github.com/costa-nus/LCEBench"

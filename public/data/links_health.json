@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-11-29T02:45:21.801Z",
+  "timestamp": "2026-11-29T13:55:02.305Z",
   "checked": 25,
   "healthy": 23,
   "broken": 2,
   "issues": [
     {
-      "name": "Quizlet AI",
-      "url": "https://quizlet.com/features/quizlet-ai",
+      "name": "Canva AI",
+      "url": "https://www.canva.com/ai-image-generator",
       "status": 403
     },
     {
-      "name": "Midjourney v6",
-      "url": "https://www.midjourney.com/",
-      "status": 403
+      "name": "ERNIE Bot",
+      "url": "https://yiyan.baidu.com",
+      "status": "Timeout"
     }
   ]
 }
