@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T21:28:39.767Z",
+  "timestamp": "2026-11-29T02:45:21.622Z",
   "totalEntries": 538,
   "popularEntries": 284,
   "totalUsers": 10,
@@ -81,27 +81,27 @@
     "CDLA-Permissive-2.0": 1
   },
   "toolOfTheDay": {
-    "name": "DeepSeek-V4.1-Flash-1017",
+    "name": "DeepSeek-Coder",
     "org": "DeepSeek AI",
     "type": "Model",
-    "task": "Multimodal",
-    "license": "MIT",
-    "year": 2026,
-    "size": "Open Weights",
-    "summary": "DeepSeek AI's frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 32, Briefcase Elo of 1570, and a massive 1M context window.",
-    "architecture": "DeepSeek image text to text architecture with community-tuned weights.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/DeepSeek-V4.1-Flash-1017\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"deepseek-ai/DeepSeek-V4.1-Flash-1017\")",
-    "benchmarks": "Intelligence Index: 32, Briefcase Elo: 1570, Accuracy: 40%, Non-Hallucination: 36%, FrontierCode: 28%, AutomationBench: 67%, TerminalBench 4: 34%, HLE Diamond: 25%, Speed: 175 tok/s, Context Window: 1M",
-    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "task": "AI Coding",
+    "license": "DeepSeek License",
+    "year": 2023,
+    "size": "1.3B to 33B params",
+    "summary": "DeepSeek's top-performing open-source code model series (1.3B–33B) that outperforms GPT-3.5 Turbo on many coding benchmarks.",
+    "architecture": "Transformer decoder trained on 2T tokens across 87 programming languages.",
+    "usage": "from transformers import AutoTokenizer, AutoModelForCausalLM\r\ntokenizer = AutoTokenizer.from_pretrained(\"deepseek-ai/deepseek-coder-33b-instruct\")\r\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/deepseek-coder-33b-instruct\")",
+    "benchmarks": "HumanEval: 79.3% (33B), outperforms GPT-3.5 Turbo",
+    "limitations": "License restricts certain commercial applications.",
+    "url": "https://github.com/deepseek-ai/DeepSeek-Coder",
     "citations": [
       {
-        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017 on Hugging Face"
+        "url": "https://arxiv.org/abs/2401.14196",
+        "text": "DeepSeek-Coder Paper"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "DeepSeek AI's frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 32, Briefcase Elo of 1570, and a massive 1M context window."
+    "description": "DeepSeek's top-performing open-source code model series (1.3B–33B) that outperforms GPT-3.5 Turbo on many coding benchmarks."
   }
 }

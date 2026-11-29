@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T21:28:39.775Z",
+  "timestamp": "2026-11-29T02:45:21.627Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 6597,
+      "likes": 6618,
       "downloads": 177012,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
@@ -67,7 +67,7 @@
     {
       "id": "SulphurAI/Sulphur-3",
       "author": "SulphurAI",
-      "likes": 1448,
+      "likes": 1457,
       "downloads": 759937,
       "pipeline_tag": "open-weights",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
@@ -76,7 +76,7 @@
     {
       "id": "inworld/voice-isolator",
       "author": "Inworld AI",
-      "likes": 1053,
+      "likes": 1054,
       "downloads": 22810,
       "pipeline_tag": "audio-to-audio",
       "url": "https://huggingface.co/inworld/voice-isolator",
@@ -85,7 +85,7 @@
     {
       "id": "Lightricks/LTX-2.5",
       "author": "Lightricks",
-      "likes": 13836,
+      "likes": 13860,
       "downloads": 3088512,
       "pipeline_tag": "image-to-video",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",

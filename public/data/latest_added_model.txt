@@ -1,1 +1,1 @@
-Qwen3.5 4B
+K2 Horizon 3.7B

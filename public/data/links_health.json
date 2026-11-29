@@ -1,23 +1,18 @@
 {
-  "timestamp": "2026-11-28T21:28:39.981Z",
+  "timestamp": "2026-11-29T02:45:21.801Z",
   "checked": 25,
-  "healthy": 22,
-  "broken": 3,
+  "healthy": 23,
+  "broken": 2,
   "issues": [
     {
-      "name": "Lovable.dev",
-      "url": "https://lovable.dev",
+      "name": "Quizlet AI",
+      "url": "https://quizlet.com/features/quizlet-ai",
       "status": 403
     },
     {
-      "name": "Leonardo.ai",
-      "url": "https://leonardo.ai",
+      "name": "Midjourney v6",
+      "url": "https://www.midjourney.com/",
       "status": 403
-    },
-    {
-      "name": "ERNIE Bot",
-      "url": "https://yiyan.baidu.com",
-      "status": 404
     }
   ]
 }
