@@ -1,1 +1,1 @@
-Olmo 3 7B Think
+HyperCLOVA X SEED Think (32B)

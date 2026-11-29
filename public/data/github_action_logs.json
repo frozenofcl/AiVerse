@@ -1,5 +1,48 @@
 [
   {
+    "id": "action_1795987972112_qilb2",
+    "created_at": "2026-11-29T21:32:52.112Z",
+    "timestamp": "2026-11-29T21:32:52.112Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 538 entries audited, 3 new asset(s) queued",
+    "details": "Ingested 3 asset(s): HyperCLOVA X SEED Think (32B), Z.ai: GLM 5.3 FlashX Legal, Fable-Kawaii-3D-ThreeJS. Checked health for 25 links (1 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 55832ms.",
+    "metadata": {
+      "totalCatalogEntries": 538,
+      "newlyIngestedCount": 3,
+      "newlyIngested": [
+        {
+          "name": "HyperCLOVA X SEED Think (32B)",
+          "type": "Model",
+          "org": "Naver"
+        },
+        {
+          "name": "Z.ai: GLM 5.3 FlashX Legal",
+          "type": "Model",
+          "org": "z-ai"
+        },
+        {
+          "name": "Fable-Kawaii-3D-ThreeJS",
+          "type": "Dataset",
+          "org": "liumindmind"
+        }
+      ],
+      "brokenLinks": 1,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 55832,
+      "runId": "46312631859",
+      "runNumber": "164",
+      "sha": "6b7bf64",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1795960546569_5ncl9",
     "created_at": "2026-11-29T13:55:46.569Z",
     "timestamp": "2026-11-29T13:55:46.569Z",

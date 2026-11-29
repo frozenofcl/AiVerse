@@ -4,6 +4,91 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "HyperCLOVA X SEED Think (32B)",
+        "type": "Model",
+        "summary": "Frontier Research model by Naver benchmarked on Artificial Analysis and a verified 128k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Naver",
+        "size": "128k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Naver, featuring native 128k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/hyperclova-x-seed-think-32b",
+        "benchmarks": "Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/hyperclova-x-seed-think-32b",
+        "citations": [
+          {
+            "text": "HyperCLOVA X SEED Think (32B) on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/hyperclova-x-seed-think-32b"
+          },
+          {
+            "text": "HyperCLOVA X SEED Think (32B) Inference Providers",
+            "url": "https://artificialanalysis.ai/models/hyperclova-x-seed-think-32b/providers"
+          }
+        ],
+        "description": "Frontier Research model by Naver benchmarked on Artificial Analysis and a verified 128k Context window."
+      },
+      {
+        "name": "Z.ai: GLM 5.3 FlashX Legal",
+        "type": "Model",
+        "summary": "GLM-5.3-FlashX-Legal (GLM-Legal) is Z.ai's legal-domain variant of GLM-5.3-FlashX, a native multimodal model that accepts text, image, and video input and produces text.",
+        "task": "Multimodal",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "z-ai",
+        "size": "1049k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"z-ai/glm-5.3-flashx-legal\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal",
+        "citations": [
+          {
+            "text": "Z.ai: GLM 5.3 FlashX Legal on OpenRouter",
+            "url": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal"
+          }
+        ],
+        "description": "GLM-5.3-FlashX-Legal (GLM-Legal) is Z.ai's legal-domain variant of GLM-5.3-FlashX, a native multimodal model that accepts text, image, and video input and produces text."
+      },
+      {
+        "name": "Fable-Kawaii-3D-ThreeJS",
+        "type": "Dataset",
+        "summary": "Fable-Kawaii-3D-ThreeJS English | 中文 | 日本語 We wanted to build tiny sanctuaries like these—so that in a quiet pause along a busy journey, you might glimpse a gentle fable turning softly on its own. A pebble cove damp after rain, a warm bakery station kept by little creatures, a lantern-lit root valley breathing slowly in the breeze. I can't quite explain why—perhaps because we move in such a hurry—I simply love quiet, soothing things like… See the full description on the dataset page:.",
+        "task": "Computer Vision",
+        "license": "MIT",
+        "year": 2026,
+        "org": "liumindmind",
+        "size": "1K<n<10K",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"liumindmind/Fable-Kawaii-3D-ThreeJS\")",
+        "benchmarks": "Hugging Face Likes: 36, Downloads: 516",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS",
+        "citations": [
+          {
+            "text": "liumindmind/Fable-Kawaii-3D-ThreeJS on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS"
+          }
+        ],
+        "description": "Fable-Kawaii-3D-ThreeJS English | 中文 | 日本語 We wanted to build tiny sanctuaries like these—so that in a quiet pause along a busy journey, you might glimpse a gentle fable turning softly on its own. A pebble cove damp after rain, a warm bakery station kept by little creatures, a lantern-lit root valley breathing slowly in the breeze. I can't quite explain why—perhaps because we move in such a hurry—I simply love quiet, soothing things like… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "Olmo 3 7B Think",
         "type": "Model",
         "summary": "Frontier Research model by Allen Institute for AI benchmarked on Artificial Analysis and a verified 66k Context window.",
