@@ -1,27 +1,5 @@
--- =============================================================================
--- AiVerse: Complete Catalog Seed & Admin Policy Migration
--- Run this entire script in Supabase Dashboard -> SQL Editor
--- =============================================================================
-
--- 1. Ensure platform administrator authorization includes both platform owner emails
-CREATE OR REPLACE FUNCTION private.is_admin()
-RETURNS boolean
-LANGUAGE sql
-STABLE
-SECURITY INVOKER
-SET search_path = ''
-AS $$
-  SELECT COALESCE(
-    lower(coalesce(auth.jwt() ->> 'email', '')) IN ('frozennheart47@gmail.com', 'sabareeshgm47@gmail.com')
-    OR auth.jwt() ->> 'sub' = '20f48b0a-737d-4b78-9098-847a8ba450e8'
-    OR auth.jwt() -> 'app_metadata' ->> 'role' = 'admin',
-    false
-  );
-$$;
-
-GRANT EXECUTE ON FUNCTION private.is_admin() TO anon, authenticated;
-
--- 2. Upsert all 568 entries into public.entries
+-- Seed / Upsert all 569 AiVerse entries into Supabase
+-- Generated automatically by daily pulse
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('3d-collection', 'Scenario Labs', 'Dataset', 'Computer Vision', 'CC-BY-4.0', 2026, '1K<n<10K', 'Curated dataset of 1,342 AI-generated 3D assets by Scenario Labs with multi-format meshes and PBR textures.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
@@ -7609,6 +7587,25 @@ VALUES ('Step 5 Preview', 'StepFun', 'Model', 'NLP', 'Open Weights', 2026, '1M C
 
 model = AutoModelForCausalLM.from_pretrained("StepFun/step-5-preview", device_map="auto")
 tokenizer = AutoTokenizer.from_pretrained("StepFun/step-5-preview")', 'Intelligence Index: 29, Briefcase Elo: 1425, Accuracy: 36%, Non-Hallucination: 69%, FrontierCode: 12%, AutomationBench: 51%, TerminalBench 4: 33%, HLE Diamond: 24%, Speed: 165 tok/s, Context Window: 1M', 'High memory requirements for local execution (1M context); recommended deployment on multi-GPU tensor-parallel nodes or vLLM clusters.', 'https://artificialanalysis.ai/models/step-5', '[{"url":"https://artificialanalysis.ai/models/step-5","text":"Step 5 Preview on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/step-5/providers","text":"Step 5 Preview Inference Providers"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('StudyArena', 'A1Base Inc.', 'AI', 'Education', 'Proprietary', 2026, 'N/A', 'Study tool that shows three AI answers to the same question side by side, with model names hidden until the student votes.', 'Web application that sends a study question to multiple AI models.', 'Create a free account to compare three answers, vote, reveal the models, and save your history.', 'N/A', 'An account is required. Choosing the models or comparing six answers requires Supporter.', 'https://studyarena.com', '[{"text":"StudyArena official site","url":"https://studyarena.com"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,

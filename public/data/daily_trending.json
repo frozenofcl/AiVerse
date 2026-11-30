@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T03:03:59.631Z",
+  "timestamp": "2026-11-30T16:28:33.501Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -29,6 +29,24 @@
       "source": "Artificial Analysis"
     },
     {
+      "id": "MoonshotAI: Kimi Pro Latest",
+      "author": "~moonshotai",
+      "likes": 120,
+      "downloads": 1048576,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "StepFun: Step 5",
+      "author": "StepFun",
+      "likes": 120,
+      "downloads": 1000000,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/stepfun/step-5",
+      "source": "OpenRouter"
+    },
+    {
       "id": "LingSante 3.1 Air VL",
       "author": "InclusionAI",
       "likes": 120,
@@ -38,28 +56,10 @@
       "source": "OpenRouter"
     },
     {
-      "id": "Solar Mini 4.5 (Preview)",
-      "author": "Upstage",
-      "likes": 120,
-      "downloads": 524288,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/upstage/solar-mini-4-5",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "MiMo-V2.6-Flash-MOPD",
-      "author": "Xiaomi (MiMo)",
-      "likes": 120,
-      "downloads": 1048576,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
-      "source": "OpenRouter"
-    },
-    {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 6780,
-      "downloads": 211843,
+      "likes": 6864,
+      "downloads": 241735,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "source": "Hugging Face"
@@ -67,71 +67,71 @@
     {
       "id": "SulphurAI/Sulphur-3",
       "author": "SulphurAI",
-      "likes": 1522,
-      "downloads": 888085,
+      "likes": 1548,
+      "downloads": 966925,
       "pipeline_tag": "open-weights",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "source": "Hugging Face"
     },
     {
-      "id": "Lightricks/LTX-2.5",
-      "author": "Lightricks",
-      "likes": 13982,
-      "downloads": 3063511,
-      "pipeline_tag": "image-to-video",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "author": "Kandinsky Lab",
+      "likes": 469,
+      "downloads": 2958,
+      "pipeline_tag": "image-to-image",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "source": "Hugging Face"
     },
     {
-      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "author": "Kandinsky Lab",
-      "likes": 411,
-      "downloads": 1744,
-      "pipeline_tag": "image-to-image",
-      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "id": "Lightricks/LTX-2.5",
+      "author": "Lightricks",
+      "likes": 14051,
+      "downloads": 3074880,
+      "pipeline_tag": "image-to-video",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
-      "summary": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves vision-language reasoning.",
-      "upvotes": 8,
-      "arxiv_id": "2611.24578",
-      "url": "https://huggingface.co/papers/2611.24578",
-      "githubRepo": "https://github.com/beita6969/BaseRSI"
+      "title": "Learning to Persist in Visual Search",
+      "summary": "A reinforcement learning method that encourages vision-language models to continue exploring after failed attempts improves accuracy on challenging visual search tasks by learning from failed and recovered attempts and using prior context.",
+      "upvotes": 0,
+      "arxiv_id": "2611.36436",
+      "url": "https://huggingface.co/papers/2611.36436",
+      "githubRepo": "https://github.com/Gabesarch/persistent-exploration"
     },
     {
-      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
-      "summary": "SuperNav-1.5 uses an agent-built spatial memory and agent-guided relocalization to enable efficient multi-session robot navigation to successive object goals.",
-      "upvotes": 9,
-      "arxiv_id": "2611.29912",
-      "url": "https://huggingface.co/papers/2611.29912",
+      "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+      "summary": "FantasyEvo learns a model-specific prompt communication policy through iterative self-improvement to improve the physical plausibility of video diffusion model outputs without test-time feedback.",
+      "upvotes": 0,
+      "arxiv_id": "2611.37090",
+      "url": "https://huggingface.co/papers/2611.37090",
       "githubRepo": null
     },
     {
-      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
-      "summary": "Representing video world state as executable Blender programs improves reasoning and generation for explicit 3D geometric tasks but not for noisy or physically realistic tasks, motivating hybrid code-diffusion world models.",
-      "upvotes": 1,
-      "arxiv_id": "2611.35375",
-      "url": "https://huggingface.co/papers/2611.35375",
-      "githubRepo": "https://github.com/Yui010206/VideoCoS-code"
-    },
-    {
-      "title": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
-      "summary": "LeanWAM compresses future video representations into compact predictive and world tokens and distills them into a lightweight policy, enabling efficient and robust robot action prediction using frozen video-generator priors.",
-      "upvotes": 1,
-      "arxiv_id": "2611.31740",
-      "url": "https://huggingface.co/papers/2611.31740",
-      "githubRepo": "https://github.com/shaolonl-16/LeanWAM-code"
-    },
-    {
-      "title": "Endogenous and Exogenous Memory for World Action Models",
-      "summary": "EM-WAM combines goal-driven and event-driven memories to help world action models retain relevant past information and react to unexpected events during long-horizon manipulation, achieving strong benchmark and real-robot results.",
+      "title": "Iris Content Guard: Conversation Review at Scale",
+      "summary": "An open-weight safety classifier scores user requests and assistant responses across 14 harm categories in a single forward pass, using a pruned mixture-of-experts model fine-tuned with distillation to achieve high F1 and low compute while allowing threshold-based false-positive control.",
       "upvotes": 3,
-      "arxiv_id": "2611.35690",
-      "url": "https://huggingface.co/papers/2611.35690",
-      "githubRepo": "https://github.com/PAWTeam-EAI/em-wam"
+      "arxiv_id": "2611.36611",
+      "url": "https://huggingface.co/papers/2611.36611",
+      "githubRepo": null
+    },
+    {
+      "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+      "summary": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monito...",
+      "upvotes": 3,
+      "arxiv_id": "2611.37857",
+      "url": "https://huggingface.co/papers/2611.37857",
+      "githubRepo": null
+    },
+    {
+      "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
+      "summary": "VideoNPC combines a multimodal navigational memory with model predictive retrieval control to improve long-video question answering through uncertainty-aware receding-horizon planning.",
+      "upvotes": 2,
+      "arxiv_id": "2611.35465",
+      "url": "https://huggingface.co/papers/2611.35465",
+      "githubRepo": null
     }
   ],
   "sources": [

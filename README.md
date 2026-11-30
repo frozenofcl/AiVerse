@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-11-30)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **HyperNova 60B 2605** (`Model`), **Particle AI: Particle-1** (`Model`), **GigaAM-v4** (`Model`) |
-| 🌟 **Tool of the Day** | **DeepSeek-Coder-V2** (DeepSeek AI) — [Explore](https://github.com/deepseek-ai/DeepSeek-Coder-V2) |
-| 🗄️ **Catalog Entries** | **538** AI assets tracked (284 featured) |
+| 📥 **Queued for Review** | **Nova Micro** (`Model`), **MoonshotAI: Kimi Pro Latest** (`Model`), **UXInteract** (`Dataset`) |
+| 🌟 **Tool of the Day** | **CLM-v0.1-8B** (Contrastive-LM) — [Explore](https://huggingface.co/Contrastive-LM/CLM-v0.1-8B) |
+| 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [BaseRSI: Recursive Self-Improvement of a Base Visi...](https://huggingface.co/papers/2611.24578) |
-| 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Mon, 30 Nov 2026 03:04:43 GMT` |
+| 📜 **Top Daily Paper** | [Learning to Persist in Visual Search...](https://huggingface.co/papers/2611.36436) |
+| 🛡️ **Catalog Links Checked** | **23/25** operational |
+| 🕒 **Last Synchronized** | `Mon, 30 Nov 2026 16:29:24 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

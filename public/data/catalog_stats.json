@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-11-30T14:31:09.641Z",
-  "totalEntries": 568,
+  "timestamp": "2026-11-30T16:28:33.492Z",
+  "totalEntries": 569,
   "popularEntries": 300,
   "totalUsers": 10,
   "averageRating": 4.38,
   "totalRatings": 8,
-  "newEntriesCount": 315,
+  "newEntriesCount": 294,
   "byType": {
     "Dataset": 99,
-    "AI": 83,
+    "AI": 84,
     "Framework": 44,
     "Platform": 44,
     "Model": 298
@@ -24,12 +24,12 @@
     "Research": 44,
     "Video Generation": 17,
     "Productivity": 18,
-    "Education": 4
+    "Education": 5
   },
   "byLicense": {
     "CC-BY-4.0": 20,
     "CC-BY-NC-SA-4.0": 2,
-    "Proprietary": 163,
+    "Proprietary": 164,
     "MIT": 64,
     "Freemium": 2,
     "Apache-2.0": 130,
@@ -85,27 +85,27 @@
     "Sustainable Use License": 1
   },
   "toolOfTheDay": {
-    "name": "DeepSeek-Coder-V2",
-    "org": "DeepSeek AI",
+    "name": "CLM-v0.1-8B",
+    "org": "Contrastive-LM",
     "type": "Model",
-    "task": "AI Coding",
-    "license": "MIT",
-    "year": 2024,
-    "size": "236B (21B active)",
-    "summary": "Open-source mixture-of-experts code intelligence model supporting 338 programming languages and 128k context window.",
-    "architecture": "MoE Transformer initialized from DeepSeek-V2 with code & math continual pre-training.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\ntokenizer = AutoTokenizer.from_pretrained(\"deepseek-ai/DeepSeek-Coder-V2-Instruct\", trust_remote_code=True)\r\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/DeepSeek-Coder-V2-Instruct\", trust_remote_code=True, device_map=\"auto\")",
-    "benchmarks": "HumanEval: 90.2%, MBPP+: 76.2%, SWE-bench: 12.7%",
-    "limitations": "High RAM/VRAM footprint for 236B model; requires distributed inference.",
-    "url": "https://github.com/deepseek-ai/DeepSeek-Coder-V2",
+    "task": "NLP",
+    "license": "Apache-2.0",
+    "year": 2026,
+    "size": "8B params",
+    "summary": "Open-weights NLP model developed by Contrastive-LM.",
+    "architecture": "Contrastive-LM text ranking architecture with community-tuned weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"Contrastive-LM/CLM-v0.1-8B\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"Contrastive-LM/CLM-v0.1-8B\")",
+    "benchmarks": "Trending Score: 522, Likes: 531, Downloads: 1,910",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "url": "https://huggingface.co/Contrastive-LM/CLM-v0.1-8B",
     "citations": [
       {
-        "url": "https://arxiv.org/abs/2406.11931",
-        "text": "DeepSeek-Coder-V2 Paper"
+        "url": "https://huggingface.co/Contrastive-LM/CLM-v0.1-8B",
+        "text": "Contrastive-LM/CLM-v0.1-8B on Hugging Face"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "Open-source mixture-of-experts code intelligence model supporting 338 programming languages and 128k context window."
+    "description": "Open-weights NLP model developed by Contrastive-LM."
   }
 }
