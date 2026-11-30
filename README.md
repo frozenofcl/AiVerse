@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="https://aiverse.frozenn.in"><img src="https://img.shields.io/badge/Live%20Demo-aiverse.frozenn.in-blueviolet?style=for-the-badge&logo=vercel" alt="Live Demo"></a>
-  <a href="https://github.com/Frozen-47/AiVerse/stargazers"><img src="https://img.shields.io/github/stars/Frozen-47/AiVerse?style=for-the-badge&color=amber" alt="GitHub Stars"></a>
-  <a href="https://github.com/Frozen-47/AiVerse/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-emerald?style=for-the-badge" alt="MIT License"></a>
+  <a href="https://github.com/frozenofcl/AiVerse/stargazers"><img src="https://img.shields.io/github/stars/frozenofcl/AiVerse?style=for-the-badge&color=amber" alt="GitHub Stars"></a>
+  <a href="https://github.com/frozenofcl/AiVerse/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-emerald?style=for-the-badge" alt="MIT License"></a>
   <a href="https://aiverse.frozenn.in/.well-known/ard.json"><img src="https://img.shields.io/badge/Agentic%20Discovery-ARD%201.0%20%2B%20llms.txt-blue?style=for-the-badge" alt="ARD 1.0"></a>
 </p>
 
@@ -28,7 +28,7 @@
 
 <p align="center">
   <a href="https://aiverse.frozenn.in">
-    <img src="https://raw.githubusercontent.com/Frozen-47/AiVerse/main/public/card.png" alt="AiVerse Banner" width="100%" style="border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.15);" />
+    <img src="https://raw.githubusercontent.com/frozenofcl/AiVerse/main/public/card.png" alt="AiVerse Banner" width="100%" style="border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.15);" />
   </a>
 </p>
 
@@ -121,7 +121,7 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Frozen-47/AiVerse.git
+git clone https://github.com/frozenofcl/AiVerse.git
 cd AiVerse
 ```
 
@@ -178,7 +178,7 @@ AiVerse is built by and for the global AI community. Whether you want to:
 
 We welcome pull requests! Check out our [Contributing Guide](Contributing.md) to get started.
 
-- **GitHub Issues**: [Open an issue or feature proposal](https://github.com/Frozen-47/AiVerse/issues)
+- **GitHub Issues**: [Open an issue or feature proposal](https://github.com/frozenofcl/AiVerse/issues)
 - **Live Platform**: [aiverse.frozenn.in](https://aiverse.frozenn.in)
 - **Contact**: [frozennheart47@gmail.com](mailto:frozennheart47@gmail.com)
 
