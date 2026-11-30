@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-11-29)
+### ⚡ AiVerse AI Radar (2026-11-30)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **HyperCLOVA X SEED Think (32B)** (`Model`), **Z.ai: GLM 5.3 FlashX Legal** (`Model`), **Fable-Kawaii-3D-ThreeJS** (`Dataset`) |
-| 🌟 **Tool of the Day** | **DeepSeek-Coder** (DeepSeek AI) — [Explore](https://github.com/deepseek-ai/DeepSeek-Coder) |
+| 📥 **Queued for Review** | **HyperNova 60B 2605** (`Model`), **Particle AI: Particle-1** (`Model`), **GigaAM-v4** (`Model`) |
+| 🌟 **Tool of the Day** | **DeepSeek-Coder-V2** (DeepSeek AI) — [Explore](https://github.com/deepseek-ai/DeepSeek-Coder-V2) |
 | 🗄️ **Catalog Entries** | **538** AI assets tracked (284 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [LayoutRecall: Preserving Appearance in Multi-Round...](https://huggingface.co/papers/2611.33885) |
+| 📜 **Top Daily Paper** | [BaseRSI: Recursive Self-Improvement of a Base Visi...](https://huggingface.co/papers/2611.24578) |
 | 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Sun, 29 Nov 2026 21:32:52 GMT` |
+| 🕒 **Last Synchronized** | `Mon, 30 Nov 2026 03:04:43 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

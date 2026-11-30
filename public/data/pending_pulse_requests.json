@@ -1,5 +1,87 @@
 [
   {
+    "name": "GigaAM-v4",
+    "type": "Model",
+    "summary": "Open-weights Audio model developed by ai-sage.",
+    "task": "Audio",
+    "license": "MIT",
+    "year": 2026,
+    "org": "ai-sage",
+    "size": "Open Weights",
+    "architecture": "ai-sage automatic speech recognition architecture with open weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"ai-sage/GigaAM-v4\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"ai-sage/GigaAM-v4\")",
+    "benchmarks": "Hugging Face Likes: 92, Downloads: 3,352",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v4",
+    "citations": [
+      {
+        "text": "ai-sage/GigaAM-v4 on Hugging Face",
+        "url": "https://huggingface.co/ai-sage/GigaAM-v4"
+      }
+    ],
+    "description": "Open-weights Audio model developed by ai-sage.",
+    "created_at": "2026-11-30T03:03:59.519Z"
+  },
+  {
+    "name": "Particle AI: Particle-1",
+    "type": "Model",
+    "summary": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash.",
+    "task": "AI Coding",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "particle-ai",
+    "size": "1049k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"particle-ai/particle-1\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/particle-ai/particle-1",
+    "citations": [
+      {
+        "text": "Particle AI: Particle-1 on OpenRouter",
+        "url": "https://openrouter.ai/particle-ai/particle-1"
+      }
+    ],
+    "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash.",
+    "created_at": "2026-11-30T03:03:59.519Z"
+  },
+  {
+    "name": "HyperNova 60B 2605",
+    "type": "Model",
+    "summary": "Frontier Research model by Multiverse Computing benchmarked on Artificial Analysis and a verified 131k Context window.",
+    "task": "Research",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "Multiverse Computing",
+    "size": "131k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by Multiverse Computing, featuring native 131k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/hypernova-60b",
+    "benchmarks": "Context Window: 131k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/hypernova-60b",
+    "citations": [
+      {
+        "text": "HyperNova 60B 2605 on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/hypernova-60b"
+      },
+      {
+        "text": "HyperNova 60B 2605 Inference Providers",
+        "url": "https://artificialanalysis.ai/models/hypernova-60b/providers"
+      }
+    ],
+    "description": "Frontier Research model by Multiverse Computing benchmarked on Artificial Analysis and a verified 131k Context window.",
+    "created_at": "2026-11-30T03:03:59.519Z"
+  },
+  {
     "name": "Fable-Kawaii-3D-ThreeJS",
     "type": "Dataset",
     "summary": "Fable-Kawaii-3D-ThreeJS English | 中文 | 日本語 We wanted to build tiny sanctuaries like these—so that in a quiet pause along a busy journey, you might glimpse a gentle fable turning softly on its own. A pebble cove damp after rain, a warm bakery station kept by little creatures, a lantern-lit root valley breathing slowly in the breeze. I can't quite explain why—perhaps because we move in such a hurry—I simply love quiet, soothing things like… See the full description on the dataset page:.",

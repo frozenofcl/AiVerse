@@ -1,5 +1,48 @@
 [
   {
+    "id": "action_1796007883483_de5k1",
+    "created_at": "2026-11-30T03:04:43.483Z",
+    "timestamp": "2026-11-30T03:04:43.483Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 538 entries audited, 3 new asset(s) queued",
+    "details": "Ingested 3 asset(s): HyperNova 60B 2605, Particle AI: Particle-1, GigaAM-v4. Checked health for 25 links (1 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 45172ms.",
+    "metadata": {
+      "totalCatalogEntries": 538,
+      "newlyIngestedCount": 3,
+      "newlyIngested": [
+        {
+          "name": "HyperNova 60B 2605",
+          "type": "Model",
+          "org": "Multiverse Computing"
+        },
+        {
+          "name": "Particle AI: Particle-1",
+          "type": "Model",
+          "org": "particle-ai"
+        },
+        {
+          "name": "GigaAM-v4",
+          "type": "Model",
+          "org": "ai-sage"
+        }
+      ],
+      "brokenLinks": 1,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 45172,
+      "runId": "46344675082",
+      "runNumber": "165",
+      "sha": "6a39c60",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1795987972112_qilb2",
     "created_at": "2026-11-29T21:32:52.112Z",
     "timestamp": "2026-11-29T21:32:52.112Z",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T21:31:59.285Z",
+  "timestamp": "2026-11-30T03:03:59.631Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 6743,
+      "likes": 6780,
       "downloads": 211843,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
@@ -67,7 +67,7 @@
     {
       "id": "SulphurAI/Sulphur-3",
       "author": "SulphurAI",
-      "likes": 1516,
+      "likes": 1522,
       "downloads": 888085,
       "pipeline_tag": "open-weights",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
@@ -76,62 +76,62 @@
     {
       "id": "Lightricks/LTX-2.5",
       "author": "Lightricks",
-      "likes": 13961,
+      "likes": 13982,
       "downloads": 3063511,
       "pipeline_tag": "image-to-video",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "source": "Hugging Face"
     },
     {
-      "id": "llamaindex/OCRia-nano-1",
-      "author": "LlamaIndex",
-      "likes": 453,
-      "downloads": 12632,
-      "pipeline_tag": "image-to-text",
-      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "author": "Kandinsky Lab",
+      "likes": 411,
+      "downloads": 1744,
+      "pipeline_tag": "image-to-image",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-      "summary": "LayoutRecall is a multi-round 3D layout-controlled image editor that preserves object appearance across edits by storing and retrieving latents in 3D box coordinate systems and conditioning a FLUX.2 editor with geometry-aligned memory.",
-      "upvotes": 4,
-      "arxiv_id": "2611.33885",
-      "url": "https://huggingface.co/papers/2611.33885",
-      "githubRepo": null
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "summary": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves vision-language reasoning.",
+      "upvotes": 8,
+      "arxiv_id": "2611.24578",
+      "url": "https://huggingface.co/papers/2611.24578",
+      "githubRepo": "https://github.com/beita6969/BaseRSI"
     },
     {
-      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-      "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We i...",
-      "upvotes": 3,
-      "arxiv_id": "2611.30025",
-      "url": "https://huggingface.co/papers/2611.30025",
-      "githubRepo": "https://github.com/yumakemore/DAWIN"
-    },
-    {
-      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-      "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic conten...",
-      "upvotes": 3,
-      "arxiv_id": "2611.30723",
-      "url": "https://huggingface.co/papers/2611.30723",
-      "githubRepo": null
-    },
-    {
-      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-      "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contributi...",
-      "upvotes": 3,
-      "arxiv_id": "2611.27112",
-      "url": "https://huggingface.co/papers/2611.27112",
-      "githubRepo": null
-    },
-    {
-      "title": "Revisiting LLMs as Context Engineers",
-      "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing ...",
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "summary": "SuperNav-1.5 uses an agent-built spatial memory and agent-guided relocalization to enable efficient multi-session robot navigation to successive object goals.",
       "upvotes": 9,
-      "arxiv_id": "2611.30494",
-      "url": "https://huggingface.co/papers/2611.30494",
-      "githubRepo": "https://github.com/costa-nus/LCEBench"
+      "arxiv_id": "2611.29912",
+      "url": "https://huggingface.co/papers/2611.29912",
+      "githubRepo": null
+    },
+    {
+      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "summary": "Representing video world state as executable Blender programs improves reasoning and generation for explicit 3D geometric tasks but not for noisy or physically realistic tasks, motivating hybrid code-diffusion world models.",
+      "upvotes": 1,
+      "arxiv_id": "2611.35375",
+      "url": "https://huggingface.co/papers/2611.35375",
+      "githubRepo": "https://github.com/Yui010206/VideoCoS-code"
+    },
+    {
+      "title": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
+      "summary": "LeanWAM compresses future video representations into compact predictive and world tokens and distills them into a lightweight policy, enabling efficient and robust robot action prediction using frozen video-generator priors.",
+      "upvotes": 1,
+      "arxiv_id": "2611.31740",
+      "url": "https://huggingface.co/papers/2611.31740",
+      "githubRepo": "https://github.com/shaolonl-16/LeanWAM-code"
+    },
+    {
+      "title": "Endogenous and Exogenous Memory for World Action Models",
+      "summary": "EM-WAM combines goal-driven and event-driven memories to help world action models retain relevant past information and react to unexpected events during long-horizon manipulation, achieving strong benchmark and real-robot results.",
+      "upvotes": 3,
+      "arxiv_id": "2611.35690",
+      "url": "https://huggingface.co/papers/2611.35690",
+      "githubRepo": "https://github.com/PAWTeam-EAI/em-wam"
     }
   ],
   "sources": [

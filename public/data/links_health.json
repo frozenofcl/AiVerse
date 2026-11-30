@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-11-29T21:31:59.623Z",
+  "timestamp": "2026-11-30T03:03:59.803Z",
   "checked": 25,
   "healthy": 24,
   "broken": 1,
   "issues": [
     {
-      "name": "Meta AI",
-      "url": "https://www.meta.ai",
+      "name": "Mistral Le Chat",
+      "url": "https://chat.mistral.ai",
       "status": 403
     }
   ]
