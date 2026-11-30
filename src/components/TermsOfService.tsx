@@ -188,7 +188,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBackToHome }) 
             </p>
             <div className="flex flex-col gap-1.5">
               <a
-                href="https://github.com/Frozen-47/AiVerse"
+                href="https://github.com/frozenofcl/AiVerse"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-1.5 rounded-lg text-[11px] font-semibold text-center border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[#121319] text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-white/[0.05] transition-all"
@@ -475,7 +475,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBackToHome }) 
             </p>
             <div className="flex flex-wrap gap-3.5 mt-3">
               <a
-                href="https://github.com/Frozen-47/AiVerse"
+                href="https://github.com/frozenofcl/AiVerse"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold border transition-all ${t.surface2} ${t.border} text-indigo-400 hover:border-indigo-500/40 hover:bg-indigo-500/10`}
@@ -483,7 +483,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBackToHome }) 
                 GitHub Project
               </a>
               <a
-                href="https://github.com/Frozen-47/AiVerse/issues"
+                href="https://github.com/frozenofcl/AiVerse/issues"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold border transition-all ${t.surface2} ${t.border} text-amber-400 hover:border-amber-500/40 hover:bg-amber-500/10`}

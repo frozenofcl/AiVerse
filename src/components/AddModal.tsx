@@ -321,7 +321,7 @@ export const AddModal: React.FC<AddModalProps> = ({ typeFilters, taskFilters, on
           {/* ── Bottom Action Bar ── */}
           <div className="flex items-center justify-between pt-4 border-t border-neutral-200/80 dark:border-white/[0.08]">
             <a 
-              href="https://github.com/Frozen-47/AiVerse#contributing" 
+              href="https://github.com/frozenofcl/AiVerse#contributing" 
               target="_blank" 
               rel="noreferrer" 
               className="inline-flex items-center gap-1 text-xs font-medium text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 hover:underline"

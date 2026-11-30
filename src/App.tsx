@@ -1120,7 +1120,7 @@ const Inner: React.FC = () => {
             If you believe this was an error or would like to appeal, please contact the administrators at{" "}
             <a href="mailto:frozennheart47@gmail.com" className="text-white hover:underline font-semibold">frozennheart47@gmail.com</a>
             {" "}or submit an appeal on{" "}
-            <a href="https://github.com/Frozen-47/AiVerse/issues" target="_blank" rel="noopener noreferrer" className="text-white hover:underline font-semibold">GitHub Issues</a>.
+            <a href="https://github.com/frozenofcl/AiVerse/issues" target="_blank" rel="noopener noreferrer" className="text-white hover:underline font-semibold">GitHub Issues</a>.
           </p>
 
           <button
@@ -2048,7 +2048,7 @@ const Inner: React.FC = () => {
                   + Submit AI Tool
                 </button>
                 <a
-                  href="https://github.com/Frozen-47/AiVerse"
+                  href="https://github.com/frozenofcl/AiVerse"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium border border-neutral-300 dark:border-white/15 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200/50 dark:hover:bg-white/[0.06] transition-all"
@@ -2149,7 +2149,7 @@ const Inner: React.FC = () => {
                 </li>
                 <li>
                   <a 
-                    href="https://github.com/Frozen-47/AiVerse/blob/main/Contributing.md" 
+                    href="https://github.com/frozenofcl/AiVerse/blob/main/Contributing.md" 
                     target="_blank" 
                     rel="noopener noreferrer" 
                     className="hover:underline hover:text-neutral-900 dark:hover:text-white transition-colors"
@@ -2159,7 +2159,7 @@ const Inner: React.FC = () => {
                 </li>
                 <li>
                   <a 
-                    href="https://github.com/Frozen-47/AiVerse/issues" 
+                    href="https://github.com/frozenofcl/AiVerse/issues" 
                     target="_blank" 
                     rel="noopener noreferrer" 
                     className="hover:underline hover:text-neutral-900 dark:hover:text-white transition-colors"
@@ -2169,7 +2169,7 @@ const Inner: React.FC = () => {
                 </li>
                 <li>
                   <a 
-                    href="https://github.com/Frozen-47/AiVerse" 
+                    href="https://github.com/frozenofcl/AiVerse" 
                     target="_blank" 
                     rel="noopener noreferrer" 
                     className="hover:underline hover:text-neutral-900 dark:hover:text-white transition-colors"
@@ -2210,7 +2210,7 @@ const Inner: React.FC = () => {
                 </li>
                 <li>
                   <a 
-                    href="https://github.com/Frozen-47/AiVerse/blob/main/LICENSE" 
+                    href="https://github.com/frozenofcl/AiVerse/blob/main/LICENSE" 
                     target="_blank" 
                     rel="noopener noreferrer" 
                     className="hover:underline hover:text-neutral-900 dark:hover:text-white transition-colors"
@@ -2260,7 +2260,7 @@ const Inner: React.FC = () => {
                 Submit Tool
               </button>
               <a
-                href="https://github.com/Frozen-47/AiVerse"
+                href="https://github.com/frozenofcl/AiVerse"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:underline text-neutral-700 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white transition-colors"

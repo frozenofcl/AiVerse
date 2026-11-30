@@ -1,6 +1,6 @@
 # AiVerse — Complete A–Z Project Audit & Release Checklist
 
-> **Purpose:** A repeatable, practical quality-assurance, security, product, accessibility, performance, operations, and release review for [AiVerse](https://aiverse.frozenn.in/) ([source repository](https://github.com/Frozen-47/AiVerse)).
+> **Purpose:** A repeatable, practical quality-assurance, security, product, accessibility, performance, operations, and release review for [AiVerse](https://aiverse.frozenn.in/) ([source repository](https://github.com/frozenofcl/AiVerse)).
 >
 > **Prepared:** 2026-10-17  
 > **Checklist status:** **NOT RUN** — unchecked items are tests to perform, **not** claims that the feature is broken or already passing.  
@@ -731,14 +731,14 @@ A checked box without evidence is not a release approval. **No release** with kn
 
 **Project-specific primary sources checked 2026-10-17**
 
-- [AiVerse GitHub repository and original README](https://github.com/Frozen-47/AiVerse)
+- [AiVerse GitHub repository and original README](https://github.com/frozenofcl/AiVerse)
 - [Live project](https://aiverse.frozenn.in/)
-- [Existing npm scripts/dependencies](https://github.com/Frozen-47/AiVerse/blob/main/package.json)
-- [AI chat API source](https://github.com/Frozen-47/AiVerse/blob/main/api/chat.ts)
-- [Daily Radar script](https://github.com/Frozen-47/AiVerse/blob/main/scripts/ai_radar.js)
-- [Radar metrics/report](https://github.com/Frozen-47/AiVerse/blob/main/AI_RADAR.md)
-- [Contribution instructions](https://github.com/Frozen-47/AiVerse/blob/main/Contributing.md)
-- [Vercel rewrites](https://github.com/Frozen-47/AiVerse/blob/main/vercel.json)
+- [Existing npm scripts/dependencies](https://github.com/frozenofcl/AiVerse/blob/main/package.json)
+- [AI chat API source](https://github.com/frozenofcl/AiVerse/blob/main/api/chat.ts)
+- [Daily Radar script](https://github.com/frozenofcl/AiVerse/blob/main/scripts/ai_radar.js)
+- [Radar metrics/report](https://github.com/frozenofcl/AiVerse/blob/main/AI_RADAR.md)
+- [Contribution instructions](https://github.com/frozenofcl/AiVerse/blob/main/Contributing.md)
+- [Vercel rewrites](https://github.com/frozenofcl/AiVerse/blob/main/vercel.json)
 
 **Useful standards and tooling**
 

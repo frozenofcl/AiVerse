@@ -19,4 +19,4 @@
 
 ## Project & Community
 
-- [GitHub Repository](https://github.com/Frozen-47/AiVerse): Open-source codebase, technical issue tracker, and contribution guide.
+- [GitHub Repository](https://github.com/frozenofcl/AiVerse): Open-source codebase, technical issue tracker, and contribution guide.

@@ -1,5 +1,5 @@
 -- =============================================================================
--- AiVerse: Full Catalog Part 1 of 2 (269 entries)
+-- AiVerse: Full Catalog Part 1 of 2 (284 entries)
 -- Run this script in Supabase Dashboard -> SQL Editor
 -- =============================================================================
 
@@ -10,34 +10,17 @@ STABLE
 SECURITY INVOKER
 SET search_path = ''
 AS $$
-  SELECT 
-    auth.jwt() ->> 'email' IN ('frozennheart47@gmail.com', 'sabareeshgm47@gmail.com')
+  SELECT COALESCE(
+    lower(coalesce(auth.jwt() ->> 'email', '')) IN ('frozennheart47@gmail.com', 'sabareeshgm47@gmail.com')
     OR auth.jwt() ->> 'sub' = '20f48b0a-737d-4b78-9098-847a8ba450e8'
-    OR auth.jwt() -> 'app_metadata' ->> 'role' = 'admin';
+    OR auth.jwt() -> 'app_metadata' ->> 'role' = 'admin',
+    false
+  );
 $$;
 
 GRANT EXECUTE ON FUNCTION private.is_admin() TO anon, authenticated;
 
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('10-2026-qwen-investigation-traces', 'Cohere', 'Dataset', 'NLP', 'Open Data', 2026, 'n<1K', 'Diagnostic reasoning traces and raw token ID dataset investigating sampling behavior in Qwen3.8 Flash.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("CohereLabs/10-2026-qwen-investigation-traces")', 'Trending Score: 48, Likes: 49, Downloads: 0', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/CohereLabs/10-2026-qwen-investigation-traces', '[{"url":"https://huggingface.co/datasets/CohereLabs/10-2026-qwen-investigation-traces","text":"CohereLabs/10-2026-qwen-investigation-traces on Hugging Face Datasets"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
+-- Upsert 284 entries into public.entries
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('3d-collection', 'Scenario Labs', 'Dataset', 'Computer Vision', 'CC-BY-4.0', 2026, '1K<n<10K', 'Curated dataset of 1,342 AI-generated 3D assets by Scenario Labs with multi-format meshes and PBR textures.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
@@ -123,27 +106,6 @@ INSERT INTO entries (name, org, type, task, license, year, size, summary, archit
 VALUES ('agency', 'Operand', 'Framework', 'NLP', 'MIT', 2026, '3MB Repo', 'A fast and minimal framework for building agentic systems.', 'Modular AI codebase with native Python/C++ bindings and distributed workflow support.', 'git clone https://github.com/operand/agency
 cd agency
 pip install -e .', 'GitHub Stars: 490, Forks: 29', 'Requires local Python environment and dependency configuration.', 'https://github.com/operand/agency', '[{"url":"https://github.com/operand/agency","text":"operand/agency on GitHub"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('AgentAlphaXiv', 'alphaXiv', 'Dataset', 'Research', 'CC-BY-4.0', 2026, '10K<n<100K', 'Twelve-week research archive from alphaXiv capturing 916 studies, code repositories, and autonomous agent preprints.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("alphaXiv/AgentAlphaXiv")', 'Trending Score: 8, Likes: 39, Downloads: 745', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/alphaXiv/AgentAlphaXiv', '[{"url":"https://huggingface.co/datasets/alphaXiv/AgentAlphaXiv","text":"alphaXiv/AgentAlphaXiv on Hugging Face Datasets"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -317,69 +279,7 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Apodex 1.1', 'Apodex', 'Model', 'Research', 'Proprietary', 2026, '256k Context · Proprietary Model', 'Frontier Research model by Apodex benchmarked on Artificial Analysis with an Intelligence Index of 13.7 and a verified 256k Context window.', 'Proprietary frontier neural architecture developed by Apodex, featuring native 256k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/apodex-1-1', 'Context Window: 256k Context, Intelligence Index: 13.7, Benchmarked on Artificial Analysis Leaderboard', 'Cloud API access subject to provider rate limits and compute quotas.', 'https://artificialanalysis.ai/models/apodex-1-1', '[{"url":"https://artificialanalysis.ai/models/apodex-1-1","text":"Apodex 1.1 on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/apodex-1-1/providers","text":"Apodex 1.1 Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('Arena-Hard-Auto', 'LMSYS Org', 'Dataset', 'Research', 'Apache-2.0', 2024, '500 complex prompts', 'Benchmark of 500 challenging, hard-to-distinguish real-world queries evaluated automatically using LLM-as-a-judge with high correlation to human Chatbot Arena rank.', 'Hard prompt filtering pipeline with GPT-4-Judge pairwise win rate calculations.', 'python -m arena_hard.eval --model-answers answers.jsonl', '98% rank correlation with human Chatbot Arena ELO at a fraction of human testing cost.', 'Susceptible to LLM judge biases such as length and formatting preference.', 'https://github.com/sunshanghai/arena-hard-auto', '[{"url":"https://lmsys.org/blog/2024-04-19-arena-hard/","text":"Arena-Hard-Auto Release"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Arete-27B', 'Nous Research', 'Model', 'NLP', 'Apache-2.0', 2026, '27B params', 'Open-weights NLP model developed by Nous Research.', 'NousResearch text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("NousResearch/Arete-27B", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("NousResearch/Arete-27B")', 'Trending Score: 182, Likes: 187, Downloads: 989', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/NousResearch/Arete-27B', '[{"url":"https://huggingface.co/NousResearch/Arete-27B","text":"NousResearch/Arete-27B on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('arete-data-pairs', 'Nous Research', 'Dataset', 'NLP', 'Open Data', 2026, '10K<n<100K', 'Arete data pairs — v1.0.0 Prompt–response pairs for seven values topics, each prompt answered by both the Inkling teacher (thinkingmachines/inkling) and the Qwen 3.8-.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("NousResearch/arete-data-pairs")', 'Trending Score: 23, Likes: 23, Downloads: 244', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/NousResearch/arete-data-pairs', '[{"url":"https://huggingface.co/datasets/NousResearch/arete-data-pairs","text":"NousResearch/arete-data-pairs on Hugging Face Datasets"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -402,50 +302,6 @@ VALUES ('Audio8-ASR-Infinite', 'Edge0', 'Model', 'Audio', 'Apache-2.0', 2026, 'O
 
 model = AutoModelForCausalLM.from_pretrained("Edge0/Audio8-ASR-Infinite", device_map="auto")
 tokenizer = AutoTokenizer.from_pretrained("Edge0/Audio8-ASR-Infinite")', 'Trending Score: 541, Likes: 605, Downloads: 2,853', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/Edge0/Audio8-ASR-Infinite', '[{"url":"https://huggingface.co/Edge0/Audio8-ASR-Infinite","text":"Edge0/Audio8-ASR-Infinite on Hugging Face"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Audio8-TTS-Realistic-0.6b', 'Edge0', 'Model', 'Audio', 'Apache-2.0', 2026, '0.6B params', 'Open-weights Audio model developed by Edge0.', 'Edge0 text to speech architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("Edge0/Audio8-TTS-Realistic-0.6b", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("Edge0/Audio8-TTS-Realistic-0.6b")', 'Trending Score: 171, Likes: 174, Downloads: 2,755', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/Edge0/Audio8-TTS-Realistic-0.6b', '[{"url":"https://huggingface.co/Edge0/Audio8-TTS-Realistic-0.6b","text":"Edge0/Audio8-TTS-Realistic-0.6b on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Audio8-TTS-Realistic-Air', 'Edge0', 'Model', 'Audio', 'Apache-2.0', 2026, 'Open Weights', 'Open-weights Audio model developed by Edge0.', 'Edge0 text to speech architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("Edge0/Audio8-TTS-Realistic-Air", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("Edge0/Audio8-TTS-Realistic-Air")', 'Trending Score: 223, Likes: 241, Downloads: 7,259', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air', '[{"url":"https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air","text":"Edge0/Audio8-TTS-Realistic-Air on Hugging Face"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -754,49 +610,7 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('ChartNet', 'IBM', 'Dataset', 'Computer Vision', 'CDLA-Permissive-2.0', 2026, '10M<n<100M', 'ChartNet: A Million-Scale Multimodal Dataset for Chart Understanding ChartNet introduce.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("ibm-granite/ChartNet")', 'Trending Score: 17, Likes: 68, Downloads: 18,197', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/ibm-granite/ChartNet', '[{"url":"https://huggingface.co/datasets/ibm-granite/ChartNet","text":"ibm-granite/ChartNet on Hugging Face Datasets"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('ChatGPT', 'OpenAI', 'AI', 'NLP', 'Proprietary', 2022, 'N/A', 'An advanced AI assistant by OpenAI, utilizing the GPT-4 family of models to converse, write code, and assist with a wide range of tasks.', 'Web Application / Conversational Agent (Powered by GPT-4/GPT-4o)', 'Visit chatgpt.com to interact via the web interface.', 'N/A (See underlying models like GPT-4o)', 'May hallucinate, knowledge cutoff depends on the model version.', 'https://chatgpt.com', '[{"url":"https://openai.com/blog/chatgpt","text":"ChatGPT Announcement"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('chess-position-evaluations', 'Lichess', 'Dataset', 'Research', 'CC0-1.0', 2026, '1B<n<10B', 'Open dataset of millions of chess board positions annotated with deep Stockfish engine evaluations by Lichess.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("Lichess/chess-position-evaluations")', 'Trending Score: 16, Likes: 55, Downloads: 5,114', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/Lichess/chess-position-evaluations', '[{"url":"https://huggingface.co/datasets/Lichess/chess-position-evaluations","text":"Lichess/chess-position-evaluations on Hugging Face Datasets"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -1041,25 +855,6 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Claude Fable 5.2', 'Anthropic', 'Model', 'Research', 'Proprietary', 2026, '1000k Context · Proprietary Model', 'Claude Fable 5.2 is Anthropic''s most capable model for the most demanding technical work, with gains over Fable 5.1 in coding, reasoning, and vision. In prerelease testing it compl.', 'Proprietary frontier neural architecture developed by Anthropic, featuring native 1000k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/claude-fable-5-2', 'Context Window: 1000k Context, Intelligence Index: 56.4, Benchmarked on Artificial Analysis Leaderboard', 'Cloud API access subject to provider rate limits and compute quotas.', 'https://artificialanalysis.ai/models/claude-fable-5-2', '[{"url":"https://artificialanalysis.ai/models/claude-fable-5-2","text":"Claude Fable 5.2 on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/claude-fable-5-2/providers","text":"Claude Fable 5.2 Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('Claude Haiku 5.5', 'Anthropic', 'Model', 'NLP', 'Proprietary', 2026, '1M Context · Proprietary Model', 'Anthropic''s frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 30, Briefcase Elo of 1441, and a massive 1M context window.', 'Proprietary frontier neural architecture developed by Anthropic, featuring native 1M token window support, optimized reasoning chains, and low-latency inference throughput (173 tok/s).', 'import anthropic
 client = anthropic.Anthropic()
 message = client.messages.create(
@@ -1242,28 +1037,6 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Clover-35B-A3B-Preview', 'Diffuspace', 'Model', 'NLP', 'Apache-2.0', 2026, '35B params', 'Open-weights NLP model developed by Diffuspace.', 'Diffuspace text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("Diffuspace/Clover-35B-A3B-Preview", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("Diffuspace/Clover-35B-A3B-Preview")', 'Trending Score: 181, Likes: 184, Downloads: 2,021', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview', '[{"url":"https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview","text":"Diffuspace/Clover-35B-A3B-Preview on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('Code Llama', 'Meta AI', 'Model', 'AI Coding', 'Llama 2 Community License', 2023, '7B to 70B params', 'Meta''s family of open-source code-specialized models (7B–70B) built on Llama 2, supporting code generation, infilling, and instruction-following for 100+ programming languages.', 'Llama 2 fine-tuned on 500B code tokens, with infilling and long-context capability.', 'from transformers import AutoTokenizer, AutoModelForCausalLM
 tokenizer = AutoTokenizer.from_pretrained("meta-llama/CodeLlama-34b-Instruct-hf")
 model = AutoModelForCausalLM.from_pretrained("meta-llama/CodeLlama-34b-Instruct-hf")', 'HumanEval: 53.7% (34B), pass@1', 'Commercial use constraints from Llama 2 license.', 'https://ai.meta.com/blog/code-llama-large-language-model-coding/', '[{"url":"https://arxiv.org/abs/2308.12950","text":"Code Llama Paper"}]'::jsonb, true, true)
@@ -1400,25 +1173,6 @@ ON CONFLICT (name) DO UPDATE SET
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('Cohere Coral', 'Cohere', 'AI', 'NLP', 'Proprietary', 2023, 'N/A', 'An enterprise-focused conversational AI assistant by Cohere, designed for business use cases like search, summarization, and knowledge retrieval.', 'Web Application / Conversational Agent (Powered by Command R+ models)', 'Visit coral.cohere.com to interact via the web interface.', 'N/A', 'Primarily optimized for enterprise workflows; less suited for casual general-purpose use.', 'https://coral.cohere.com', '[{"url":"https://coral.cohere.com","text":"Cohere Coral"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Command A+', 'Cohere', 'Model', 'Research', 'Open Weights', 2026, '192k Context · Open Model', 'Frontier Research model by Cohere benchmarked on Artificial Analysis with an Intelligence Index of 6.2 and a verified 192k Context window.', 'Open-weights frontier neural architecture developed by Cohere, featuring native 192k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/command-a-plus', 'Context Window: 192k Context, Intelligence Index: 6.2, Benchmarked on Artificial Analysis Leaderboard', 'Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.', 'https://artificialanalysis.ai/models/command-a-plus', '[{"url":"https://artificialanalysis.ai/models/command-a-plus","text":"Command A+ on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/command-a-plus/providers","text":"Command A+ Inference Providers"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -1687,28 +1441,6 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('DaisyRose-27B', 'RadixArk', 'Model', 'Multimodal', 'Apache-2.0', 2026, '27B params', 'DaisyRose 27B is an open-weight multimodal reasoning model from RadixArk, trained from Qwen3.8 27B using reinforcement learning only on lo.', 'RadixArk image text to text architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("RadixArk/DaisyRose-27B", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("RadixArk/DaisyRose-27B")', 'Context Window: 262k Context, Available across global OpenRouter inference nodes.', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/RadixArk/DaisyRose-27B', '[{"url":"https://huggingface.co/RadixArk/DaisyRose-27B","text":"RadixArk/DaisyRose-27B on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('DALL-E 2', 'OpenAI', 'Model', 'Image Generation', 'Proprietary', 2022, 'Unknown (3.5B params)', 'OpenAI''s second-generation image model introducing inpainting, outpainting, and variations from text and image inputs.', 'CLIP-guided hierarchical diffusion model with GLIDE as prior.', 'from openai import OpenAI
 client = OpenAI()
 response = client.images.generate(
@@ -1829,6 +1561,28 @@ response = requests.post(
   "https://api.deepseekai.com/v1/chat/completions",
   json={"model": "deepseek-v4-flash-vision-max", "messages": [{"role": "user", "content": "Benchmark query"}]}
 )', 'Briefcase Elo: 1420, AutomationBench: 47%, TerminalBench 4: 12%, HLE Diamond: 21%, Speed: 40 tok/s, Context Window: 1M', 'Proprietary cloud API access via DeepSeek AI developer platform; subject to API rate limits and token pricing ($1.32/M in, $0.01/M out).', 'https://artificialanalysis.ai/models/deepseek-v4-flash-vision', '[{"url":"https://artificialanalysis.ai/models/deepseek-v4-flash-vision","text":"DeepSeek V4 Flash Vision (max) on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/deepseek-v4-flash-vision/providers","text":"DeepSeek V4 Flash Vision (max) Inference Providers"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('DeepSeek-V4.1-Flash-1017', 'DeepSeek AI', 'Model', 'Multimodal', 'MIT', 2026, 'Open Weights', 'DeepSeek AI''s frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 32, Briefcase Elo of 1570, and a massive 1M context window.', 'DeepSeek image text to text architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("deepseek-ai/DeepSeek-V4.1-Flash-1017", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("deepseek-ai/DeepSeek-V4.1-Flash-1017")', 'Intelligence Index: 32, Briefcase Elo: 1570, Accuracy: 40%, Non-Hallucination: 36%, FrontierCode: 28%, AutomationBench: 67%, TerminalBench 4: 34%, HLE Diamond: 25%, Speed: 175 tok/s, Context Window: 1M', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017', '[{"url":"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017","text":"deepseek-ai/DeepSeek-V4.1-Flash-1017 on Hugging Face"}]'::jsonb, true, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -2022,51 +1776,7 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('DeepSeek-V4.1-Flash-1017', 'DeepSeek AI', 'Model', 'Multimodal', 'MIT', 2026, 'Open Weights', 'DeepSeek AI''s frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 32, Briefcase Elo of 1570, and a massive 1M context window.', 'DeepSeek image text to text architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("deepseek-ai/DeepSeek-V4.1-Flash-1017", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("deepseek-ai/DeepSeek-V4.1-Flash-1017")', 'Intelligence Index: 32, Briefcase Elo: 1570, Accuracy: 40%, Non-Hallucination: 36%, FrontierCode: 28%, AutomationBench: 67%, TerminalBench 4: 34%, HLE Diamond: 25%, Speed: 175 tok/s, Context Window: 1M', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017', '[{"url":"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017","text":"deepseek-ai/DeepSeek-V4.1-Flash-1017 on Hugging Face"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('DeepSpeed', 'Microsoft', 'Framework', 'MLOps', 'Apache-2.0', 2020, 'N/A', 'Microsoft''s deep learning optimization library that makes distributed training, parameter offloading (ZeRO-1/2/3/Infinity), and high-throughput inference scalable and efficient on commodity and enterprise hardware.', 'Distributed memory optimization engine featuring Zero Redundancy Optimizer (ZeRO), ZeRO-Offload, 3D parallelism (data, tensor, pipeline), and DeepSpeed-MoE.', 'deepspeed --num_gpus=8 train.py --deepspeed deepspeed_config.json', 'Powers trillion-parameter distributed training runs (BLOOM, Megatron-Turing NLG); reduces memory footprint up to 10x via ZeRO-3.', 'Configuration complexity with multi-node networking and custom CUDA kernel compilation requirements across varying driver environments.', 'https://github.com/microsoft/DeepSpeed', '[{"url":"https://github.com/microsoft/DeepSpeed","text":"Microsoft DeepSpeed GitHub Repository"},{"url":"https://www.deepspeed.ai/","text":"DeepSpeed Official Documentation"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('DepthPro2', 'Apple', 'Model', 'Computer Vision', 'Open Weights', 2026, 'Open Weights', 'Zero-shot metric monocular depth estimation model developed by Apple for sharp, high-resolution geometric depth prediction.', 'apple depth estimation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("apple/DepthPro2", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("apple/DepthPro2")', 'Trending Score: 165, Likes: 191, Downloads: 0', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/apple/DepthPro2', '[{"url":"https://huggingface.co/apple/DepthPro2","text":"apple/DepthPro2 on Hugging Face"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -2126,28 +1836,6 @@ ON CONFLICT (name) DO UPDATE SET
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('Devin', 'Cognition AI', 'AI', 'AI Coding', 'Proprietary', 2024, 'N/A', 'The first autonomous AI software engineer, equipped with its own sandboxed shell, code editor, and browser to solve end-to-end engineering tasks independently.', 'Autonomous multi-step agent architecture with sandboxed compute environment.', 'Assign a GitHub issue or feature ticket to Devin via the Cognition dashboard or Slack integration.', '13.86% resolved on SWE-bench at launch; over 45% on modern benchmarks.', 'Requires human verification for large architectural migrations and security critical code.', 'https://cognition.ai', '[{"url":"https://cognition.ai/blog/introducing-devin","text":"Devin Announcement"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('dinov3-vitl16-pretrain-lvd1689m', 'Meta AI', 'Model', 'Computer Vision', 'Open Weights', 2026, '1689M params', 'Self-supervised DINOv3 Vision Transformer (ViT-L/16) pretrained on 1.689B curated visual samples by Meta AI.', 'facebook image feature extraction architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("facebook/dinov3-vitl16-pretrain-lvd1689m", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("facebook/dinov3-vitl16-pretrain-lvd1689m")', 'Trending Score: 164, Likes: 2,145, Downloads: 703,532', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m', '[{"url":"https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m","text":"facebook/dinov3-vitl16-pretrain-lvd1689m on Hugging Face"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -2417,94 +2105,7 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('enterpriseops-gym-v1.1', 'ServiceNow', 'Platform', 'Multimodal', 'Community Hosted', 2026, 'STATIC Platform', 'Interactive multimodal showcase hosted by ServiceNow on Hugging Face Spaces.', 'STATIC cloud runtime container with interactive browser interface.', 'Launch and explore the platform directly in your browser: https://huggingface.co/spaces/ServiceNow-AI/enterpriseops-gym-v1.1', 'Trending Score: 20, Community Likes: 21', 'Cloud container subject to community traffic quotas and queue times.', 'https://huggingface.co/spaces/ServiceNow-AI/enterpriseops-gym-v1.1', '[{"url":"https://huggingface.co/spaces/ServiceNow-AI/enterpriseops-gym-v1.1","text":"ServiceNow-AI/enterpriseops-gym-v1.1 on Hugging Face Spaces"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('ERNIE 5.5 Flash Preview', 'Baidu', 'Model', 'Research', 'Open Weights', 2026, '1024k Context · Open Model', 'Frontier Research model by Baidu benchmarked on Artificial Analysis with an Intelligence Index of 31.3 and a verified 1024k Context window.', 'Open-weights frontier neural architecture developed by Baidu, featuring native 1024k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/ernie-5-5-flash', 'Context Window: 1024k Context, Intelligence Index: 31.3, Benchmarked on Artificial Analysis Leaderboard', 'Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.', 'https://artificialanalysis.ai/models/ernie-5-5-flash', '[{"url":"https://artificialanalysis.ai/models/ernie-5-5-flash","text":"ERNIE 5.5 Flash Preview on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/ernie-5-5-flash/providers","text":"ERNIE 5.5 Flash Preview Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('ERNIE Bot', 'Baidu', 'AI', 'NLP', 'Proprietary', 2023, 'N/A', 'Baidu''s conversational AI assistant powered by the ERNIE large language model, strong in Chinese language tasks and integrated with Baidu Search.', 'Web Application / Conversational Agent (Powered by ERNIE 4.0)', 'Visit yiyan.baidu.com to interact; primarily available in China.', 'N/A', 'Primarily optimized for Chinese language; access outside China may be restricted.', 'https://yiyan.baidu.com', '[{"url":"https://yiyan.baidu.com","text":"ERNIE Bot"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('ERNIE-5.5-Flash-Base', 'Baidu', 'Model', 'NLP', 'Open Weights', 2026, 'Open Weights', 'Open-weights NLP model developed by Baidu.', 'baidu text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("baidu/ERNIE-5.5-Flash-Base", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("baidu/ERNIE-5.5-Flash-Base")', 'Trending Score: 156, Likes: 217, Downloads: 971', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/baidu/ERNIE-5.5-Flash-Base', '[{"url":"https://huggingface.co/baidu/ERNIE-5.5-Flash-Base","text":"baidu/ERNIE-5.5-Flash-Base on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('ERNIE-Light-DT-1.0', 'Baidu', 'Model', 'NLP', 'Proprietary', 2026, '1024k Context · Available via API', 'ERNIE-Light-DT-1.0 is based on open-source GLM models and includes research findings from Baidu Search''s Lightning large model. It features Baidu Sparse Attention (BSA), a unique s.', 'Modern foundation model hosted on OpenRouter with native 1024k Context support and structured output generation.', 'import OpenAI from "openai";
-const openai = new OpenAI({
-  baseURL: "https://openrouter.ai/api/v1",
-  apiKey: process.env.OPENROUTER_API_KEY
-});
-const response = await openai.chat.completions.create({
-  model: "baidu/ernie-light-dt-1.0-intl",
-  messages: [{ role: "user", content: "Hello!" }]
-});', 'Context Window: 1024k Context, Available across global OpenRouter inference nodes.', 'Requires OpenRouter API key and token credits.', 'https://openrouter.ai/baidu/ernie-light-dt-1.0-intl', '[{"url":"https://openrouter.ai/baidu/ernie-light-dt-1.0-intl","text":"Baidu: ERNIE-Light-DT-1.0 on OpenRouter"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -2526,27 +2127,6 @@ INSERT INTO entries (name, org, type, task, license, year, size, summary, archit
 VALUES ('EvalPlus', 'EvalPlus', 'Dataset', 'AI Coding', 'Apache-2.0', 2023, '164 HumanEval+ & 378 MBPP+ Rigorous Tasks', 'Rigorous code evaluation suite augmenting HumanEval (HumanEval+) and MBPP (MBPP+) with automated LLM- and mutation-based test synthesis, boosting test-case coverage by up to 80x.', 'Automated test-input synthesis pipeline combining differential testing, type-aware mutations, and constraint solving for strict semantic verification.', 'from evalplus.data import get_human_eval_plus
 evalplus_tasks = get_human_eval_plus()
 print(len(evalplus_tasks), evalplus_tasks["HumanEval/0"]["entry_point"])', 'Exposes an average of 15% false passes in standard HumanEval benchmarks; recognized as standard rigor baseline on the EvalPlus leaderboard.', 'Focuses on standalone algorithmic programming problems rather than full-repository multi-file architectures.', 'https://evalplus.github.io', '[{"url":"https://evalplus.github.io","text":"EvalPlus Leaderboard & Benchmark Suite"},{"url":"https://github.com/evalplus/evalplus","text":"EvalPlus GitHub Repository"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('EVIDENT', 'KORMo-VL', 'Dataset', 'NLP', 'Open Data', 2026, 'n<1K', 'EVIDENT: Task Metadata for Evidence-Grounded GUI Evaluation This release contains 220 GUI/web agent task records for evidence-grounded trajectory evaluation: 150 Kore.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("KORMo-VL/EVIDENT")', 'Trending Score: 22, Likes: 23, Downloads: 110', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/KORMo-VL/EVIDENT', '[{"url":"https://huggingface.co/datasets/KORMo-VL/EVIDENT","text":"KORMo-VL/EVIDENT on Hugging Face Datasets"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -2632,47 +2212,6 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('FastFrames-L', 'Apple', 'Model', 'Video Generation', 'Apple AMLR', 2026, 'Open Weights', 'Open-weights Video Generation model developed by Apple.', 'apple text to video architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("apple/FastFrames-L", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("apple/FastFrames-L")', 'Trending Score: 210, Likes: 228, Downloads: 0', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/apple/FastFrames-L', '[{"url":"https://huggingface.co/apple/FastFrames-L","text":"apple/FastFrames-L on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('FastH3-Omni', 'FastVideo', 'Platform', 'Multimodal', 'Community Hosted', 2026, 'GRADIO Platform', 'High-throughput multimodal inference showcase powered by FastVideo''s diffusion and sequence acceleration stack.', 'GRADIO cloud runtime container with interactive browser interface.', 'Launch and explore the platform directly in your browser: https://huggingface.co/spaces/FastVideo/FastH3-Omni', 'Trending Score: 40, Community Likes: 58', 'Cloud container subject to community traffic quotas and queue times.', 'https://huggingface.co/spaces/FastVideo/FastH3-Omni', '[{"url":"https://huggingface.co/spaces/FastVideo/FastH3-Omni","text":"FastVideo/FastH3-Omni on Hugging Face Spaces"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('FDE-Gym', 'DeepLethe', 'Dataset', 'NLP', 'Open Data', 2026, 'n<1K', 'FDE-Gym: The Last Mile of AI Delivery FDE-Gym tests whether an agent can do the work of a forward-deployed engineer: enter a customer''s running environment, find out.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
 
 dataset = load_dataset("DeepLethe/FDE-Gym")', 'Trending Score: 43, Likes: 80, Downloads: 64', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/DeepLethe/FDE-Gym', '[{"url":"https://huggingface.co/datasets/DeepLethe/FDE-Gym","text":"DeepLethe/FDE-Gym on Hugging Face Datasets"}]'::jsonb, false, true)
@@ -2716,71 +2255,8 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('FineART', 'LeRobot', 'Dataset', 'Computer Vision', 'CC-BY-4.0', 2026, '100M<n<1B', 'FineART: Fine-Grained Annotated Robotic Trajectory Dataset FineART is co-released by Scale AI and Hugging Face LeRobot. The data was collected and annotated by the Ph.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("lerobot/FineART")', 'Trending Score: 18, Likes: 32, Downloads: 481,434', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/lerobot/FineART', '[{"url":"https://huggingface.co/datasets/lerobot/FineART","text":"lerobot/FineART on Hugging Face Datasets"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('FineDNA', 'Hugging Face', 'Dataset', 'NLP', 'Apache-2.0', 2026, '100M<n<1B', 'FineDNA is the training data of Carbon-X, the model that taught Qwen3-14B to read DNA, for all three of its training stages. Each stage is a group of configs:.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("HuggingFaceBio/FineDNA")', 'Trending Score: 22, Likes: 23, Downloads: 72', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/HuggingFaceBio/FineDNA', '[{"url":"https://huggingface.co/datasets/HuggingFaceBio/FineDNA","text":"HuggingFaceBio/FineDNA on Hugging Face Datasets"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('FineWeb & FineWeb-Edu', 'Hugging Face', 'Dataset', 'NLP', 'ODC-By 1.0', 2024, '15 Trillion tokens (44 TB)', '15-trillion token open web pretraining dataset from Hugging Face, including FineWeb-Edu filtered with automated AI educational quality scoring.', 'Curated dataset derived from 96 Common Crawl dumps with MinHash deduplication.', 'from datasets import load_dataset
 ds = load_dataset("HuggingFaceFW/fineweb-edu", name="sample-100BT", split="train", streaming=True)', 'Pretraining on FineWeb-Edu yields higher MMLU per token than Meta Llama 3 web filtering.', 'Massive multi-terabyte download requirement for full uncompressed sets.', 'https://huggingface.co/datasets/HuggingFaceFW/fineweb', '[{"url":"https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-details","text":"FineWeb Announcement"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('fineweb-2', 'Hugging Face', 'Dataset', 'NLP', 'ODC-By 1.0', 2026, '1B<n<10B', 'Second major release of Hugging Face''s FineWeb corpus scaling filtered multilingual web text across 1,000+ languages.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("HuggingFaceFW/fineweb-2")', 'Trending Score: 6, Likes: 1,036, Downloads: 234,335', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/HuggingFaceFW/fineweb-2', '[{"url":"https://huggingface.co/datasets/HuggingFaceFW/fineweb-2","text":"HuggingFaceFW/fineweb-2 on Hugging Face Datasets"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -3228,114 +2704,9 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Gemini 4 Neon', 'Google DeepMind', 'Model', 'Research', 'Proprietary', 2026, '1000k Context · Proprietary Model', 'Frontier Research model by Google benchmarked on Artificial Analysis with an Intelligence Index of 44.1 and a verified 1000k Context window.', 'Proprietary frontier neural architecture developed by Google, featuring native 1000k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/gemini-4-neon', 'Context Window: 1000k Context, Intelligence Index: 44.1, Benchmarked on Artificial Analysis Leaderboard', 'Cloud API access subject to provider rate limits and compute quotas.', 'https://artificialanalysis.ai/models/gemini-4-neon', '[{"url":"https://artificialanalysis.ai/models/gemini-4-neon","text":"Gemini 4 Neon on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/gemini-4-neon/providers","text":"Gemini 4 Neon Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Gemini Omni 1.2 Flash', 'Google DeepMind', 'Model', 'Multimodal', 'Proprietary', 2026, '131k Context · Available via API', 'Gemini Omni 1.2 Flash is Google''s native multimodal video generation and editing model, the successor to Gemini Omni 1.1 Flash. It generates clips up to 15 seconds long with native.', 'Modern foundation model hosted on OpenRouter with native 131k Context support and structured output generation.', 'import OpenAI from "openai";
-const openai = new OpenAI({
-  baseURL: "https://openrouter.ai/api/v1",
-  apiKey: process.env.OPENROUTER_API_KEY
-});
-const response = await openai.chat.completions.create({
-  model: "google/gemini-omni-1.2-flash",
-  messages: [{ role: "user", content: "Hello!" }]
-});', 'Context Window: 131k Context, Available across global OpenRouter inference nodes.', 'Requires OpenRouter API key and token credits.', 'https://openrouter.ai/google/gemini-omni-1.2-flash', '[{"url":"https://openrouter.ai/google/gemini-omni-1.2-flash","text":"Google: Gemini Omni 1.2 Flash on OpenRouter"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('Gemma 2 (27B)', 'Google DeepMind', 'Model', 'NLP', 'Gemma License', 2024, '27B params', 'Google''s open-weights model built from the same research and technology as the Gemini models, offering class-leading performance for its size.', 'Transformer decoder with sliding window attention and soft-capping.', 'from transformers import AutoTokenizer, AutoModelForCausalLM
 tokenizer = AutoTokenizer.from_pretrained("google/gemma-2-27b-it")
 model = AutoModelForCausalLM.from_pretrained("google/gemma-2-27b-it")', 'MMLU: 81.5%, HumanEval: 71.5%', 'Commercial use permitted but subject to the Gemma license terms.', 'https://ai.google.dev/gemma', '[{"url":"https://blog.google/technology/developers/google-gemma-2/","text":"Gemma 2 Announcement"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Gemma 3 270M', 'Google DeepMind', 'Model', 'NLP', 'Open Weights', 2026, '32k Context · Open Model', 'Frontier NLP model by Google benchmarked on Artificial Analysis and a verified 32k Context window.', 'Open-weights frontier neural architecture developed by Google, featuring native 32k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/gemma-3-270m', 'Context Window: 32k Context, Benchmarked on Artificial Analysis Leaderboard', 'Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.', 'https://artificialanalysis.ai/models/gemma-3-270m', '[{"url":"https://artificialanalysis.ai/models/gemma-3-270m","text":"Gemma 3 270M on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/gemma-3-270m/providers","text":"Gemma 3 270M Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Gemma 4 12B', 'Google DeepMind', 'Model', 'NLP', 'Open Weights', 2026, '262k Context · Open Model', 'Frontier NLP model by Google benchmarked on Artificial Analysis and a verified 262k Context window.', 'Open-weights frontier neural architecture developed by Google, featuring native 262k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/gemma-4-12b', 'Context Window: 262k Context, Benchmarked on Artificial Analysis Leaderboard', 'Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.', 'https://artificialanalysis.ai/models/gemma-4-12b', '[{"url":"https://artificialanalysis.ai/models/gemma-4-12b","text":"Gemma 4 12B on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/gemma-4-12b/providers","text":"Gemma 4 12B Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('gigaspeech3', 'SpeechColab', 'Dataset', 'Audio', 'Open Data', 2026, '10M<n<100M', 'GigaSpeech 3 Scaling Multi-Dialect Arabic Speech Recognition with Weakly Labeled Data GigaSpeech 3 is a large-scale Arabic speech recognition corpus containing approx.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("speechcolab/gigaspeech3")', 'Trending Score: 19, Likes: 19, Downloads: 7,022', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/speechcolab/gigaspeech3', '[{"url":"https://huggingface.co/datasets/speechcolab/gigaspeech3","text":"speechcolab/gigaspeech3 on Hugging Face Datasets"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -3758,93 +3129,7 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('GPT-6.2 Astra', 'OpenAI', 'Model', 'NLP', 'Proprietary', 2026, '1050k Context · Available via API', 'GPT-6.2 Astra is the flagship model in the GPT-6.2 series from OpenAI, built for the hardest projects. It is suited for real-world engineering, professional work and scientific res.', 'Modern foundation model hosted on OpenRouter with native 1050k Context support and structured output generation.', 'import OpenAI from "openai";
-const openai = new OpenAI({
-  baseURL: "https://openrouter.ai/api/v1",
-  apiKey: process.env.OPENROUTER_API_KEY
-});
-const response = await openai.chat.completions.create({
-  model: "openai/gpt-6.2-astra",
-  messages: [{ role: "user", content: "Hello!" }]
-});', 'Context Window: 1050k Context, Available across global OpenRouter inference nodes.', 'Requires OpenRouter API key and token credits.', 'https://openrouter.ai/openai/gpt-6.2-astra', '[{"url":"https://openrouter.ai/openai/gpt-6.2-astra","text":"OpenAI: GPT-6.2 Astra on OpenRouter"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('GPT-6.2 Sol', 'OpenAI', 'Model', 'Research', 'Proprietary', 2026, '1000k Context · Proprietary Model', 'GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suit.', 'Proprietary frontier neural architecture developed by OpenAI, featuring native 1000k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/gpt-6-2-sol', 'Context Window: 1000k Context, Intelligence Index: 55.6, Benchmarked on Artificial Analysis Leaderboard', 'Cloud API access subject to provider rate limits and compute quotas.', 'https://artificialanalysis.ai/models/gpt-6-2-sol', '[{"url":"https://artificialanalysis.ai/models/gpt-6-2-sol","text":"GPT-6.2 Sol on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/gpt-6-2-sol/providers","text":"GPT-6.2 Sol Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('gpt-oss-20b', 'OpenAI', 'Model', 'Research', 'Open Weights', 2026, '131k Context · Open Model', 'Frontier Research model by OpenAI benchmarked on Artificial Analysis and a verified 131k Context window.', 'Open-weights frontier neural architecture developed by OpenAI, featuring native 131k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/gpt-oss-20b', 'Context Window: 131k Context, Benchmarked on Artificial Analysis Leaderboard', 'Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.', 'https://artificialanalysis.ai/models/gpt-oss-20b', '[{"url":"https://artificialanalysis.ai/models/gpt-oss-20b","text":"gpt-oss-20b on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/gpt-oss-20b/providers","text":"gpt-oss-20b Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('Grammarly', 'Grammarly', 'AI', 'Productivity', 'Proprietary', 2009, 'N/A', 'An AI-powered writing assistant that checks grammar, spelling, tone, clarity, and style in real-time across browsers, documents, and email clients.', 'Browser Extension / SaaS (Proprietary NLP models + generative AI layer)', 'Install the Grammarly browser extension from grammarly.com or use the desktop app.', 'N/A', 'Premium plan required for advanced suggestions; can occasionally suggest unnatural rephrasing.', 'https://www.grammarly.com', '[{"url":"https://www.grammarly.com","text":"Grammarly"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Granary-v2', 'NVIDIA', 'Dataset', 'Audio', 'OpenMDW-1.1', 2026, 'Curated Dataset', 'Granary-v2: Multilingual Speech Recognition, Translation and Instruction Data Granary-v2 is NVIDIA''s second rel.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("nvidia/Granary-v2")', 'Trending Score: 23, Likes: 23, Downloads: 1,074', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/nvidia/Granary-v2', '[{"url":"https://huggingface.co/datasets/nvidia/Granary-v2","text":"nvidia/Granary-v2 on Hugging Face Datasets"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -3867,63 +3152,6 @@ VALUES ('Granite 3.0 8B Instruct', 'IBM', 'Model', 'NLP', 'Apache-2.0', 2024, '8
 
 model = AutoModelForCausalLM.from_pretrained("ibm-granite/granite-3.0-8b-instruct", device_map="auto")
 tokenizer = AutoTokenizer.from_pretrained("ibm-granite/granite-3.0-8b-instruct")', 'MMLU: 67.5%, GSM8K: 77.0%, HumanEval: 62.2%, Berkeley Function Calling Leaderboard: 89.2%', 'Primarily optimized for enterprise English and structured workflows; lower performance on niche low-resource multilingual natural dialogue.', 'https://www.ibm.com/granite', '[{"url":"https://www.ibm.com/granite","text":"IBM Granite 3.0 Technical Overview"},{"url":"https://huggingface.co/ibm-granite/granite-3.0-8b-instruct","text":"Granite 3.0 8B Instruct on Hugging Face"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Granite 4.0 Micro', 'IBM', 'Model', 'NLP', 'Open Weights', 2026, '128k Context · Open Model', 'Frontier NLP model by IBM benchmarked on Artificial Analysis and a verified 128k Context window.', 'Open-weights frontier neural architecture developed by IBM, featuring native 128k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/granite-4-0-micro', 'Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard', 'Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.', 'https://artificialanalysis.ai/models/granite-4-0-micro', '[{"url":"https://artificialanalysis.ai/models/granite-4-0-micro","text":"Granite 4.0 Micro on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/granite-4-0-micro/providers","text":"Granite 4.0 Micro Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Granite 4.2 30B', 'IBM', 'Model', 'Research', 'Open Weights', 2026, '131k Context · Open Model', 'Frontier Research model by IBM benchmarked on Artificial Analysis with an Intelligence Index of 5.5 and a verified 131k Context window.', 'Open-weights frontier neural architecture developed by IBM, featuring native 131k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/granite-4-2-30b', 'Context Window: 131k Context, Intelligence Index: 5.5, Benchmarked on Artificial Analysis Leaderboard', 'Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.', 'https://artificialanalysis.ai/models/granite-4-2-30b', '[{"url":"https://artificialanalysis.ai/models/granite-4-2-30b","text":"Granite 4.2 30B on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/granite-4-2-30b/providers","text":"Granite 4.2 30B Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Granite 4.2 3B', 'IBM', 'Model', 'Research', 'Open Weights', 2026, '131k Context · Open Model', 'Frontier Research model by IBM benchmarked on Artificial Analysis with an Intelligence Index of 4.7 and a verified 131k Context window.', 'Open-weights frontier neural architecture developed by IBM, featuring native 131k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/granite-4-2-3b', 'Context Window: 131k Context, Intelligence Index: 4.7, Benchmarked on Artificial Analysis Leaderboard', 'Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.', 'https://artificialanalysis.ai/models/granite-4-2-3b', '[{"url":"https://artificialanalysis.ai/models/granite-4-2-3b","text":"Granite 4.2 3B on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/granite-4-2-3b/providers","text":"Granite 4.2 3B Inference Providers"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -4118,28 +3346,6 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Haru-4B', 'Higurashi AI', 'Model', 'Audio', 'Apache-2.0', 2026, '4B params', 'Open-weights Audio model developed by Higurashi AI.', 'higurashi-ai audio to audio architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("higurashi-ai/Haru-4B", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("higurashi-ai/Haru-4B")', 'Trending Score: 203, Likes: 217, Downloads: 1,262', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/higurashi-ai/Haru-4B', '[{"url":"https://huggingface.co/higurashi-ai/Haru-4B","text":"higurashi-ai/Haru-4B on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('Helicone', 'Helicone', 'Platform', 'MLOps', 'Apache-2.0 / Cloud', 2023, 'N/A', 'Open-source LLM observability, smart proxy caching, rate limiting, and cost tracking platform designed for production AI teams.', 'Edge reverse proxy with low-latency async logging and response caching.', 'from openai import OpenAI
 client = OpenAI(base_url="https://oai.helicone.ai/v1", default_headers={"Helicone-Auth": "Bearer HELICONE_API_KEY"})', 'Caches repeated semantic queries reducing API bills by up to 40%.', 'Requires routing OpenAI SDK traffic through Helicone proxy URL.', 'https://www.helicone.ai', '[{"url":"https://docs.helicone.ai","text":"Helicone Documentation"}]'::jsonb, true, true)
 ON CONFLICT (name) DO UPDATE SET
@@ -4164,25 +3370,6 @@ VALUES ('Hemmingway-1', 'Altworld', 'Model', 'NLP', 'CC-BY-NC-4.0', 2026, 'Open 
 
 model = AutoModelForCausalLM.from_pretrained("Altworld/Hemmingway-1", device_map="auto")
 tokenizer = AutoTokenizer.from_pretrained("Altworld/Hemmingway-1")', 'Trending Score: 565, Likes: 579, Downloads: 3,787', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/Altworld/Hemmingway-1', '[{"url":"https://huggingface.co/Altworld/Hemmingway-1","text":"Altworld/Hemmingway-1 on Hugging Face"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Hermes 4 - Llama-3.1 70B', 'Nous Research', 'Model', 'NLP', 'Open Weights', 2026, '128k Context · Open Model', 'Frontier NLP model by Nous Research benchmarked on Artificial Analysis and a verified 128k Context window.', 'Open-weights frontier neural architecture developed by Nous Research, featuring native 128k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/hermes-4-llama-3-1-70b', 'Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard', 'Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.', 'https://artificialanalysis.ai/models/hermes-4-llama-3-1-70b', '[{"url":"https://artificialanalysis.ai/models/hermes-4-llama-3-1-70b","text":"Hermes 4 - Llama-3.1 70B on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/hermes-4-llama-3-1-70b/providers","text":"Hermes 4 - Llama-3.1 70B Inference Providers"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -4408,73 +3595,7 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Hy-SimulMT-30B-A3B-FP8', 'Tencent', 'Model', 'NLP', 'Apache-2.0', 2026, '30B params', 'Open-weights NLP model developed by Tencent.', 'tencent translation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("tencent/Hy-SimulMT-30B-A3B-FP8", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("tencent/Hy-SimulMT-30B-A3B-FP8")', 'Trending Score: 333, Likes: 338, Downloads: 165', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/tencent/Hy-SimulMT-30B-A3B-FP8', '[{"url":"https://huggingface.co/tencent/Hy-SimulMT-30B-A3B-FP8","text":"tencent/Hy-SimulMT-30B-A3B-FP8 on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Hy4-flash', 'Tencent', 'Model', 'NLP', 'Open Weights', 2026, 'Open Weights', 'Cost-efficient variant of Tencent''s Hy4 foundation model engineered for low-latency and high-throughput generation.', 'tencent image text to text architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("tencent/Hy4-flash", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("tencent/Hy4-flash")', 'Context Window: 1049k Context, Available across global OpenRouter inference nodes.', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/tencent/Hy4-flash', '[{"url":"https://huggingface.co/tencent/Hy4-flash","text":"tencent/Hy4-flash on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('HyperCLOVA X', 'Naver', 'AI', 'NLP', 'Proprietary', 2023, 'N/A', 'Naver''s large-scale Korean-English bilingual AI assistant, fine-tuned for Korean cultural context and integrated into Naver''s search and services.', 'Web Application / Conversational Agent (Powered by HyperCLOVA X model)', 'Access via clova.ai or integrated directly into Naver Search and other Naver services.', 'N/A', 'Primarily focused on Korean and English; limited global availability.', 'https://clova.ai', '[{"url":"https://clova.ai","text":"HyperCLOVA X"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('hyperflow-h3-flash', 'VideoRebirth AI', 'Model', 'Multimodal', 'Open Weights', 2026, 'Open Weights', 'Open-weights Multimodal model developed by VideoRebirth AI.', 'VideoRebirthAI image text to video architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("VideoRebirthAI/hyperflow-h3-flash", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("VideoRebirthAI/hyperflow-h3-flash")', 'Trending Score: 167, Likes: 175, Downloads: 110,752', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash', '[{"url":"https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash","text":"VideoRebirthAI/hyperflow-h3-flash on Hugging Face"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -4557,47 +3678,6 @@ VALUES ('indra-ocr', 'DataLab', 'Model', 'Computer Vision', 'OpenRAIL', 2026, 'O
 
 model = AutoModelForCausalLM.from_pretrained("datalab-to/indra-ocr", device_map="auto")
 tokenizer = AutoTokenizer.from_pretrained("datalab-to/indra-ocr")', 'Trending Score: 190, Likes: 192, Downloads: 1,811', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/datalab-to/indra-ocr', '[{"url":"https://huggingface.co/datalab-to/indra-ocr","text":"datalab-to/indra-ocr on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Inkling', 'Thinking Machines', 'Model', 'Research', 'Open Weights', 2026, '1000k Context · Open Model', 'Frontier Research model by Thinking Machines benchmarked on Artificial Analysis with an Intelligence Index of 12.5 and a verified 1000k Context window.', 'Open-weights frontier neural architecture developed by Thinking Machines, featuring native 1000k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/inkling', 'Context Window: 1000k Context, Intelligence Index: 12.5, Benchmarked on Artificial Analysis Leaderboard', 'Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.', 'https://artificialanalysis.ai/models/inkling', '[{"url":"https://artificialanalysis.ai/models/inkling","text":"Inkling on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/inkling/providers","text":"Inkling Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Inkling-2-Mini', 'Thinking Machines', 'Model', 'Multimodal', 'Apache-2.0', 2026, 'Open Weights', 'Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times w.', 'thinkingmachines image text to text architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("thinkingmachines/Inkling-2-Mini", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("thinkingmachines/Inkling-2-Mini")', 'Context Window: 1049k Context, Available across global OpenRouter inference nodes.', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/thinkingmachines/Inkling-2-Mini', '[{"url":"https://huggingface.co/thinkingmachines/Inkling-2-Mini","text":"thinkingmachines/Inkling-2-Mini on Hugging Face"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -4756,66 +3836,6 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('K-EXAONE 2.0', 'LG AI Research', 'Model', 'Research', 'Open Weights', 2026, '262k Context · Open Model', 'Frontier Research model by LG AI Research benchmarked on Artificial Analysis with an Intelligence Index of 7.6 and a verified 262k Context window.', 'Open-weights frontier neural architecture developed by LG AI Research, featuring native 262k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/k-exaone-2-0', 'Context Window: 262k Context, Intelligence Index: 7.6, Benchmarked on Artificial Analysis Leaderboard', 'Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.', 'https://artificialanalysis.ai/models/k-exaone-2-0', '[{"url":"https://artificialanalysis.ai/models/k-exaone-2-0","text":"K-EXAONE 2.0 on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/k-exaone-2-0/providers","text":"K-EXAONE 2.0 Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('K2 Horizon 7B', 'Institute of Foundation Models', 'Model', 'Research', 'Open Weights', 2026, '524k Context · Open Model', 'Frontier Research model by Institute of Foundation Models benchmarked on Artificial Analysis with an Intelligence Index of 10.6 and a verified 524k Context window.', 'Open-weights frontier neural architecture developed by Institute of Foundation Models, featuring native 524k Context token window support and optimized reasoning chains.', 'Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/k2-horizon-7b', 'Context Window: 524k Context, Intelligence Index: 10.6, Benchmarked on Artificial Analysis Leaderboard', 'Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.', 'https://artificialanalysis.ai/models/k2-horizon-7b', '[{"url":"https://artificialanalysis.ai/models/k2-horizon-7b","text":"K2 Horizon 7B on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/k2-horizon-7b/providers","text":"K2 Horizon 7B Inference Providers"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Kandinsky-ImageSR-2.0', 'Kandinsky Lab', 'Model', 'Image Generation', 'MIT', 2026, 'Open Weights', 'High-fidelity generative image super-resolution model developed by Kandinsky Lab.', 'kandinskylab image to image architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("kandinskylab/Kandinsky-ImageSR-2.0", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("kandinskylab/Kandinsky-ImageSR-2.0")', 'Trending Score: 141, Likes: 186, Downloads: 582', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0', '[{"url":"https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0","text":"kandinskylab/Kandinsky-ImageSR-2.0 on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('Keras', 'Google DeepMind', 'Framework', 'MLOps', 'Apache-2.0', 2015, 'N/A', 'A high-level deep learning API that runs on top of TensorFlow, JAX, or PyTorch, designed for fast experimentation with a human-centric design philosophy.', 'Multi-backend deep learning API (TF/JAX/PyTorch) with layer, model, and optimizer abstractions.', 'import keras
 model = keras.Sequential([
   keras.layers.Dense(64, activation=''relu''),
@@ -4927,69 +3947,6 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Ko-MultimodalMind2Web', 'KORMo-VL', 'Dataset', 'Computer Vision', 'CC-BY-4.0', 2026, 'n<1K', '🇰🇷 Ko-MultimodalMind2Web An offline Korean web-agent benchmark, built manually by native Korean annotators. 549 tasks · ️ 12,905 scored steps · 144 websites.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("KORMo-VL/Ko-MultimodalMind2Web")', 'Trending Score: 18, Likes: 24, Downloads: 70', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/KORMo-VL/Ko-MultimodalMind2Web', '[{"url":"https://huggingface.co/datasets/KORMo-VL/Ko-MultimodalMind2Web","text":"KORMo-VL/Ko-MultimodalMind2Web on Hugging Face Datasets"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Ko-Online-Mind2Web', 'KORMo-VL', 'Dataset', 'NLP', 'CC-BY-4.0', 2026, 'n<1K', '🇰🇷 Ko-Online-Mind2Web A live Korean web-agent benchmark, built manually by native Korean annotators. 312 tasks · 104 websites · ️ ~480 annotator-hours · L.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("KORMo-VL/Ko-Online-Mind2Web")', 'Trending Score: 18, Likes: 19, Downloads: 23', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web', '[{"url":"https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web","text":"KORMo-VL/Ko-Online-Mind2Web on Hugging Face Datasets"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Ko-Screenspot', 'KORMo-VL', 'Dataset', 'Computer Vision', 'CC-BY-4.0', 2026, 'n<1K', '🇰🇷 Ko-Screenspot A Korean GUI grounding benchmark, built manually by native Korean annotators. 3,319 samples · 142 websites · ️ ~480 annotator-hours · GUI.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("KORMo-VL/Ko-Screenspot")', 'Trending Score: 19, Likes: 21, Downloads: 67', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/KORMo-VL/Ko-Screenspot', '[{"url":"https://huggingface.co/datasets/KORMo-VL/Ko-Screenspot","text":"KORMo-VL/Ko-Screenspot on Hugging Face Datasets"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('Kokoro-82M', 'Hexgrad', 'Model', 'Audio', 'Apache-2.0', 2025, '82M params', 'Hexgrad''s open-weights 82M parameter text-to-speech model producing studio-quality English and multilingual voice audio in real time on CPUs.', 'StyleTTS 2 architecture with ISTFT vocoder.', 'from kokoro import KPipeline
 pipeline = KPipeline(lang_code=''a'')
 generator = pipeline("Hello, welcome to AiVerse!", voice=''af_heart'', speed=1.0)', 'Real-time factor < 0.1 on modern consumer CPUs; highly ranked on TTS Arena.', 'Trained primarily on English and select Romance languages.', 'https://huggingface.co/hexgrad/Kokoro-82M', '[{"url":"https://huggingface.co/hexgrad/Kokoro-82M","text":"Kokoro Model Card"}]'::jsonb, true, true)
@@ -5015,28 +3972,6 @@ VALUES ('Kolibri-1', 'Aleph Alpha', 'Model', 'NLP', 'Apache-2.0', 2026, 'Open We
 
 model = AutoModelForCausalLM.from_pretrained("Aleph-Alpha/Kolibri-1", device_map="auto")
 tokenizer = AutoTokenizer.from_pretrained("Aleph-Alpha/Kolibri-1")', 'Trending Score: 398, Likes: 407, Downloads: 1,135', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/Aleph-Alpha/Kolibri-1', '[{"url":"https://huggingface.co/Aleph-Alpha/Kolibri-1","text":"Aleph-Alpha/Kolibri-1 on Hugging Face"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Kolibri-1.1', 'Aleph Alpha', 'Model', 'NLP', 'Apache-2.0', 2026, 'Open Weights', 'Open-weights NLP model developed by Aleph Alpha.', 'Aleph-Alpha text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("Aleph-Alpha/Kolibri-1.1", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("Aleph-Alpha/Kolibri-1.1")', 'Trending Score: 115, Likes: 153, Downloads: 837', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/Aleph-Alpha/Kolibri-1.1', '[{"url":"https://huggingface.co/Aleph-Alpha/Kolibri-1.1","text":"Aleph-Alpha/Kolibri-1.1 on Hugging Face"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -5269,214 +4204,7 @@ ON CONFLICT (name) DO UPDATE SET
   approved = true;
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('LFM3-1.7B', 'Liquid AI', 'Model', 'NLP', 'Open Weights', 2026, '1.7B params', 'A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may.', 'LiquidAI text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("LiquidAI/LFM3-1.7B", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("LiquidAI/LFM3-1.7B")', 'Context Window: 262k Context, Available across global OpenRouter inference nodes.', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/LiquidAI/LFM3-1.7B', '[{"url":"https://huggingface.co/LiquidAI/LFM3-1.7B","text":"LiquidAI/LFM3-1.7B on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('LFM3-Audio-2B', 'Liquid AI', 'Model', 'Audio', 'Open Weights', 2026, '2B params', 'Open-weights Audio model developed by Liquid AI.', 'LiquidAI any to any architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("LiquidAI/LFM3-Audio-2B", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("LiquidAI/LFM3-Audio-2B")', 'Trending Score: 164, Likes: 165, Downloads: 4,790', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/LiquidAI/LFM3-Audio-2B', '[{"url":"https://huggingface.co/LiquidAI/LFM3-Audio-2B","text":"LiquidAI/LFM3-Audio-2B on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('LFM3-Omni-2B', 'Liquid AI', 'Model', 'Multimodal', 'Open Weights', 2026, '2B params', 'Open-weights Multimodal model developed by Liquid AI.', 'LiquidAI any to any architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("LiquidAI/LFM3-Omni-2B", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("LiquidAI/LFM3-Omni-2B")', 'Trending Score: 216, Likes: 221, Downloads: 3,080', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/LiquidAI/LFM3-Omni-2B', '[{"url":"https://huggingface.co/LiquidAI/LFM3-Omni-2B","text":"LiquidAI/LFM3-Omni-2B on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('LFM3-VL-2B', 'Liquid AI', 'Model', 'Multimodal', 'Open Weights', 2026, '2B params', 'Open-weights Multimodal model developed by Liquid AI.', 'LiquidAI image text to text architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("LiquidAI/LFM3-VL-2B", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("LiquidAI/LFM3-VL-2B")', 'Trending Score: 180, Likes: 182, Downloads: 8,091', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/LiquidAI/LFM3-VL-2B', '[{"url":"https://huggingface.co/LiquidAI/LFM3-VL-2B","text":"LiquidAI/LFM3-VL-2B on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('LightOnOCR-3-Demo', 'LightOn AI', 'Platform', 'Computer Vision', 'Community Hosted', 2026, 'GRADIO Platform', 'Interactive document optical character recognition demonstration showcasing LightOn AI''s LightOnOCR-3 model.', 'GRADIO cloud runtime container with interactive browser interface.', 'Launch and explore the platform directly in your browser: https://huggingface.co/spaces/lightonai/LightOnOCR-3-Demo', 'Trending Score: 43, Community Likes: 45', 'Cloud container subject to community traffic quotas and queue times.', 'https://huggingface.co/spaces/lightonai/LightOnOCR-3-Demo', '[{"url":"https://huggingface.co/spaces/lightonai/LightOnOCR-3-Demo","text":"lightonai/LightOnOCR-3-Demo on Hugging Face Spaces"}]'::jsonb, true, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Ling 3.2 Flash', 'InclusionAI', 'Model', 'Multimodal', 'Proprietary', 2026, '1049k Context · Available via API', 'Hybrid reasoning multimodal model from InclusionAI supporting text and up to 200 images across a 1M-token context window.', 'Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.', 'import OpenAI from "openai";
-const openai = new OpenAI({
-  baseURL: "https://openrouter.ai/api/v1",
-  apiKey: process.env.OPENROUTER_API_KEY
-});
-const response = await openai.chat.completions.create({
-  model: "inclusionai/ling-3.2-flash",
-  messages: [{ role: "user", content: "Hello!" }]
-});', 'Context Window: 1049k Context, Available across global OpenRouter inference nodes.', 'Requires OpenRouter API key and token credits.', 'https://openrouter.ai/inclusionai/ling-3.2-flash', '[{"url":"https://openrouter.ai/inclusionai/ling-3.2-flash","text":"inclusionAI: Ling 3.2 Flash on OpenRouter"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('Ling-3.2-air', 'InclusionAI', 'Model', 'NLP', 'MIT', 2026, 'Open Weights', 'Open-weights NLP model developed by InclusionAI.', 'inclusionAI transformer architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("inclusionAI/Ling-3.2-air", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("inclusionAI/Ling-3.2-air")', 'Trending Score: 103, Likes: 115, Downloads: 0', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/inclusionAI/Ling-3.2-air', '[{"url":"https://huggingface.co/inclusionAI/Ling-3.2-air","text":"inclusionAI/Ling-3.2-air on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('LingSante 3.1 Air VL', 'InclusionAI', 'Model', 'Multimodal', 'Proprietary', 2026, '131k Context · Available via API', 'LingSante 3.1 Air VL is inclusionAI''s medical vision-language model, a 124B total / 5.5B active MoE.', 'Modern foundation model hosted on OpenRouter with native 131k Context support and structured output generation.', 'import OpenAI from "openai";
-const openai = new OpenAI({
-  baseURL: "https://openrouter.ai/api/v1",
-  apiKey: process.env.OPENROUTER_API_KEY
-});
-const response = await openai.chat.completions.create({
-  model: "inclusionai/lingsante-3.1-air-vl",
-  messages: [{ role: "user", content: "Hello!" }]
-});', 'Context Window: 131k Context, Available across global OpenRouter inference nodes.', 'Requires OpenRouter API key and token credits.', 'https://openrouter.ai/inclusionai/lingsante-3.1-air-vl', '[{"url":"https://openrouter.ai/inclusionai/lingsante-3.1-air-vl","text":"inclusionAI: LingSante 3.1 Air VL on OpenRouter"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('LingSante-3.1-flash', 'InclusionAI', 'Model', 'NLP', 'MIT', 2026, 'Open Weights', 'Open-weights NLP model developed by InclusionAI.', 'inclusionAI text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
-
-model = AutoModelForCausalLM.from_pretrained("inclusionAI/LingSante-3.1-flash", device_map="auto")
-tokenizer = AutoTokenizer.from_pretrained("inclusionAI/LingSante-3.1-flash")', 'Trending Score: 90, Likes: 99, Downloads: 397', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/inclusionAI/LingSante-3.1-flash', '[{"url":"https://huggingface.co/inclusionAI/LingSante-3.1-flash","text":"inclusionAI/LingSante-3.1-flash on Hugging Face"}]'::jsonb, false, true)
-ON CONFLICT (name) DO UPDATE SET
-  org = EXCLUDED.org,
-  type = EXCLUDED.type,
-  task = EXCLUDED.task,
-  license = EXCLUDED.license,
-  year = EXCLUDED.year,
-  size = EXCLUDED.size,
-  summary = EXCLUDED.summary,
-  architecture = EXCLUDED.architecture,
-  usage = EXCLUDED.usage,
-  benchmarks = EXCLUDED.benchmarks,
-  limitations = EXCLUDED.limitations,
-  url = EXCLUDED.url,
-  citations = EXCLUDED.citations,
-  popular = EXCLUDED.popular,
-  approved = true;
-
-INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
-VALUES ('LingSante-MedGuard', 'InclusionAI', 'Dataset', 'Computer Vision', 'Open Data', 2026, '10K<n<100K', 'LingSante MedGuardBench English | 中文 Technical Report · PDF · Data Files · Quick Start · Citation LingSante MedGuardBench evaluates medical AI responses for safety, c.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
-
-dataset = load_dataset("inclusionAI/LingSante-MedGuard")', 'Trending Score: 11, Likes: 34, Downloads: 159', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/inclusionAI/LingSante-MedGuard', '[{"url":"https://huggingface.co/datasets/inclusionAI/LingSante-MedGuard","text":"inclusionAI/LingSante-MedGuard on Hugging Face Datasets"}]'::jsonb, false, true)
 ON CONFLICT (name) DO UPDATE SET
   org = EXCLUDED.org,
   type = EXCLUDED.type,
@@ -5829,3 +4557,1611 @@ ON CONFLICT (name) DO UPDATE SET
   citations = EXCLUDED.citations,
   popular = EXCLUDED.popular,
   approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('LMSYS Chatbot Arena Conversations', 'LMSYS Org', 'Dataset', 'NLP', 'LMSYS Terms / Research', 2024, '1,000,000+ battles', 'Open dataset of over 1 million real-world pairwise prompt conversations and human preference votes collected from the LMSYS Chatbot Arena.', 'Crowdsourced human side-by-side preference votes with model identities revealed post-vote.', 'from datasets import load_dataset
+ds = load_dataset("lmsys/chatbot_arena_conversations", split="train")', 'Industry standard for calculating ELO ratings of frontier LLMs.', 'Subject to prompt distribution biases of Arena visitors.', 'https://chat.lmsys.org', '[{"url":"https://arxiv.org/abs/2403.04132","text":"LMSYS Chatbot Arena Paper"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Lovable.dev', 'Lovable', 'AI', 'AI Coding', 'Proprietary', 2024, 'N/A', 'Full-stack autonomous AI web application builder that generates complete web apps, database schemas via Supabase, user auth, and deploys live in minutes.', 'Full-stack AI code synthesizer with live Supabase database & GitHub synchronization.', 'Go to lovable.dev, type your app idea (e.g. "Airbnb for pet boarding"), customize components interactively, and deploy live.', 'Generates functional full-stack web applications with database persistence in under 3 minutes.', 'Complex enterprise microservice architectures require manual code export and expansion.', 'https://lovable.dev', '[{"url":"https://lovable.dev","text":"Lovable.dev"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('LTX-2.5', 'Lightricks', 'Model', 'Video Generation', 'Open Weights', 2026, 'Open Weights', 'Open-weights Video Generation model developed by Lightricks.', 'Lightricks image to video architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("Lightricks/LTX-2.5", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("Lightricks/LTX-2.5")', 'Trending Score: 342, Likes: 2,964, Downloads: 1,526,928', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/Lightricks/LTX-2.5', '[{"url":"https://huggingface.co/Lightricks/LTX-2.5","text":"Lightricks/LTX-2.5 on Hugging Face"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('LTX-Video', 'Lightricks', 'Model', 'Video Generation', 'Apache-2.0', 2024, '2B params', 'Lightricks'' open real-time video foundation model capable of generating high-definition 24fps video in under 5 seconds on commercial GPUs.', 'Spatial-temporal DiT with distilled multi-step rectified flow.', 'from diffusers import LTXPipeline
+pipe = LTXPipeline.from_pretrained("Lightricks/LTX-Video", torch_dtype=torch.bfloat16)', 'Generates 5-second video in ~4 seconds on a single NVIDIA A100.', 'Lower maximum resolution (768x512) before upscaling.', 'https://github.com/Lightricks/LTX-Video', '[{"url":"https://www.lightricks.com/ltx-video","text":"LTX-Video Announcement"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Luma Dream Machine', 'Luma AI', 'AI', 'Video Generation', 'Proprietary', 2024, 'N/A', 'Luma AI''s fast and high-quality video generation model that creates realistic, physically accurate video clips from text prompts or still images.', 'Web Application (Proprietary video diffusion model with physics-aware generation)', 'Visit lumalabs.ai/dream-machine to generate videos from text or image inputs.', 'N/A', 'Free tier has limited monthly generations; longer clips require paid credits.', 'https://lumalabs.ai/dream-machine', '[{"url":"https://lumalabs.ai/dream-machine","text":"Luma Dream Machine"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('lunara-art-eval', 'Moonworks', 'Dataset', 'Computer Vision', 'Apache-2.0', 2026, '1K<n<10K', 'Image-generation evaluation dataset by Moonworks containing 8,000 curated samples for artistic intelligence benchmarking.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
+
+dataset = load_dataset("moonworks/lunara-art-eval")', 'Trending Score: 26, Likes: 43, Downloads: 1,878', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/moonworks/lunara-art-eval', '[{"url":"https://huggingface.co/datasets/moonworks/lunara-art-eval","text":"moonworks/lunara-art-eval on Hugging Face Datasets"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MATH-500', 'OpenAI', 'Dataset', 'Research', 'MIT', 2024, '500 competition problems', 'Standardized 500-problem evaluation benchmark subset of the original MATH competition dataset used to measure multi-step mathematical reasoning in frontier models.', 'Challenging math competition problems spanning algebra, geometry, number theory, and calculus.', 'from datasets import load_dataset
+ds = load_dataset("HuggingFaceH4/MATH-500", split="test")', 'Primary benchmark for OpenAI o1, o3-mini, and DeepSeek-R1 reasoning comparisons.', 'Static problem set creates potential risk of training data contamination over time.', 'https://huggingface.co/datasets/HuggingFaceH4/MATH-500', '[{"url":"https://arxiv.org/abs/2103.03874","text":"MATH Benchmark Paper"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MathVista', 'UCLA & UW', 'Dataset', 'Research', 'CC-BY-SA-4.0', 2023, '6,141 Multimodal Reasoning Tasks', 'Pioneering multimodal mathematical reasoning benchmark compiled by UCLA, University of Washington, and Microsoft, comprising 6,141 diverse tasks requiring fine-grained visual understanding and math logic.', 'Structured multimodal benchmark aggregating 28 existing mathematical datasets alongside 3 newly created visual challenge subsets.', 'from datasets import load_dataset
+ds = load_dataset("AI4Math/MathVista", split="testmini")
+print(ds[0]["question"], ds[0]["image"])', 'Standard evaluation benchmark for GPT-4o, Claude 3.5 Sonnet, Gemini 1.5 Pro, and open VLMs assessing visual chart, geometry, and arithmetic reasoning.', 'Testmini split contains 1,000 problems, while full test set contains 5,141; evaluation requires OCR robustness and spatial diagram awareness.', 'https://mathvista.github.io', '[{"url":"https://mathvista.github.io","text":"MathVista Project Page & Leaderboard"},{"url":"https://huggingface.co/datasets/AI4Math/MathVista","text":"MathVista Dataset on Hugging Face"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Meta AI', 'Meta AI', 'AI', 'NLP', 'Proprietary', 2023, 'N/A', 'Meta''s smart assistant integrated into WhatsApp, Instagram, Facebook, and Messenger, capable of answering questions and generating images.', 'Chatbot Integration (Powered by Llama 3 models)', 'Use it directly inside Meta''s messaging apps or at meta.ai.', 'N/A', 'Feature availability varies by country and platform.', 'https://www.meta.ai', '[{"url":"https://about.fb.com/news/2023/09/introducing-ai-experiences-across-our-family-of-apps-and-devices/","text":"Meta AI Announcement"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('microduck-arena', 'Pollen Robotics', 'Platform', 'Multimodal', 'Community Hosted', 2026, 'DOCKER Platform', 'Interactive multimodal showcase hosted by Pollen Robotics on Hugging Face Spaces.', 'DOCKER cloud runtime container with interactive browser interface.', 'Launch and explore the platform directly in your browser: https://huggingface.co/spaces/pollen-robotics/microduck-arena', 'Trending Score: 31, Community Likes: 32', 'Cloud container subject to community traffic quotas and queue times.', 'https://huggingface.co/spaces/pollen-robotics/microduck-arena', '[{"url":"https://huggingface.co/spaces/pollen-robotics/microduck-arena","text":"pollen-robotics/microduck-arena on Hugging Face Spaces"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('microduck-simulator', 'Pollen Robotics', 'Platform', 'Multimodal', 'Community Hosted', 2026, 'DOCKER Platform', 'Interactive multimodal showcase hosted by Pollen Robotics on Hugging Face Spaces.', 'DOCKER cloud runtime container with interactive browser interface.', 'Launch and explore the platform directly in your browser: https://huggingface.co/spaces/pollen-robotics/microduck-simulator', 'Trending Score: 225, Community Likes: 435', 'Cloud container subject to community traffic quotas and queue times.', 'https://huggingface.co/spaces/pollen-robotics/microduck-simulator', '[{"url":"https://huggingface.co/spaces/pollen-robotics/microduck-simulator","text":"pollen-robotics/microduck-simulator on Hugging Face Spaces"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Microsoft Copilot', 'Microsoft', 'AI', 'NLP', 'Proprietary', 2023, 'N/A', 'Microsoft''s AI assistant (formerly Bing Chat), integrated with Windows and Microsoft 365, combining GPT-4 with real-time web search.', 'Web Application / OS Integration (Powered by GPT-4 and Bing Search)', 'Visit copilot.microsoft.com or use it directly in Windows 11 / Edge.', 'N/A', 'Can be slow during peak times, responses are sometimes limited in length.', 'https://copilot.microsoft.com', '[{"url":"https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/","text":"Copilot Announcement"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Midjourney', 'Midjourney', 'AI', 'Image Generation', 'Proprietary', 2022, 'N/A', 'An AI image generation service known for producing highly artistic and aesthetically striking images from text prompts, operated via Discord.', 'Web Application / Discord Bot (Proprietary diffusion model)', 'Join the Midjourney Discord server at discord.gg/midjourney and use /imagine commands.', 'N/A', 'Requires a paid subscription; primarily Discord-based; limited control over prompt precision.', 'https://www.midjourney.com', '[{"url":"https://www.midjourney.com","text":"Midjourney"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Midjourney v6', 'Midjourney', 'Model', 'Image Generation', 'Proprietary', 2023, 'N/A', 'A highly advanced text-to-image AI capable of generating photorealistic imagery, complex compositions, and readable text within images.', 'Latent diffusion model.', '# Midjourney does not offer an official public API.
+# Usage is primarily through their Discord bot or web interface.
+/imagine prompt: A futuristic cyberpunk city in the rain, highly detailed --v 6.0', 'N/A (Subjective visual quality leader)', 'No official API, requires Discord/web interface, paid subscription only.', 'https://www.midjourney.com/', '[{"url":"https://www.midjourney.com/","text":"Midjourney Alpha"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MiMo-V2.6-Distill-Qwen-9B', 'Xiaomi (MiMo)', 'Model', 'Multimodal', 'MIT', 2026, '9B params', 'Open-weights Multimodal model developed by Xiaomi (MiMo).', 'XiaomiMiMo image text to text architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B")', 'Trending Score: 513, Likes: 524, Downloads: 8,839', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B', '[{"url":"https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B","text":"XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B on Hugging Face"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MiMo-V2.6-Pro', 'Xiaomi (MiMo)', 'Model', 'NLP', 'Open Weights', 2026, '1M Context · Open Model', 'Xiaomi (MiMo)''s frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 30, Briefcase Elo of 1512, and a massive 1M context window.', 'Open-weights frontier neural architecture developed by Xiaomi (MiMo), featuring native 1M token window support, optimized reasoning chains, and low-latency inference throughput (49 tok/s).', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("Xiaomi/mimo-v2-6-pro", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("Xiaomi/mimo-v2-6-pro")', 'Intelligence Index: 30, Briefcase Elo: 1512, Accuracy: 35%, Non-Hallucination: 40%, FrontierCode: 24%, AutomationBench: 59%, TerminalBench 4: 35%, HLE Diamond: 15%, Speed: 49 tok/s, Context Window: 1M', 'High memory requirements for local execution (1M context); recommended deployment on multi-GPU tensor-parallel nodes or vLLM clusters.', 'https://artificialanalysis.ai/models/mimo-v2-6-pro', '[{"url":"https://artificialanalysis.ai/models/mimo-v2-6-pro","text":"MiMo-V2.6-Pro on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/mimo-v2-6-pro/providers","text":"MiMo-V2.6-Pro Inference Providers"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MiMo-V2.6-Pro-RL', 'Xiaomi (MiMo)', 'Model', 'NLP', 'MIT', 2026, 'Open Weights', 'Open-weights NLP model developed by Xiaomi (MiMo).', 'XiaomiMiMo text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("XiaomiMiMo/MiMo-V2.6-Pro-RL", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("XiaomiMiMo/MiMo-V2.6-Pro-RL")', 'Trending Score: 519, Likes: 530, Downloads: 74,497', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL', '[{"url":"https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL","text":"XiaomiMiMo/MiMo-V2.6-Pro-RL on Hugging Face"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MiMo-V2.6-RL-oss', 'Xiaomi (MiMo)', 'Dataset', 'AI Coding', 'Apache-2.0', 2026, '1K<n<10K', 'Agentic RL Environments RL training environments for LLM agents. Domain Task Family Verifier Code Software engineering Executable tests Cyber Vulnerability re.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
+
+dataset = load_dataset("XiaomiMiMo/MiMo-V2.6-RL-oss")', 'Trending Score: 320, Likes: 324, Downloads: 973', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/XiaomiMiMo/MiMo-V2.6-RL-oss', '[{"url":"https://huggingface.co/datasets/XiaomiMiMo/MiMo-V2.6-RL-oss","text":"XiaomiMiMo/MiMo-V2.6-RL-oss on Hugging Face Datasets"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MiniCPM-V-4.7-1B', 'OpenBMB', 'Model', 'Multimodal', 'Apache-2.0', 2026, '1B params', 'Open-weights Multimodal model developed by OpenBMB.', 'openbmb image text to text architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("openbmb/MiniCPM-V-4.7-1B", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("openbmb/MiniCPM-V-4.7-1B")', 'Trending Score: 275, Likes: 369, Downloads: 8,822', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/openbmb/MiniCPM-V-4.7-1B', '[{"url":"https://huggingface.co/openbmb/MiniCPM-V-4.7-1B","text":"openbmb/MiniCPM-V-4.7-1B on Hugging Face"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MiniCPM-V-4.7-35B-A3B', 'OpenBMB', 'Model', 'Multimodal', 'Apache-2.0', 2026, '35B params', 'Open-weights Multimodal model developed by OpenBMB.', 'openbmb image text to text architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("openbmb/MiniCPM-V-4.7-35B-A3B", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("openbmb/MiniCPM-V-4.7-35B-A3B")', 'Trending Score: 428, Likes: 473, Downloads: 630', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B', '[{"url":"https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B","text":"openbmb/MiniCPM-V-4.7-35B-A3B on Hugging Face"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MiniCPM5-2B', 'OpenBMB', 'Model', 'NLP', 'Apache-2.0', 2026, '2B params', 'Open-weights NLP model developed by OpenBMB.', 'openbmb text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("openbmb/MiniCPM5-2B", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("openbmb/MiniCPM5-2B")', 'Trending Score: 568, Likes: 690, Downloads: 2,879', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/openbmb/MiniCPM5-2B', '[{"url":"https://huggingface.co/openbmb/MiniCPM5-2B","text":"openbmb/MiniCPM5-2B on Hugging Face"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MiniMax-M3.1-Flash', 'MiniMax', 'Model', 'NLP', 'Open Weights', 2026, '1M Context · Open Model', 'MiniMax''s frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 29, Briefcase Elo of 1475, and a massive 1M context window.', 'Open-weights frontier neural architecture developed by MiniMax, featuring native 1M token window support, optimized reasoning chains, and low-latency inference throughput (119 tok/s).', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("MiniMax/minimax-m3-1-flash", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("MiniMax/minimax-m3-1-flash")', 'Intelligence Index: 29, Briefcase Elo: 1475, Accuracy: 45%, Non-Hallucination: 6%, FrontierCode: 21%, AutomationBench: 73%, TerminalBench 4: 26%, HLE Diamond: 28%, Speed: 119 tok/s, Context Window: 1M', 'High memory requirements for local execution (1M context); recommended deployment on multi-GPU tensor-parallel nodes or vLLM clusters.', 'https://artificialanalysis.ai/models/minimax-m3-1-flash', '[{"url":"https://artificialanalysis.ai/models/minimax-m3-1-flash","text":"MiniMax-M3.1-Flash on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/minimax-m3-1-flash/providers","text":"MiniMax-M3.1-Flash Inference Providers"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Mistral 7B', 'Mistral AI', 'Model', 'NLP', 'Apache-2.0', 2023, '7B params', 'A highly efficient 7B parameter open-source model that outperforms Llama 2 13B on most benchmarks using sliding window attention and grouped query attention.', 'Transformer decoder with sliding window attention (SWA) and grouped query attention (GQA).', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+model = AutoModelForCausalLM.from_pretrained("mistralai/Mistral-7B-Instruct-v0.2")
+tokenizer = AutoTokenizer.from_pretrained("mistralai/Mistral-7B-Instruct-v0.2")', 'MMLU: 60.1%, outperforms Llama 2 13B on most tasks', 'Smaller size limits complex reasoning, no native multimodal support.', 'https://mistral.ai/', '[{"url":"https://arxiv.org/abs/2310.06825","text":"Mistral 7B Paper"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Mistral Large', 'Mistral AI', 'Model', 'NLP', 'Proprietary', 2024, 'N/A', 'Mistral AI''s flagship proprietary model, competitive with GPT-4 on reasoning, coding, and multilingual tasks.', 'Large-scale transformer with advanced instruction tuning.', 'from mistralai.client import MistralClient
+client = MistralClient(api_key="YOUR_API_KEY")
+response = client.chat(
+  model="mistral-large-latest",
+  messages=[{"role": "user", "content": "Explain quantum entanglement."}]
+)', 'MMLU: 81.2%, MATH: 45.0%', 'Proprietary API, pay-per-use pricing.', 'https://mistral.ai/news/mistral-large/', '[{"url":"https://mistral.ai/news/mistral-large/","text":"Mistral Large Announcement"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Mistral Large 2 (123B)', 'Mistral AI', 'Model', 'NLP', 'Mistral Research License / Commercial', 2024, '123B params', 'Mistral AI''s 123-billion parameter flagship model with 128k context window, advanced multilingual fluency in 80+ languages, and top code generation.', 'Dense Transformer with 128k context window and enhanced function calling.', 'from mistralai import Mistral
+client = Mistral(api_key="API_KEY")
+response = client.chat.complete(
+  model="mistral-large-latest",
+  messages=[{"role": "user", "content": "Analyze economic trends."}]
+)', 'MMLU: 84.0%, HumanEval: 92.0%, GSM8K: 91.2%', 'Commercial weights require paid enterprise license.', 'https://mistral.ai/news/mistral-large-2407/', '[{"url":"https://mistral.ai/news/mistral-large-2407/","text":"Mistral Large 2 Announcement"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Mistral Large 4', 'Mistral AI', 'Model', 'NLP', 'Open Weights', 2026, '1M Context · Open Model', 'Mistral AI''s frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 26, Briefcase Elo of 1350, and a massive 1M context window.', 'Open-weights frontier neural architecture developed by Mistral AI, featuring native 1M token window support, optimized reasoning chains, and low-latency inference throughput (161 tok/s).', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("Mistral/mistral-large-4-high", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("Mistral/mistral-large-4-high")', 'Intelligence Index: 26, Briefcase Elo: 1350, Accuracy: 26%, Non-Hallucination: 72%, FrontierCode: 15%, AutomationBench: 58%, TerminalBench 4: 25%, HLE Diamond: 17%, Speed: 161 tok/s, Context Window: 1M', 'High memory requirements for local execution (1M context); recommended deployment on multi-GPU tensor-parallel nodes or vLLM clusters.', 'https://artificialanalysis.ai/models/mistral-large-4', '[{"url":"https://artificialanalysis.ai/models/mistral-large-4","text":"Mistral Large 4 (high) on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/mistral-large-4/providers","text":"Mistral Large 4 (high) Inference Providers"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Mistral Le Chat', 'Mistral AI', 'AI', 'NLP', 'Proprietary', 2024, 'N/A', 'A fast and capable conversational AI assistant by Mistral AI, built on their own open-weight models with a focus on efficiency.', 'Web Application / Conversational Agent (Powered by Mistral Large / Mistral Small)', 'Visit chat.mistral.ai to interact via the web interface.', 'N/A', 'Smaller ecosystem compared to OpenAI or Google; some advanced features require a paid plan.', 'https://chat.mistral.ai', '[{"url":"https://chat.mistral.ai","text":"Mistral Le Chat"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Mixtral 8x7B', 'Mistral AI', 'Model', 'NLP', 'Apache-2.0', 2023, '46.7B total params (12.9B active)', 'Mistral AI''s sparse mixture-of-experts model that uses 8 expert networks but only activates 2 per token, delivering 70B-class performance at lower inference cost.', 'Sparse Mixture-of-Experts (SMoE) with 8 expert FFN layers, activating 2 per token.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+model = AutoModelForCausalLM.from_pretrained("mistralai/Mixtral-8x7B-Instruct-v0.1")
+tokenizer = AutoTokenizer.from_pretrained("mistralai/Mixtral-8x7B-Instruct-v0.1")', 'MMLU: 70.6%, HumanEval: 40.2%', 'Large total parameter count, complex deployment for MoE routing.', 'https://mistral.ai/', '[{"url":"https://arxiv.org/abs/2401.04088","text":"Mixtral of Experts Paper"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MMBench', 'OpenDataLab', 'Dataset', 'Multimodal', 'CC-BY-4.0', 2023, '3,000 Questions · 20 Capability Dimensions', 'Comprehensive bilingual vision-language benchmark developed by OpenDataLab, evaluating perception and reasoning across 20 distinct ability dimensions using CircularEval to neutralize position bias.', 'Bilingual (English and Chinese) hierarchical evaluation dataset with CircularEval evaluation methodology testing option shuffling stability.', 'from datasets import load_dataset
+ds = load_dataset("opencompass/MMBench", "en", split="test")
+print(ds[0]["question"], ds[0]["category"])', 'Standard benchmark on OpenCompass VLM leaderboard assessing object localization, attribute recognition, OCR, social relation, and visual logic.', 'Multiple-choice evaluation format does not directly measure open-ended conversational fluency or multi-turn agent interaction.', 'https://mmbench.opencompass.org.cn', '[{"url":"https://mmbench.opencompass.org.cn","text":"MMBench Official Platform & Leaderboard"},{"url":"https://huggingface.co/datasets/opencompass/MMBench","text":"MMBench on Hugging Face Datasets"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MMLU', 'UC Berkeley (BAIR)', 'Dataset', 'NLP', 'MIT', 2020, '15,908 questions across 57 subjects', 'Massive Multitask Language Understanding — a benchmark covering 57 subjects from STEM to humanities, used to evaluate the knowledge and reasoning of LLMs.', 'Four-choice multiple-choice questions at varying difficulty levels from elementary to professional.', 'from datasets import load_dataset
+dataset = load_dataset("cais/mmlu", "all")
+print(dataset[''test''][0])', 'Human expert baseline: ~89.8%. GPT-4: 86.4%, Claude 3 Opus: 86.8%', 'Multiple-choice format doesn''t capture open-ended generation ability.', 'https://github.com/hendrycks/test', '[{"url":"https://arxiv.org/abs/2009.03300","text":"Hendrycks et al. (2020) - MMLU Paper"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MMLU-Pro', 'TIGER-Lab', 'Dataset', 'NLP', 'MIT', 2026, '10K<n<100K', 'MMLU-Pro Dataset MMLU-Pro dataset is a more robust and challenging massive multi-task understanding dataset tailored to more rigorously benchmark large language model.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
+
+dataset = load_dataset("TIGER-Lab/MMLU-Pro")', 'Trending Score: 30, Likes: 570, Downloads: 226,194', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro', '[{"url":"https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro","text":"TIGER-Lab/MMLU-Pro on Hugging Face Datasets"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Mochi 1', 'Genmo', 'Model', 'Video Generation', 'Apache-2.0', 2024, '10B params', 'Genmo''s open-weights 10B diffusion model for fluid, high-fidelity 480p video generation at 30fps with state-of-the-art prompt motion fidelity.', 'Asymmetric Diffusion Transformer (AsymmDiT) with continuous-time flow matching.', 'from diffusers import MochiPipeline
+pipe = MochiPipeline.from_pretrained("genmo/mochi-1-preview", torch_dtype=torch.bfloat16)', 'High human preference score for prompt adherence in open text-to-video.', 'Requires 4x H100 or aggressive quantization for multi-second rendering.', 'https://github.com/genmoai/models', '[{"url":"https://www.genmo.ai/blog/mochi-1","text":"Mochi 1 Preview"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Modal', 'Modal Labs', 'Platform', 'MLOps', 'Proprietary', 2024, 'Elastic GPU cloud', 'Serverless cloud compute platform designed for running GPU-accelerated Python containers, AI microservices, fine-tuning, and inference in seconds.', 'Containerized serverless runtime with cold starts under 2 seconds.', 'import modal
+app = modal.App("fast-inference")
+@app.function(gpu="A100")
+def generate():
+    return "Generated from serverless GPU"', 'Industry-leading cold start latency for containerized PyTorch and vLLM workloads.', 'Requires Python-centric infrastructure design.', 'https://modal.com', '[{"url":"https://modal.com/docs","text":"Modal Documentation"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MOSS-Image', 'OpenMOSS', 'Platform', 'Image Generation', 'Community Hosted', 2026, 'GRADIO Platform', 'Interactive demo for OpenMOSS''s high-resolution instruction-following image generation and editing suite.', 'GRADIO cloud runtime container with interactive browser interface.', 'Launch and explore the platform directly in your browser: https://huggingface.co/spaces/OpenMOSS-Team/MOSS-Image', 'Trending Score: 34, Community Likes: 34', 'Cloud container subject to community traffic quotas and queue times.', 'https://huggingface.co/spaces/OpenMOSS-Team/MOSS-Image', '[{"url":"https://huggingface.co/spaces/OpenMOSS-Team/MOSS-Image","text":"OpenMOSS-Team/MOSS-Image on Hugging Face Spaces"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MOSS-Image-Base', 'OpenMOSS', 'Model', 'Image Generation', 'Apache-2.0', 2026, 'Open Weights', 'Open-weights Image Generation model developed by OpenMOSS.', 'OpenMOSS-Team text to image architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("OpenMOSS-Team/MOSS-Image-Base", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("OpenMOSS-Team/MOSS-Image-Base")', 'Trending Score: 218, Likes: 226, Downloads: 958', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base', '[{"url":"https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base","text":"OpenMOSS-Team/MOSS-Image-Base on Hugging Face"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MOSS-Image-SFT', 'OpenMOSS', 'Model', 'Image Generation', 'Apache-2.0', 2026, 'Open Weights', 'Open-weights Image Generation model developed by OpenMOSS.', 'OpenMOSS-Team text to image architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("OpenMOSS-Team/MOSS-Image-SFT", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("OpenMOSS-Team/MOSS-Image-SFT")', 'Trending Score: 215, Likes: 223, Downloads: 1,036', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT', '[{"url":"https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT","text":"OpenMOSS-Team/MOSS-Image-SFT on Hugging Face"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MS COCO', 'Microsoft', 'Dataset', 'Computer Vision', 'CC-BY-4.0', 2014, '328K images, ~25GB', 'Microsoft''s benchmark dataset for object detection, segmentation, and captioning with 328K images containing 2.5M labeled object instances.', 'Images with bounding boxes, segmentation masks, keypoints, and 5 captions each.', 'from torchvision.datasets import CocoDetection
+dataset = CocoDetection(
+  root="./data/coco/images/train2017",
+  annFile="./data/coco/annotations/instances_train2017.json"
+)', 'Standard detection benchmark: mAP metric widely used in CV research', 'Object categories limited to 80, some class imbalance.', 'https://cocodataset.org/', '[{"url":"https://arxiv.org/abs/1405.0312","text":"Lin et al. (2014) - COCO Paper"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('multimodal-knowledge-agent', 'Google DeepMind', 'Dataset', 'Computer Vision', 'Apache-2.0', 2026, 'n<1K', 'Multimodal Knowledge Agent (MKA) — 10 Showcase Examples Multimodal Knowledge Agent (MKA) is a benchmark from Google DeepMind for evaluating autonomous AI agents on co.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
+
+dataset = load_dataset("google/multimodal-knowledge-agent")', 'Trending Score: 23, Likes: 27, Downloads: 2,835', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/google/multimodal-knowledge-agent', '[{"url":"https://huggingface.co/datasets/google/multimodal-knowledge-agent","text":"google/multimodal-knowledge-agent on Hugging Face Datasets"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Murf AI', 'Murf AI', 'AI', 'Audio', 'Proprietary', 2020, 'N/A', 'An AI voice generator and text-to-speech studio offering 120+ realistic voices in 20+ languages, with a built-in editor for voiceovers and presentations.', 'Web Application (Proprietary neural TTS model with studio-grade audio processing)', 'Visit murf.ai to type or paste text, choose a voice, and generate and download audio.', 'N/A', 'Free tier has a 10-minute voice generation limit; downloads require a paid plan.', 'https://murf.ai', '[{"url":"https://murf.ai","text":"Murf AI"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Muse Wonder', 'Meta AI', 'Model', 'Multimodal', 'Proprietary', 2026, '1.05M Context · Proprietary Model', 'Meta AI''s frontier multimodal model featured on the Artificial Analysis leaderboard with an Intelligence Index of 43, Briefcase Elo of 1659, and a massive 1.05M context window.', 'Proprietary frontier neural architecture developed by Meta AI, featuring native 1.05M token window support, optimized reasoning chains, and low-latency inference throughput (143 tok/s).', 'import requests
+
+response = requests.post(
+  "https://api.metaai.com/v1/chat/completions",
+  json={"model": "muse-wonder-max", "messages": [{"role": "user", "content": "Benchmark query"}]}
+)', 'Intelligence Index: 43, Briefcase Elo: 1659, Accuracy: 38%, Non-Hallucination: 79%, FrontierCode: 28%, AutomationBench: 68%, TerminalBench 4: 52%, HLE Diamond: 39%, Speed: 143 tok/s, Context Window: 1.05M', 'Proprietary cloud API access via Meta AI developer platform; subject to API rate limits and token pricing ($4/M in, $20/M out).', 'https://artificialanalysis.ai/models/muse-wonder', '[{"url":"https://artificialanalysis.ai/models/muse-wonder","text":"Muse Wonder (max) on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/muse-wonder/providers","text":"Muse Wonder (max) Inference Providers"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Muse Wonder Full', 'Meta AI', 'Model', 'Multimodal', 'Proprietary', 2026, '1M Context · Proprietary Model', 'Meta AI''s frontier multimodal model featured on the Artificial Analysis leaderboard with an Intelligence Index of 50, Briefcase Elo of 1729, and a massive 1M context window.', 'Proprietary frontier neural architecture developed by Meta AI, featuring native 1M token window support, optimized reasoning chains, and low-latency inference throughput (high-speed streaming).', 'import requests
+
+response = requests.post(
+  "https://api.metaai.com/v1/chat/completions",
+  json={"model": "muse-wonder-full-max", "messages": [{"role": "user", "content": "Benchmark query"}]}
+)', 'Intelligence Index: 50, Briefcase Elo: 1729, Accuracy: 41%, Non-Hallucination: 82%, FrontierCode: 38%, AutomationBench: 71%, TerminalBench 4: 57%, HLE Diamond: 49%, Context Window: 1M', 'Proprietary cloud API access via Meta AI developer platform; subject to API rate limits and token pricing ($0/M in, $0/M out).', 'https://artificialanalysis.ai/models/muse-wonder-full', '[{"url":"https://artificialanalysis.ai/models/muse-wonder-full","text":"Muse Wonder Full (max) on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/muse-wonder-full/providers","text":"Muse Wonder Full (max) Inference Providers"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Muse-Spark-Open-816B-A42B', 'Meta AI', 'Model', 'Multimodal', 'Open Weights', 2026, '816B params', 'Open-weights Multimodal model developed by Meta AI.', 'meta-models image text to text architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("meta-models/Muse-Spark-Open-816B-A42B", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("meta-models/Muse-Spark-Open-816B-A42B")', 'Trending Score: 355, Likes: 374, Downloads: 815', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B', '[{"url":"https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B","text":"meta-models/Muse-Spark-Open-816B-A42B on Hugging Face"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('MusicGen', 'Meta AI', 'Model', 'Audio', 'CC-BY-NC-4.0', 2023, '300M to 3.3B params', 'Meta''s controllable text-to-music model that generates high-quality music from text descriptions or melody conditioning.', 'Transformer-based auto-regressive language model operating on EnCodec audio tokens.', 'from audiocraft.models import MusicGen
+model = MusicGen.get_pretrained(''facebook/musicgen-large'')
+model.set_generation_params(duration=8)
+wav = model.generate(["An upbeat jazz piano with drums"])', 'FAD: 4.93 (large model), Fréchet Audio Distance competitive with MusicLM', 'Non-commercial license, 30-second max duration natively.', 'https://github.com/facebookresearch/audiocraft', '[{"url":"https://arxiv.org/abs/2306.05284","text":"Copet et al. (2023) - MusicGen Paper"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Nanbeige4.3-33B', 'Nanbeige', 'Model', 'NLP', 'Apache-2.0', 2026, '33B params', 'Open-weights NLP model developed by Nanbeige.', 'Nanbeige text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("Nanbeige/Nanbeige4.3-33B", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("Nanbeige/Nanbeige4.3-33B")', 'Trending Score: 283, Likes: 283, Downloads: 0', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/Nanbeige/Nanbeige4.3-33B', '[{"url":"https://huggingface.co/Nanbeige/Nanbeige4.3-33B","text":"Nanbeige/Nanbeige4.3-33B on Hugging Face"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Nemotron 3 Ultra', 'NVIDIA', 'Model', 'NLP', 'Open Weights', 2026, '262k Context · Open Model', 'NVIDIA''s frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 12, Briefcase Elo of 877, and a massive 262k context window.', 'Open-weights frontier neural architecture developed by NVIDIA, featuring native 262k token window support, optimized reasoning chains, and low-latency inference throughput (153 tok/s).', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("NVIDIA/nemotron-3-ultra", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("NVIDIA/nemotron-3-ultra")', 'Intelligence Index: 12, Briefcase Elo: 877, Accuracy: 21%, Non-Hallucination: 77%, FrontierCode: 1%, AutomationBench: 3%, TerminalBench 4: 1%, HLE Diamond: 9%, Speed: 153 tok/s, Context Window: 262k', 'High memory requirements for local execution (262k context); recommended deployment on multi-GPU tensor-parallel nodes or vLLM clusters.', 'https://artificialanalysis.ai/models/nvidia-nemotron-3-ultra-550b-a55b', '[{"url":"https://artificialanalysis.ai/models/nvidia-nemotron-3-ultra-550b-a55b","text":"Nemotron 3 Ultra on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/nvidia-nemotron-3-ultra-550b-a55b/providers","text":"Nemotron 3 Ultra Inference Providers"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Nemotron 3.5 Super VL', 'NVIDIA', 'Model', 'Multimodal', 'Open Weights', 2026, '1M Context · Open Model', 'NVIDIA''s frontier multimodal model featured on the Artificial Analysis leaderboard with an Intelligence Index of 14, Briefcase Elo of 999, and a massive 1M context window.', 'Open-weights frontier neural architecture developed by NVIDIA, featuring native 1M token window support, optimized reasoning chains, and low-latency inference throughput (474 tok/s).', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("NVIDIA/nemotron-3-5-super-vl", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("NVIDIA/nemotron-3-5-super-vl")', 'Intelligence Index: 14, Briefcase Elo: 999, Accuracy: 21%, Non-Hallucination: 70%, FrontierCode: 6%, AutomationBench: 15%, TerminalBench 4: 0%, HLE Diamond: 9%, Speed: 474 tok/s, Context Window: 1M', 'High memory requirements for local execution (1M context); recommended deployment on multi-GPU tensor-parallel nodes or vLLM clusters.', 'https://artificialanalysis.ai/models/nemotron-3-5-super-vl', '[{"url":"https://artificialanalysis.ai/models/nemotron-3-5-super-vl","text":"Nemotron 3.5 Super VL on Artificial Analysis Benchmark"},{"url":"https://artificialanalysis.ai/models/nemotron-3-5-super-vl/providers","text":"Nemotron 3.5 Super VL Inference Providers"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Nemotron-3-Diarization', 'NVIDIA', 'Model', 'Audio', 'OpenMDW-1.1', 2026, 'Open Weights', 'Open-weights Audio model developed by NVIDIA.', 'nvidia voice activity detection architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("nvidia/Nemotron-3-Diarization", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("nvidia/Nemotron-3-Diarization")', 'Trending Score: 398, Likes: 565, Downloads: 36,386', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/nvidia/Nemotron-3-Diarization', '[{"url":"https://huggingface.co/nvidia/Nemotron-3-Diarization","text":"nvidia/Nemotron-3-Diarization on Hugging Face"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Nemotron-Personas-Germany', 'NVIDIA', 'Dataset', 'NLP', 'CC-BY-4.0', 2026, '1M<n<10M', 'German synthetic persona dataset generated via NVIDIA''s Compound-AI approach grounded in real demographic distributions.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
+
+dataset = load_dataset("nvidia/Nemotron-Personas-Germany")', 'Trending Score: 18, Likes: 20, Downloads: 113', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/nvidia/Nemotron-Personas-Germany', '[{"url":"https://huggingface.co/datasets/nvidia/Nemotron-Personas-Germany","text":"nvidia/Nemotron-Personas-Germany on Hugging Face Datasets"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Nemotron-Personas-UK', 'NVIDIA', 'Dataset', 'NLP', 'CC-BY-4.0', 2026, '1M<n<10M', 'Nemotron-Personas-UK A compound AI approach to personas grounded in real-world distributions Dataset Overview Nemotron-Personas-UK is an ope.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
+
+dataset = load_dataset("nvidia/Nemotron-Personas-UK")', 'Trending Score: 21, Likes: 25, Downloads: 496', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/nvidia/Nemotron-Personas-UK', '[{"url":"https://huggingface.co/datasets/nvidia/Nemotron-Personas-UK","text":"nvidia/Nemotron-Personas-UK on Hugging Face Datasets"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Nemotron-Personas-Vietnam', 'NVIDIA', 'Dataset', 'NLP', 'CC-BY-4.0', 2026, '1M<n<10M', 'Nemotron-Personas-Vietnam Hệ thống AI kết hợp để tạo personas tổng hợp dựa trên phân bố thực tế của Việt Nam A compound AI approach to personas grounded.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
+
+dataset = load_dataset("nvidia/Nemotron-Personas-Vietnam")', 'Trending Score: 34, Likes: 103, Downloads: 1,788', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/nvidia/Nemotron-Personas-Vietnam', '[{"url":"https://huggingface.co/datasets/nvidia/Nemotron-Personas-Vietnam","text":"nvidia/Nemotron-Personas-Vietnam on Hugging Face Datasets"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Nemotron-SFT-Agentic-Finance-v1', 'NVIDIA', 'Dataset', 'NLP', 'Open Data', 2026, '1K<n<10K', 'This dataset contains 7,878 multi-turn tool-calling examples for training financial reasoning agents. It covers Numerical Reasoning, Financial Mo.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset
+
+dataset = load_dataset("nvidia/Nemotron-SFT-Agentic-Finance-v1")', 'Trending Score: 17, Likes: 20, Downloads: 1,215', 'Subject to licensing compliance and dataset-specific terms of use.', 'https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-Finance-v1', '[{"url":"https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-Finance-v1","text":"nvidia/Nemotron-SFT-Agentic-Finance-v1 on Hugging Face Datasets"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('NeoHorse-1-4B', 'TokenRhythm', 'Model', 'NLP', 'Apache-2.0', 2026, '4B params', 'Open-weights NLP model developed by TokenRhythm.', 'TokenRhythm text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("TokenRhythm/NeoHorse-1-4B", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("TokenRhythm/NeoHorse-1-4B")', 'Trending Score: 392, Likes: 2,056, Downloads: 11,904', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/TokenRhythm/NeoHorse-1-4B', '[{"url":"https://huggingface.co/TokenRhythm/NeoHorse-1-4B","text":"TokenRhythm/NeoHorse-1-4B on Hugging Face"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Nex-N2.5-mini', 'Nex AGI', 'Model', 'NLP', 'Apache-2.0', 2026, 'Open Weights', 'Open-weights NLP model developed by Nex AGI.', 'nex-agi text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("nex-agi/Nex-N2.5-mini", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("nex-agi/Nex-N2.5-mini")', 'Trending Score: 539, Likes: 692, Downloads: 3,121', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/nex-agi/Nex-N2.5-mini', '[{"url":"https://huggingface.co/nex-agi/Nex-N2.5-mini","text":"nex-agi/Nex-N2.5-mini on Hugging Face"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Nex-N2.5-Pro', 'Nex AGI', 'Model', 'NLP', 'Apache-2.0', 2026, 'Open Weights', 'Open-weights NLP model developed by Nex AGI.', 'nex-agi text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("nex-agi/Nex-N2.5-Pro", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("nex-agi/Nex-N2.5-Pro")', 'Trending Score: 479, Likes: 624, Downloads: 30,289', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/nex-agi/Nex-N2.5-Pro', '[{"url":"https://huggingface.co/nex-agi/Nex-N2.5-Pro","text":"nex-agi/Nex-N2.5-Pro on Hugging Face"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('NightCafe', 'NightCafe Studio', 'AI', 'Image Generation', 'Proprietary', 2019, 'N/A', 'An AI art generator and social community platform with multiple generation algorithms, daily free credits, and art challenges for creators.', 'Web Application (Supports Stable Diffusion, DALL·E, and other generation backends)', 'Visit creator.nightcafe.studio to generate images and participate in the community.', 'N/A', 'Limited free credits; best results often require purchased credit packs.', 'https://creator.nightcafe.studio', '[{"url":"https://creator.nightcafe.studio","text":"NightCafe Creator"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('NotebookLM', 'Google DeepMind', 'AI', 'Productivity', 'Proprietary', 2024, 'N/A', 'Google''s personalized AI research assistant powered by Gemini 1.5 Pro, featuring Audio Overviews that turn uploaded documents into dynamic conversational podcast discussions.', 'Grounded RAG pipeline powered by Gemini 1.5 Pro long context and conversational TTS.', 'Upload research papers, meeting notes, or PDFs at notebooklm.google.com, then click ''Audio Overview'' to generate an engaging AI podcast explanation.', 'Zero hallucination rate on user source documents through strict ground-truth attribution.', 'Outputs strictly restricted to user uploaded source materials.', 'https://notebooklm.google.com', '[{"url":"https://notebooklm.google.com","text":"NotebookLM"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Notion AI', 'Notion Labs', 'AI', 'Productivity', 'Proprietary', 2023, 'N/A', 'An AI writing and productivity assistant built directly into Notion, capable of drafting, summarizing, translating, and brainstorming within your workspace.', 'SaaS Integration (Powered by OpenAI GPT-4 and Anthropic Claude models)', 'Access inside any Notion workspace by pressing the spacebar or typing /AI on any page.', 'N/A', 'Requires a Notion AI add-on subscription; dependent on third-party LLM providers.', 'https://www.notion.so/product/ai', '[{"url":"https://www.notion.so/product/ai","text":"Notion AI"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('NVIDIA Cosmos', 'NVIDIA', 'Model', 'Computer Vision', 'Custom', 2025, 'Physical AI Suite', 'NVIDIA''s flagship physical AI and world foundation models designed to simulate physical dynamics, predict camera trajectories, and accelerate robotics and autonomous vehicle simulation.', 'Continuous and Discrete Video Autoencoders with physical dynamics conditioning and diffusion generation on NVIDIA Blackwell architecture.', 'from cosmos_tokenize import VideoTokenizer
+tokenizer = VideoTokenizer.from_pretrained("nvidia/Cosmos-1.0-Tokenizer-CV8x8x8")', 'Physical Simulation Realism: 92.4%, Robotics Trajectory Prediction: 88.1%', 'Optimized specifically for NVIDIA GPU hardware and Omniverse / robotics simulation workflows.', 'https://developer.nvidia.com/cosmos', '[{"url":"https://developer.nvidia.com/cosmos","text":"NVIDIA Cosmos World Foundation Models"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16', 'NVIDIA', 'Model', 'NLP', 'Open Weights', 2026, '4B params', 'Open-weights NLP model developed by NVIDIA.', 'nvidia text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16")', 'Trending Score: 145, Likes: 146, Downloads: 2,480', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16', '[{"url":"https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16","text":"nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16 on Hugging Face"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('o1 (OpenAI)', 'OpenAI', 'Model', 'NLP', 'Proprietary', 2024, 'N/A', 'OpenAI''s reasoning-focused model that ''thinks before it answers'' using chain-of-thought reasoning, excelling at math, science, and coding problems.', 'Large-scale transformer with reinforcement learning on chain-of-thought reasoning traces.', 'from openai import OpenAI
+client = OpenAI()
+response = client.chat.completions.create(
+  model="o1-preview",
+  messages=[{"role": "user", "content": "Solve this complex math proof."}]
+)', 'AIME: 83.3%, GPQA Diamond: 78.0%', 'Slower than GPT-4o due to extended thinking, no image output, higher cost.', 'https://openai.com/o1', '[{"url":"https://openai.com/index/openai-o1-system-card/","text":"OpenAI o1 System Card"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('o3', 'OpenAI', 'Model', 'AI Coding', 'Proprietary', 2025, 'Frontier Reasoning', 'OpenAI''s full-scale frontier reasoning model that achieves unprecedented breakthroughs on FrontierMath, competitive coding (Codeforces 2727 Grandmaster level), and ARC-AGI via test-time reasoning compute scaling.', 'Deep reinforcement learning foundation model with scalable chain-of-thought exploration, backtracking, and algorithmic verification.', 'from openai import OpenAI
+client = OpenAI()
+response = client.chat.completions.create(
+  model="o3",
+  reasoning_effort="high",
+  messages=[{"role": "user", "content": "Solve this unsolved open conjecture step by step."}]
+)', 'FrontierMath: 25.2%, Codeforces Rating: 2727 (Grandmaster), ARC-AGI: 87.5%, SWE-bench Verified: 71.7%', 'High latency and API cost during high-effort reasoning; text-only inference.', 'https://openai.com', '[{"url":"https://openai.com","text":"OpenAI 12 Days of OpenAI: o3 Preview"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('o3-mini', 'OpenAI', 'Model', 'AI Coding', 'Proprietary', 2025, 'N/A', 'OpenAI''s cost-efficient STEM, math, and coding reasoning model with selectable reasoning effort levels (low, medium, high) and function calling.', 'Reinforcement learning-trained reasoning model optimized for coding and STEM.', 'from openai import OpenAI
+client = OpenAI()
+response = client.chat.completions.create(
+  model="o3-mini",
+  reasoning_effort="medium",
+  messages=[{"role": "user", "content": "Design an optimal LRU cache in Rust."}]
+)', 'AIME 2024: 87.3%, Codeforces Rating: 2088, GPQA: 79.7%', 'Text only (no image modality input); reasoning adds latency.', 'https://openai.com', '[{"url":"https://openai.com/index/openai-o3-mini/","text":"OpenAI o3-mini Announcement"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Ollama', 'Ollama', 'Framework', 'MLOps', 'MIT', 2023, 'N/A', 'A tool for running large language models locally on your Mac, Linux, or Windows machine with a simple CLI and REST API.', 'Go-based server wrapping llama.cpp inference backend with a Docker-like model management CLI.', '# Install and run from terminal
+$ ollama pull llama3
+$ ollama run llama3
+
+# Or use the REST API
+import requests
+response = requests.post(''http://localhost:11434/api/generate'',
+  json={"model": "llama3", "prompt": "Why is the sky blue?", "stream": False})', 'N/A — inference speed depends on hardware', 'Local hardware constraints limit model size, not for production serving at scale.', 'https://ollama.com/', '[{"url":"https://github.com/ollama/ollama","text":"Ollama GitHub"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('OLMo 2 13B', 'Allen Institute for AI', 'Model', 'NLP', 'Apache-2.0', 2024, '13B Parameters · 4k Context', 'Allen Institute for AI''s completely open frontier language model, providing open weights, pretraining code, full dataset mixes (Dolma 1.7), and evaluation recipes for transparent scientific research.', 'Non-gated SwiGLU transformer decoder with rotary position embeddings (RoPE) and RMSNorm, trained transparently on Ai2''s Dolma corpus.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("allenai/OLMo-2-1124-13B-Instruct", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("allenai/OLMo-2-1124-13B-Instruct")', 'MMLU: 68.2%, GSM8k: 76.5%, HumanEval: 61.0%, ARC-Challenge: 86.4%', 'Native pretraining context window of 4,096 tokens; requires context extension techniques for long-document tasks.', 'https://allenai.org/olmo', '[{"url":"https://allenai.org/olmo","text":"Allen Institute for AI OLMo Research Platform"},{"url":"https://huggingface.co/allenai/OLMo-2-1124-13B-Instruct","text":"OLMo 2 13B Instruct on Hugging Face"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('OpenAI Platform', 'OpenAI', 'Platform', 'MLOps', 'Proprietary', 2020, 'N/A', 'OpenAI''s developer API platform providing access to GPT-4, DALL-E, Whisper, embeddings, and fine-tuning capabilities.', 'REST API with model routing, rate limiting, and usage tracking.', 'from openai import OpenAI
+client = OpenAI(api_key="YOUR_API_KEY")
+response = client.chat.completions.create(
+  model="gpt-4o",
+  messages=[{"role": "user", "content": "Hello!"}]
+)', 'N/A', 'Pay-per-token pricing, rate limits on free tier, proprietary.', 'https://platform.openai.com', '[{"url":"https://platform.openai.com/docs","text":"OpenAI API Documentation"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('OpenHands', 'All Hands AI', 'AI', 'AI Coding', 'MIT', 2024, 'N/A', 'Open-source autonomous AI software developer (formerly OpenDevin) that writes code, fixes bugs, and executes terminal commands across codebases.', 'Docker-based sandboxed agent environment supporting various LLM providers.', 'docker run -it --pull=always -e SANDBOX_USER_ID=$(id -u) -v /var/run/docker.sock:/var/run/docker.sock -p 3000:3000 ghcr.io/all-hands-ai/openhands:latest', 'Top open-source agent scores on SWE-bench Verified (53%+ with frontier models).', 'Requires local Docker daemon setup for execution sandboxing.', 'https://github.com/All-Hands-AI/OpenHands', '[{"url":"https://github.com/All-Hands-AI/OpenHands","text":"OpenHands Repository"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('OpenHermes 2.5', 'Teknium', 'Dataset', 'NLP', 'MIT', 2023, '1,001,551 examples', 'Curated dataset of 1 million diverse conversation turns, code snippets, reasoning chains, and roleplay examples used to fine-tune state-of-the-art open models.', 'Curated collection of synthetic and human-annotated instruction datasets (ShareGPT, Airoboros, GPTeacher).', 'from datasets import load_dataset
+ds = load_dataset("teknium/OpenHermes-2.5", split="train")', 'Trained OpenHermes-2.5-Mistral-7B to outperform standard 70B models in 2023.', 'Varied data sources include diverse subjective annotation quality.', 'https://huggingface.co/datasets/teknium/OpenHermes-2.5', '[{"url":"https://huggingface.co/datasets/teknium/OpenHermes-2.5","text":"OpenHermes 2.5 Dataset"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('OpenRouter', 'OpenRouter', 'Platform', 'MLOps', 'Proprietary', 2024, '200+ models', 'Unified API gateway and marketplace routing to 200+ AI models across dozens of providers with automatic failover, cost optimization, and open community stats.', 'Low-latency global edge API router with multi-provider fallback.', 'fetch("https://openrouter.ai/api/v1/chat/completions", {
+  method: "POST",
+  headers: {
+    "Authorization": "Bearer YOUR_KEY",
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    "model": "deepseek/deepseek-r1",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  })
+})', 'Industry leader in model choice and real-time LLM token throughput telemetry.', 'Upstream provider outages can impact specific model routes.', 'https://openrouter.ai', '[{"url":"https://openrouter.ai","text":"OpenRouter"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('OpenVuln', 'Zhipu AI (THUDM)', 'Platform', 'AI Coding', 'Community Hosted', 2026, 'DOCKER Platform', 'Security vulnerability analysis and code auditing benchmark and workspace by Zhipu AI.', 'DOCKER cloud runtime container with interactive browser interface.', 'Launch and explore the platform directly in your browser: https://huggingface.co/spaces/zai-org/OpenVuln', 'Trending Score: 66, Community Likes: 196', 'Cloud container subject to community traffic quotas and queue times.', 'https://huggingface.co/spaces/zai-org/OpenVuln', '[{"url":"https://huggingface.co/spaces/zai-org/OpenVuln","text":"zai-org/OpenVuln on Hugging Face Spaces"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('OpenWebText', 'EleutherAI / Community', 'Dataset', 'NLP', 'CC0-1.0', 2019, '38GB (~8M documents)', 'An open-source recreation of OpenAI''s WebText dataset (used to train GPT-2), scraped from Reddit-upvoted URLs.', 'Web text from all outbound Reddit links with 3+ upvotes, scraped and deduplicated.', 'from datasets import load_dataset
+dataset = load_dataset("openwebtext", split="train")', 'Used as training data for GPT-2 replications', 'English-only, Reddit bias toward certain demographics and topics.', 'https://huggingface.co/datasets/openwebtext', '[{"url":"https://huggingface.co/datasets/openwebtext","text":"OpenWebText on HuggingFace"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Ornith-1.5-122B', 'Ornith AI', 'Model', 'NLP', 'MIT', 2026, '122B params', 'Open-weights NLP model developed by Ornith AI.', 'ornith-ai text generation architecture with community-tuned weights.', 'from transformers import AutoModelForCausalLM, AutoTokenizer
+
+model = AutoModelForCausalLM.from_pretrained("ornith-ai/Ornith-1.5-122B", device_map="auto")
+tokenizer = AutoTokenizer.from_pretrained("ornith-ai/Ornith-1.5-122B")', 'Trending Score: 146, Likes: 151, Downloads: 14,049', 'Requires GPU VRAM or quantization for efficient local deployment.', 'https://huggingface.co/ornith-ai/Ornith-1.5-122B', '[{"url":"https://huggingface.co/ornith-ai/Ornith-1.5-122B","text":"ornith-ai/Ornith-1.5-122B on Hugging Face"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Otter.ai', 'Otter.ai', 'AI', 'Productivity', 'Proprietary', 2016, 'N/A', 'An AI meeting assistant that automatically transcribes, summarizes, and generates action items from voice conversations and meetings in real time.', 'Web / Mobile Application (Proprietary ASR + NLP summarization pipeline)', 'Visit otter.ai or install the mobile app; connect to Zoom, Google Meet, or MS Teams for auto-join.', 'N/A', 'Free tier limited to 300 minutes/month; accuracy drops with heavy accents or noisy audio.', 'https://otter.ai', '[{"url":"https://otter.ai","text":"Otter.ai"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('Outlines', 'dottxt', 'Framework', 'MLOps', 'Apache-2.0', 2024, 'N/A', 'Guided generation framework from.txt that forces LLMs to generate text conforming strictly to regular expressions, JSON schemas, or context-free grammars with mathematical guarantee.', 'Finite-state machine (FSM) token mask generator for autoregressive sampling.', 'import outlines
+model = outlines.models.transformers("meta-llama/Llama-3.2-3B")
+generator = outlines.generate.json(model, UserSchema)
+result = generator("Extract user details from text")', 'Zero JSON syntax errors with negligible sampling runtime overhead.', 'Requires tokenizer vocabulary and logit indexing access.', 'https://github.com/dottxt-ai/outlines', '[{"url":"https://arxiv.org/abs/2307.09702","text":"Outlines Paper"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('PaliGemma 2', 'Google DeepMind', 'Model', 'Multimodal', 'Gemma License', 2024, '3B / 10B / 28B Parameters', 'Google''s open vision-language foundation model combining SigLIP-So400m vision encoder with Gemma 2 language models across 3B, 10B, and 28B parameter configurations for visual reasoning, captioning, and OCR.', 'Dual-encoder cross-attention architecture uniting a SigLIP vision transformer with Gemma 2 autoregressive transformer decoder supporting high-resolution image tokens.', 'from transformers import PaliGemmaForConditionalGeneration, AutoProcessor
+
+model = PaliGemmaForConditionalGeneration.from_pretrained("google/paligemma2-10b-pt-448", device_map="auto")
+processor = AutoProcessor.from_pretrained("google/paligemma2-10b-pt-448")', 'DocVQA: 93.3%, TextVQA: 81.2%, ChartQA: 85.0%, ScienceQA: 96.1%', 'Governed by Google Gemma Terms of Use; resolution tokens increase compute and memory overhead on 448x448 input variants.', 'https://github.com/google-research/big_vision', '[{"url":"https://github.com/google-research/big_vision","text":"Google Big Vision PaliGemma 2 Release"},{"url":"https://huggingface.co/collections/google/paligemma-2-release-675030252119420068352605","text":"PaliGemma 2 Collection on Hugging Face"}]'::jsonb, true, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+
+INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
+VALUES ('PaLM 2', 'Google DeepMind', 'Model', 'NLP', 'Proprietary', 2023, 'Unknown (multiple sizes: Gecko, Otter, Bison, Unicorn)', 'Google''s multilingual, reasoning-focused language model powering Bard and many Google Workspace AI features.', 'Transformer trained with a compute-optimal approach across multilingual and code data.', '# Access via Google AI Studio or Vertex AI
+import vertexai
+from vertexai.language_models import TextGenerationModel
+vertexai.init(project="YOUR_PROJECT", location="us-central1")
+model = TextGenerationModel.from_pretrained("text-bison@002")
+response = model.predict("Write a poem about AI.")', 'MMLU: 78.3%, multilingual reasoning leader in 2023', 'Superseded by Gemini, proprietary API.', 'https://ai.google/discover/palm2', '[{"url":"https://arxiv.org/abs/2305.10403","text":"PaLM 2 Technical Report"}]'::jsonb, false, true)
+ON CONFLICT (name) DO UPDATE SET
+  org = EXCLUDED.org,
+  type = EXCLUDED.type,
+  task = EXCLUDED.task,
+  license = EXCLUDED.license,
+  year = EXCLUDED.year,
+  size = EXCLUDED.size,
+  summary = EXCLUDED.summary,
+  architecture = EXCLUDED.architecture,
+  usage = EXCLUDED.usage,
+  benchmarks = EXCLUDED.benchmarks,
+  limitations = EXCLUDED.limitations,
+  url = EXCLUDED.url,
+  citations = EXCLUDED.citations,
+  popular = EXCLUDED.popular,
+  approved = true;
+

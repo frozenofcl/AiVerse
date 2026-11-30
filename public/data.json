@@ -12036,9 +12036,9 @@
       "year": 2026,
       "size": "Web App",
       "summary": "AI remembrance and conversational memorial web app by Mariano Rodriguez enabling private audio-grounded memory conversations.",
-      "architecture": "N/A",
+      "architecture": "N/A.",
       "benchmarks": "N/A",
-      "limitations": "N/A",
+      "limitations": "N/A.",
       "url": "https://therefor.us/",
       "citations": [],
       "popular": false,
@@ -13280,6 +13280,834 @@
       "popular": false,
       "approved": true,
       "description": "Frontier Research model by IBM benchmarked on Artificial Analysis with an Intelligence Index of 5.5 and a verified 131k Context window."
+    },
+    {
+      "name": "DeepSeek V4 Pro 0813",
+      "org": "DeepSeek AI",
+      "type": "Model",
+      "task": "Research",
+      "license": "Open Weights",
+      "year": 2026,
+      "size": "1.6T (49B active) · 1M Context",
+      "summary": "Large-scale sparse Mixture-of-Experts reasoning model from DeepSeek with 1.6T total parameters, 49B active parameters per token, and a 1M-token context window for complex coding and analytical workflows.",
+      "architecture": "Sparse Mixture-of-Experts Transformer (1.6T total, 49B active) supporting native 1M-token context and multi-step reasoning.",
+      "usage": "Explore benchmarks and providers on Artificial Analysis or invoke via OpenRouter (`deepseek/deepseek-v4-pro-0813`).",
+      "benchmarks": "Intelligence Index: 23, Briefcase Elo: 1252, AutomationBench: 57%, Accuracy: 45%, Median Speed: 75 tok/s, 1M Context",
+      "limitations": "Massive 1.6T total parameter footprint requires multi-node GPU clusters for self-hosting.",
+      "url": "https://artificialanalysis.ai/models/deepseek-v4-pro",
+      "citations": [
+        {
+          "text": "DeepSeek V4 Pro 0813 on Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/deepseek-v4-pro"
+        },
+        {
+          "text": "DeepSeek V4 Pro 0813 on OpenRouter",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Large-scale sparse Mixture-of-Experts reasoning model from DeepSeek with 1.6T total parameters, 49B active parameters per token, and a 1M-token context window for complex coding and analytical workflows."
+    },
+    {
+      "name": "Gemma 4 E4B",
+      "org": "Google DeepMind",
+      "type": "Model",
+      "task": "NLP",
+      "license": "Open Weights",
+      "year": 2026,
+      "size": "4B Class · 128k Context",
+      "summary": "Compact edge-ready reasoning model in Google's Gemma 4 family featuring a 128k context window and efficient on-device inference.",
+      "architecture": "Lightweight Transformer with reasoning mode support and 128k-token context window.",
+      "usage": "Explore benchmarks and providers on Artificial Analysis: https://artificialanalysis.ai/models/gemma-4-e4b",
+      "benchmarks": "Intelligence Index: 5, Non-Hallucination: 66%, Context Window: 128k, Benchmarked on Artificial Analysis",
+      "limitations": "Compact parameter budget trades off deep domain recall compared to larger frontier models.",
+      "url": "https://artificialanalysis.ai/models/gemma-4-e4b",
+      "citations": [
+        {
+          "text": "Gemma 4 E4B on Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/gemma-4-e4b"
+        },
+        {
+          "text": "Gemma 4 E4B Providers",
+          "url": "https://artificialanalysis.ai/models/gemma-4-e4b/providers"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "Compact edge-ready reasoning model in Google's Gemma 4 family featuring a 128k context window and efficient on-device inference."
+    },
+    {
+      "name": "Nano Banana 2.1",
+      "org": "Google DeepMind",
+      "type": "Model",
+      "task": "Image Generation",
+      "license": "Proprietary",
+      "year": 2026,
+      "size": "65k Context · Flash Multimodal",
+      "summary": "Google's Flash-tier multimodal image generation and editing model succeeding Nano Banana 2 and Nano Banana Pro, engineered for product recontextualization and fast visual synthesis.",
+      "architecture": "Native multimodal text+image to text+image Gemini Flash-tier architecture with a 65,536-token context window.",
+      "usage": "Invoke via OpenRouter using model ID `google/gemini-nano-banana-2.1` with text and image inputs.",
+      "benchmarks": "Context Window: 65k tokens, Native image+text generation and editing via OpenRouter",
+      "limitations": "Proprietary cloud-only API subject to per-image output pricing and provider quotas.",
+      "url": "https://openrouter.ai/google/gemini-nano-banana-2.1",
+      "citations": [
+        {
+          "text": "Google Nano Banana 2.1 on OpenRouter",
+          "url": "https://openrouter.ai/google/gemini-nano-banana-2.1"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Google's Flash-tier multimodal image generation and editing model succeeding Nano Banana 2 and Nano Banana Pro, engineered for product recontextualization and fast visual synthesis."
+    },
+    {
+      "name": "K2 Horizon 375B A23B",
+      "org": "Institute of Foundation Models",
+      "type": "Model",
+      "task": "Research",
+      "license": "Open Weights",
+      "year": 2026,
+      "size": "375B (23B active) · 524k Context",
+      "summary": "High-throughput open-weights Mixture-of-Experts reasoning model from the Institute of Foundation Models featuring 375B total parameters, 23B active parameters, and a 524k context window.",
+      "architecture": "Sparse Mixture-of-Experts Transformer (375B total, 23B active) supporting 524k-token context and reasoning chains.",
+      "usage": "Explore benchmarks and inference providers on Artificial Analysis: https://artificialanalysis.ai/models/k2-horizon-375b-a23b",
+      "benchmarks": "Intelligence Index: 18, Briefcase Elo: 1290, Non-Hallucination: 71%, Median Speed: 319 tok/s, 524k Context",
+      "limitations": "Large 375B weight footprint requires multi-GPU inference infrastructure for local deployment.",
+      "url": "https://artificialanalysis.ai/models/k2-horizon-375b-a23b",
+      "citations": [
+        {
+          "text": "K2 Horizon 375B A23B on Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/k2-horizon-375b-a23b"
+        },
+        {
+          "text": "K2 Horizon 375B A23B Providers",
+          "url": "https://artificialanalysis.ai/models/k2-horizon-375b-a23b/providers"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "High-throughput open-weights Mixture-of-Experts reasoning model from the Institute of Foundation Models featuring 375B total parameters, 23B active parameters, and a 524k context window."
+    },
+    {
+      "name": "EXAONE 4.5 33B",
+      "org": "LG AI Research",
+      "type": "Model",
+      "task": "Multimodal",
+      "license": "Open Weights",
+      "year": 2026,
+      "size": "33B params · 262k Context",
+      "summary": "First open-weight vision-language model developed by LG AI Research, supporting multilingual image-text understanding across English, Korean, Spanish, German, Japanese, and Vietnamese with a 262k context window.",
+      "architecture": "EXAONE 4.5 multimodal vision-language Transformer (34.4B parameters) supporting 262k context.",
+      "usage": "from transformers import AutoModelForImageTextToText, AutoProcessor\n\nmodel = AutoModelForImageTextToText.from_pretrained(\"LGAI-EXAONE/EXAONE-4.5-33B\", device_map=\"auto\")",
+      "benchmarks": "Context Window: 262k, Hugging Face Likes: 194, Downloads: 24,196",
+      "limitations": "Governed by custom EXAONE license terms; requires high-VRAM GPUs for BF16 inference.",
+      "url": "https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B",
+      "citations": [
+        {
+          "text": "LGAI-EXAONE/EXAONE-4.5-33B on Hugging Face",
+          "url": "https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B"
+        },
+        {
+          "text": "EXAONE 4.5 Technical Report (arXiv:2604.08644)",
+          "url": "https://arxiv.org/abs/2604.08644"
+        },
+        {
+          "text": "EXAONE 4.5 33B on Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/exaone-4-5-33b"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "First open-weight vision-language model developed by LG AI Research, supporting multilingual image-text understanding across English, Korean, Spanish, German, Japanese, and Vietnamese with a 262k context window."
+    },
+    {
+      "name": "Olmo 3.1 32B Think",
+      "org": "Allen Institute for AI",
+      "type": "Model",
+      "task": "Research",
+      "license": "Apache-2.0",
+      "year": 2025,
+      "size": "32B params · 66k Context",
+      "summary": "Fully open reasoning model from the Allen Institute for AI (Ai2) trained on Dolma 3 and post-trained on Dolci-Think-RL for long chain-of-thought math and coding problem solving.",
+      "architecture": "32B dense Transformer trained with DPO and Dolci-Think reinforcement learning supporting 66k-token context.",
+      "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"allenai/Olmo-3.1-32B-Think\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"allenai/Olmo-3.1-32B-Think\")",
+      "benchmarks": "Context Window: 66k, Hugging Face Likes: 124, Downloads: 7,519",
+      "limitations": "English-focused training distribution; long reasoning chains increase token generation latency.",
+      "url": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+      "citations": [
+        {
+          "text": "allenai/Olmo-3.1-32B-Think on Hugging Face",
+          "url": "https://huggingface.co/allenai/Olmo-3.1-32B-Think"
+        },
+        {
+          "text": "Olmo 3 Technical Report (arXiv:2512.13961)",
+          "url": "https://arxiv.org/abs/2512.13961"
+        },
+        {
+          "text": "Olmo 3.1 32B Think on Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/olmo-3-1-32b-think"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "Fully open reasoning model from the Allen Institute for AI (Ai2) trained on Dolma 3 and post-trained on Dolci-Think-RL for long chain-of-thought math and coding problem solving."
+    },
+    {
+      "name": "INTELLECT-3",
+      "org": "Prime Intellect",
+      "type": "Model",
+      "task": "Research",
+      "license": "MIT",
+      "year": 2025,
+      "size": "106B (12B active) · 131k Context",
+      "summary": "106B-parameter (12B active) Mixture-of-Experts reasoning model developed by Prime Intellect, post-trained from GLM-4.5-Air-Base via SFT and large-scale reinforcement learning using prime-rl and verifiers.",
+      "architecture": "Sparse Mixture-of-Experts Transformer (106B total, 12B active) trained with prime-rl and verifiable RL environments.",
+      "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"PrimeIntellect/INTELLECT-3\", device_map=\"auto\")",
+      "benchmarks": "Context Window: 131k, Hugging Face Likes: 219, MIT-licensed open-weights RL reasoning release",
+      "limitations": "106B total parameter memory footprint requires multi-GPU serving or quantization.",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-3",
+      "citations": [
+        {
+          "text": "PrimeIntellect/INTELLECT-3 on Hugging Face",
+          "url": "https://huggingface.co/PrimeIntellect/INTELLECT-3"
+        },
+        {
+          "text": "INTELLECT-3 on Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/intellect-3"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "106B-parameter (12B active) Mixture-of-Experts reasoning model developed by Prime Intellect, post-trained from GLM-4.5-Air-Base via SFT and large-scale reinforcement learning using prime-rl and verifiers."
+    },
+    {
+      "name": "Molmo2-8B",
+      "org": "Allen Institute for AI",
+      "type": "Model",
+      "task": "Multimodal",
+      "license": "Apache-2.0",
+      "year": 2025,
+      "size": "8B params · 37k Context",
+      "summary": "Open vision-language model by Allen Institute for AI supporting image, multi-image, and video understanding, pointing, and visual grounding.",
+      "architecture": "Multimodal VLM combining Qwen3-8B language backbone with SigLIP-So400m-patch14-384 vision encoder.",
+      "usage": "from transformers import AutoModelForImageTextToText, AutoProcessor\n\nmodel = AutoModelForImageTextToText.from_pretrained(\"allenai/Molmo2-8B\", device_map=\"auto\")",
+      "benchmarks": "Context Window: 37k, Hugging Face Likes: 202, Downloads: 57,278",
+      "limitations": "Trained primarily on English multimodal and video grounding datasets with a 37k context cap.",
+      "url": "https://huggingface.co/allenai/Molmo2-8B",
+      "citations": [
+        {
+          "text": "allenai/Molmo2-8B on Hugging Face",
+          "url": "https://huggingface.co/allenai/Molmo2-8B"
+        },
+        {
+          "text": "Molmo2-8B on Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/molmo2-8b"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "Open vision-language model by Allen Institute for AI supporting image, multi-image, and video understanding, pointing, and visual grounding."
+    },
+    {
+      "name": "Sarvam 105B",
+      "org": "Sarvam",
+      "type": "Model",
+      "task": "NLP",
+      "license": "Open Weights",
+      "year": 2026,
+      "size": "105B params · 128k Context",
+      "summary": "Open-weights 105B reasoning language model from Sarvam featuring a 128k context window and high-throughput low-cost inference.",
+      "architecture": "Open-weights reasoning Transformer with 128k context window optimized for low-latency token generation.",
+      "usage": "Explore benchmarks and inference providers on Artificial Analysis: https://artificialanalysis.ai/models/sarvam-105b",
+      "benchmarks": "Median Speed: 228 tok/s, TTFT: 14.5s, Context Window: 128k, Input/Output Price: $0.04/$0.17 per 1M tokens",
+      "limitations": "High total parameter count requires multi-GPU deployment or hosted API inference.",
+      "url": "https://artificialanalysis.ai/models/sarvam-105b",
+      "citations": [
+        {
+          "text": "Sarvam 105B on Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/sarvam-105b"
+        },
+        {
+          "text": "Sarvam 105B Inference Providers",
+          "url": "https://artificialanalysis.ai/models/sarvam-105b/providers"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "Open-weights 105B reasoning language model from Sarvam featuring a 128k context window and high-throughput low-cost inference."
+    },
+    {
+      "name": "Moondream 3.1",
+      "org": "Moondream",
+      "type": "Model",
+      "task": "Computer Vision",
+      "license": "Open Weights",
+      "year": 2026,
+      "size": "9B (2B active) · 32k Context",
+      "summary": "Compact Mixture-of-Experts vision-language model from Moondream with 9B total and 2B active parameters, built for fast visual question answering, captioning, and OCR.",
+      "architecture": "Sparse Mixture-of-Experts vision-language architecture (9B total, 2B active) with 32k context window.",
+      "usage": "Invoke via OpenRouter (`moondream/moondream3.1-9b-a2b`) with image and text prompts.",
+      "benchmarks": "Context Window: 32k, 2B active parameters for low-latency visual reasoning",
+      "limitations": "32k context limit is geared toward single-image and compact multi-image VQA rather than long documents.",
+      "url": "https://openrouter.ai/moondream/moondream3.1-9b-a2b",
+      "citations": [
+        {
+          "text": "Moondream 3.1 on OpenRouter",
+          "url": "https://openrouter.ai/moondream/moondream3.1-9b-a2b"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "Compact Mixture-of-Experts vision-language model from Moondream with 9B total and 2B active parameters, built for fast visual question answering, captioning, and OCR."
+    },
+    {
+      "name": "Claude Code",
+      "org": "Anthropic",
+      "type": "AI",
+      "task": "AI Coding",
+      "license": "Proprietary",
+      "year": 2025,
+      "size": "Terminal & IDE Coding Agent",
+      "summary": "Anthropic's agentic coding tool that lives in the terminal and IDE, understands full codebases, executes shell workflows, edits multi-file projects, and manages git operations via natural language.",
+      "architecture": "Agentic terminal runtime integrated with Claude frontier models, Model Context Protocol (MCP), hooks, subagents, and tool sandboxes.",
+      "usage": "npm install -g @anthropic-ai/claude-code\nclaude",
+      "benchmarks": "157,500+ GitHub stars on anthropics/claude-code; widely adopted for autonomous multi-file engineering.",
+      "limitations": "Requires an Anthropic account or API credentials; proprietary commercial license.",
+      "url": "https://code.claude.com/docs/en/overview",
+      "citations": [
+        {
+          "text": "Claude Code Documentation",
+          "url": "https://code.claude.com/docs/en/overview"
+        },
+        {
+          "text": "anthropics/claude-code on GitHub",
+          "url": "https://github.com/anthropics/claude-code"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Anthropic's agentic coding tool that lives in the terminal and IDE, understands full codebases, executes shell workflows, edits multi-file projects, and manages git operations via natural language."
+    },
+    {
+      "name": "OpenAI Codex CLI",
+      "org": "OpenAI",
+      "type": "AI",
+      "task": "AI Coding",
+      "license": "Apache-2.0",
+      "year": 2025,
+      "size": "Terminal Coding Agent",
+      "summary": "OpenAI's open-source lightweight coding agent that runs directly in the terminal to inspect repositories, edit code, execute tests, and automate local development tasks.",
+      "architecture": "Sandboxed CLI agent harness written in Rust/TypeScript interfacing with OpenAI reasoning models and OS-level execution sandboxes.",
+      "usage": "npm install -g @openai/codex\ncodex",
+      "benchmarks": "136,800+ GitHub stars and 21,600+ forks on openai/codex.",
+      "limitations": "Requires OpenAI API access or ChatGPT plan credentials for cloud model inference.",
+      "url": "https://github.com/openai/codex",
+      "citations": [
+        {
+          "text": "openai/codex on GitHub",
+          "url": "https://github.com/openai/codex"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "OpenAI's open-source lightweight coding agent that runs directly in the terminal to inspect repositories, edit code, execute tests, and automate local development tasks."
+    },
+    {
+      "name": "OpenCode",
+      "org": "Anomaly",
+      "type": "AI",
+      "task": "AI Coding",
+      "license": "MIT",
+      "year": 2025,
+      "size": "Terminal Coding Agent",
+      "summary": "Provider-agnostic open-source terminal coding agent featuring a rich TUI, LSP integration, multi-session workflows, and support for Claude, OpenAI, Gemini, and local models.",
+      "architecture": "Client-server terminal coding agent with native Language Server Protocol (LSP) diagnostics, tool execution, and pluggable LLM providers.",
+      "usage": "curl -fsSL https://opencode.ai/install | bash\nopencode",
+      "benchmarks": "230,100+ GitHub stars and 31,300+ forks on anomalyco/opencode.",
+      "limitations": "Requires configuring external API keys or a local model server such as Ollama.",
+      "url": "https://opencode.ai",
+      "citations": [
+        {
+          "text": "OpenCode Official Site",
+          "url": "https://opencode.ai"
+        },
+        {
+          "text": "anomalyco/opencode on GitHub",
+          "url": "https://github.com/anomalyco/opencode"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Provider-agnostic open-source terminal coding agent featuring a rich TUI, LSP integration, multi-session workflows, and support for Claude, OpenAI, Gemini, and local models."
+    },
+    {
+      "name": "Goose",
+      "org": "Block",
+      "type": "AI",
+      "task": "AI Coding",
+      "license": "Apache-2.0",
+      "year": 2024,
+      "size": "CLI & Desktop Agent",
+      "summary": "Open-source extensible AI agent originally built at Block that goes beyond code suggestions to install dependencies, execute commands, edit files, and run tests with any LLM.",
+      "architecture": "Extensible agent core with native Model Context Protocol (MCP) extensions, desktop GUI, and CLI runner.",
+      "usage": "curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash\ngoose session",
+      "benchmarks": "57,100+ GitHub stars and 6,600+ forks on aaif-goose/goose.",
+      "limitations": "Requires careful permission scoping when enabling autonomous filesystem or shell extensions.",
+      "url": "https://goose-docs.ai/",
+      "citations": [
+        {
+          "text": "Goose Documentation",
+          "url": "https://goose-docs.ai/"
+        },
+        {
+          "text": "aaif-goose/goose on GitHub",
+          "url": "https://github.com/aaif-goose/goose"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "Open-source extensible AI agent originally built at Block that goes beyond code suggestions to install dependencies, execute commands, edit files, and run tests with any LLM."
+    },
+    {
+      "name": "Open WebUI",
+      "org": "Open WebUI",
+      "type": "AI",
+      "task": "Productivity",
+      "license": "Open WebUI License",
+      "year": 2023,
+      "size": "Self-Hosted Web App",
+      "summary": "Extensible, feature-rich self-hosted AI web interface supporting Ollama, OpenAI-compatible APIs, local RAG document pipelines, web search, voice chat, and multi-user RBAC.",
+      "architecture": "Containerized FastAPI backend and SvelteKit frontend with built-in vector RAG, model routing, and plugin pipelines.",
+      "usage": "docker run -d -p 3000:8080 -v open-webui:/app/backend/data --name open-webui ghcr.io/open-webui/open-webui:main",
+      "benchmarks": "159,800+ GitHub stars and 23,100+ forks on open-webui/open-webui.",
+      "limitations": "Self-hosted deployment requires Docker/Python hosting and external or local model endpoints.",
+      "url": "https://openwebui.com",
+      "citations": [
+        {
+          "text": "Open WebUI Official Site",
+          "url": "https://openwebui.com"
+        },
+        {
+          "text": "open-webui/open-webui on GitHub",
+          "url": "https://github.com/open-webui/open-webui"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Extensible, feature-rich self-hosted AI web interface supporting Ollama, OpenAI-compatible APIs, local RAG document pipelines, web search, voice chat, and multi-user RBAC."
+    },
+    {
+      "name": "Khoj",
+      "org": "Khoj AI",
+      "type": "AI",
+      "task": "Productivity",
+      "license": "AGPL-3.0",
+      "year": 2021,
+      "size": "Self-Hosted & Cloud App",
+      "summary": "Self-hostable personal AI second brain that searches across your local documents and the web, runs custom agents and scheduled automations, and integrates with Obsidian, Emacs, and WhatsApp.",
+      "architecture": "Django/Python semantic search and agent orchestration backend supporting local LLMs (llama.cpp/Ollama) and frontier cloud models.",
+      "usage": "pip install khoj\nkhoj",
+      "benchmarks": "38,200+ GitHub stars and 2,500+ forks on khoj-ai/khoj.",
+      "limitations": "AGPL-3.0 copyleft license for self-hosted modifications; full local inference requires adequate RAM/VRAM.",
+      "url": "https://khoj.dev",
+      "citations": [
+        {
+          "text": "Khoj Official Site",
+          "url": "https://khoj.dev"
+        },
+        {
+          "text": "khoj-ai/khoj on GitHub",
+          "url": "https://github.com/khoj-ai/khoj"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "Self-hostable personal AI second brain that searches across your local documents and the web, runs custom agents and scheduled automations, and integrates with Obsidian, Emacs, and WhatsApp."
+    },
+    {
+      "name": "Vercel AI SDK",
+      "org": "Vercel",
+      "type": "Framework",
+      "task": "AI Coding",
+      "license": "Apache-2.0",
+      "year": 2023,
+      "size": "TypeScript SDK",
+      "summary": "Free open-source TypeScript toolkit created by Vercel for building AI-powered applications, streaming generative UI, structured outputs, tool calling, and multi-provider agent workflows.",
+      "architecture": "Modular TypeScript SDK (ai, @ai-sdk/react, provider adapters) with unified streaming, tool execution, and framework bindings for Next.js, React, Svelte, and Vue.",
+      "usage": "npm install ai @ai-sdk/openai\nimport { generateText } from 'ai';\nimport { openai } from '@ai-sdk/openai';\nconst { text } = await generateText({ model: openai('gpt-4o'), prompt: 'Hello!' });",
+      "benchmarks": "28,200+ GitHub stars and 5,700+ forks on vercel/ai.",
+      "limitations": "Designed exclusively for TypeScript/JavaScript runtimes (Node.js, Edge, browser clients).",
+      "url": "https://ai-sdk.dev",
+      "citations": [
+        {
+          "text": "Vercel AI SDK Documentation",
+          "url": "https://ai-sdk.dev"
+        },
+        {
+          "text": "vercel/ai on GitHub",
+          "url": "https://github.com/vercel/ai"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Free open-source TypeScript toolkit created by Vercel for building AI-powered applications, streaming generative UI, structured outputs, tool calling, and multi-provider agent workflows."
+    },
+    {
+      "name": "PydanticAI",
+      "org": "Pydantic",
+      "type": "Framework",
+      "task": "MLOps",
+      "license": "MIT",
+      "year": 2024,
+      "size": "Python Agent Framework",
+      "summary": "Type-safe Python agent framework created by the Pydantic team bringing FastAPI-style ergonomics, Pydantic structured output validation, dependency injection, and Logfire observability to production AI agents.",
+      "architecture": "Model-agnostic Python framework built on Pydantic v2 validation schemas, async tool dependency injection, and OpenTelemetry tracing.",
+      "usage": "pip install pydantic-ai\nfrom pydantic_ai import Agent\nagent = Agent('openai:gpt-4o', instructions='Be concise.')\nresult = agent.run_sync('Explain RAG in one sentence.')",
+      "benchmarks": "21,400+ GitHub stars and 3,300+ forks on pydantic/pydantic-ai.",
+      "limitations": "Python-only SDK; newer ecosystem compared to early orchestration suites.",
+      "url": "https://pydantic.dev/pydantic-ai",
+      "citations": [
+        {
+          "text": "PydanticAI Official Documentation",
+          "url": "https://pydantic.dev/pydantic-ai"
+        },
+        {
+          "text": "pydantic/pydantic-ai on GitHub",
+          "url": "https://github.com/pydantic/pydantic-ai"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Type-safe Python agent framework created by the Pydantic team bringing FastAPI-style ergonomics, Pydantic structured output validation, dependency injection, and Logfire observability to production AI agents."
+    },
+    {
+      "name": "Browser Use",
+      "org": "Browser Use",
+      "type": "Framework",
+      "task": "Productivity",
+      "license": "MIT",
+      "year": 2024,
+      "size": "Python Agent Library",
+      "summary": "Open-source browser automation infrastructure enabling AI agents to navigate live websites, extract DOM state and visual screenshots, fill forms, and complete complex web workflows.",
+      "architecture": "Async Python browser agent runtime built atop Playwright/CDP combining multimodal vision and structured DOM element indexing.",
+      "usage": "pip install browser-use\nfrom browser_use import Agent\n# Initialize with an LLM and task prompt to automate browser actions",
+      "benchmarks": "122,300+ GitHub stars and 13,700+ forks on browser-use/browser-use.",
+      "limitations": "Sensitive to anti-bot defenses and dynamic site changes; requires headless browser runtime resources.",
+      "url": "https://browser-use.com",
+      "citations": [
+        {
+          "text": "Browser Use Official Site",
+          "url": "https://browser-use.com"
+        },
+        {
+          "text": "browser-use/browser-use on GitHub",
+          "url": "https://github.com/browser-use/browser-use"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Open-source browser automation infrastructure enabling AI agents to navigate live websites, extract DOM state and visual screenshots, fill forms, and complete complex web workflows."
+    },
+    {
+      "name": "LlamaFactory",
+      "org": "LlamaFactory",
+      "type": "Framework",
+      "task": "MLOps",
+      "license": "Apache-2.0",
+      "year": 2023,
+      "size": "14MB Repo",
+      "summary": "Unified efficient fine-tuning framework for 100+ LLMs and vision-language models supporting LoRA, QLoRA, DPO, PPO, DeepSpeed, and a zero-code LlamaBoard web training UI.",
+      "architecture": "PyTorch/Transformers fine-tuning engine integrating PEFT, bitsandbytes, FlashAttention, vLLM evaluation, and Gradio web console.",
+      "usage": "git clone --depth 1 https://github.com/hiyouga/LLaMA-Factory.git\ncd LLaMA-Factory\npip install -e \".[torch,metrics]\"\nllamafactory-cli webui",
+      "benchmarks": "76,300+ GitHub stars and 9,400+ forks on hiyouga/LlamaFactory; ACL 2024 featured framework.",
+      "limitations": "Requires CUDA/NPU accelerators and local storage for base model checkpoints during training.",
+      "url": "https://github.com/hiyouga/LlamaFactory",
+      "citations": [
+        {
+          "text": "hiyouga/LlamaFactory on GitHub",
+          "url": "https://github.com/hiyouga/LlamaFactory"
+        },
+        {
+          "text": "LlamaFactory Documentation",
+          "url": "https://llamafactory.readthedocs.io"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Unified efficient fine-tuning framework for 100+ LLMs and vision-language models supporting LoRA, QLoRA, DPO, PPO, DeepSpeed, and a zero-code LlamaBoard web training UI."
+    },
+    {
+      "name": "CopilotKit",
+      "org": "CopilotKit",
+      "type": "Framework",
+      "task": "AI Coding",
+      "license": "MIT",
+      "year": 2023,
+      "size": "React & AG-UI Stack",
+      "summary": "Frontend stack for AI agents and generative UI across React, Angular, and Next.js, featuring in-app copilots, shared agent state, human-in-the-loop actions, and the AG-UI protocol.",
+      "architecture": "Component SDK (@copilotkit/react-core, @copilotkit/react-ui) and AG-UI runtime connecting frontend state directly to LangGraph, CrewAI, or custom agents.",
+      "usage": "npm install @copilotkit/react-core @copilotkit/react-ui",
+      "benchmarks": "39,000+ GitHub stars and 4,800+ forks on CopilotKit/CopilotKit.",
+      "limitations": "Focused on frontend/full-stack JS agent integration; backend model inference must be wired separately.",
+      "url": "https://docs.copilotkit.ai",
+      "citations": [
+        {
+          "text": "CopilotKit Documentation",
+          "url": "https://docs.copilotkit.ai"
+        },
+        {
+          "text": "CopilotKit/CopilotKit on GitHub",
+          "url": "https://github.com/CopilotKit/CopilotKit"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "Frontend stack for AI agents and generative UI across React, Angular, and Next.js, featuring in-app copilots, shared agent state, human-in-the-loop actions, and the AG-UI protocol."
+    },
+    {
+      "name": "Mem0",
+      "org": "Mem0",
+      "type": "Framework",
+      "task": "MLOps",
+      "license": "Apache-2.0",
+      "year": 2023,
+      "size": "Agent Memory Layer",
+      "summary": "Drop-in persistent memory infrastructure for AI agents and applications that extracts, consolidates, and retrieves user, session, and agent memories across vector and graph stores.",
+      "architecture": "Hybrid vector and knowledge-graph memory extraction pipeline with Python/TypeScript SDKs and MCP compatibility.",
+      "usage": "pip install mem0ai\nfrom mem0 import Memory\nm = Memory()\nm.add(\"User prefers dark mode and TypeScript.\", user_id=\"alice\")",
+      "benchmarks": "69,600+ GitHub stars and 8,200+ forks on mem0ai/mem0.",
+      "limitations": "Memory extraction calls incur extra LLM/embedding overhead unless batched or tuned.",
+      "url": "https://mem0.ai",
+      "citations": [
+        {
+          "text": "Mem0 Official Site",
+          "url": "https://mem0.ai"
+        },
+        {
+          "text": "mem0ai/mem0 on GitHub",
+          "url": "https://github.com/mem0ai/mem0"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Drop-in persistent memory infrastructure for AI agents and applications that extracts, consolidates, and retrieves user, session, and agent memories across vector and graph stores."
+    },
+    {
+      "name": "Dify",
+      "org": "LangGenius",
+      "type": "Platform",
+      "task": "MLOps",
+      "license": "Apache-2.0 (Dify Open Source)",
+      "year": 2023,
+      "size": "Cloud & Self-Hosted Platform",
+      "summary": "Visual LLMOps and agentic workflow platform enabling teams to build RAG pipelines, multi-step AI agents, MCP tool integrations, and production APIs in one collaborative workspace.",
+      "architecture": "Dockerized Python/Next.js orchestration platform with visual workflow canvas, RAG indexing, model gateway, and observability.",
+      "usage": "git clone https://github.com/langgenius/dify.git\ncd dify/docker\ndocker compose up -d",
+      "benchmarks": "162,100+ GitHub stars and 25,600+ forks on langgenius/dify.",
+      "limitations": "Multi-tenant SaaS redistribution requires a commercial license under Dify's modified Apache-2.0 terms.",
+      "url": "https://dify.ai",
+      "citations": [
+        {
+          "text": "Dify Official Platform",
+          "url": "https://dify.ai"
+        },
+        {
+          "text": "langgenius/dify on GitHub",
+          "url": "https://github.com/langgenius/dify"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Visual LLMOps and agentic workflow platform enabling teams to build RAG pipelines, multi-step AI agents, MCP tool integrations, and production APIs in one collaborative workspace."
+    },
+    {
+      "name": "ComfyUI",
+      "org": "Comfy-Org",
+      "type": "Platform",
+      "task": "Image Generation",
+      "license": "GPL-3.0",
+      "year": 2023,
+      "size": "Node-Based Diffusion Studio",
+      "summary": "Modular node-graph interface, API, and local inference backend for diffusion models, enabling reproducible image, video, 3D, and audio generation pipelines with low VRAM overhead.",
+      "architecture": "Python/PyTorch execution graph engine with asynchronous queue caching, custom node ecosystem, and browser-based DAG editor.",
+      "usage": "git clone https://github.com/Comfy-Org/ComfyUI.git\ncd ComfyUI\npip install -r requirements.txt\npython main.py",
+      "benchmarks": "149,300+ GitHub stars and 17,800+ forks on Comfy-Org/ComfyUI.",
+      "limitations": "Steeper learning curve for graph node wiring; custom third-party nodes require security vetting.",
+      "url": "https://www.comfy.org/",
+      "citations": [
+        {
+          "text": "ComfyUI Official Site",
+          "url": "https://www.comfy.org/"
+        },
+        {
+          "text": "Comfy-Org/ComfyUI on GitHub",
+          "url": "https://github.com/Comfy-Org/ComfyUI"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Modular node-graph interface, API, and local inference backend for diffusion models, enabling reproducible image, video, 3D, and audio generation pipelines with low VRAM overhead."
+    },
+    {
+      "name": "Langfuse",
+      "org": "Langfuse",
+      "type": "Platform",
+      "task": "MLOps",
+      "license": "MIT",
+      "year": 2023,
+      "size": "Observability & Evals Platform",
+      "summary": "Open-source AI engineering platform built on OpenTelemetry providing LLM tracing, agent observability, prompt versioning, dataset evaluations, and an AI gateway for cloud or self-hosted teams.",
+      "architecture": "Next.js/ClickHouse/PostgreSQL observability stack with OpenTelemetry ingestion and Python/JS/OpenAI SDK integrations.",
+      "usage": "npm install langfuse\n# Or self-host locally via Docker Compose from langfuse/langfuse",
+      "benchmarks": "38,000+ GitHub stars and 4,300+ forks on langfuse/langfuse.",
+      "limitations": "Enterprise features under ee/ directories require a separate commercial license.",
+      "url": "https://langfuse.com",
+      "citations": [
+        {
+          "text": "Langfuse Official Site",
+          "url": "https://langfuse.com"
+        },
+        {
+          "text": "langfuse/langfuse on GitHub",
+          "url": "https://github.com/langfuse/langfuse"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Open-source AI engineering platform built on OpenTelemetry providing LLM tracing, agent observability, prompt versioning, dataset evaluations, and an AI gateway for cloud or self-hosted teams."
+    },
+    {
+      "name": "n8n",
+      "org": "n8n",
+      "type": "Platform",
+      "task": "Productivity",
+      "license": "Sustainable Use License",
+      "year": 2019,
+      "size": "Workflow Automation Platform",
+      "summary": "Fair-code workflow automation platform with native AI agent nodes, LangChain integration, vector store connectors, and 400+ app integrations deployable on cloud or self-hosted infrastructure.",
+      "architecture": "Node.js/TypeScript visual workflow execution engine with AI Agent nodes, webhook triggers, and custom JavaScript/Python code steps.",
+      "usage": "npx n8n\n# Or run via Docker: docker run -it --rm --name n8n -p 5678:5678 docker.n8n.io/n8nio/n8n",
+      "benchmarks": "212,500+ GitHub stars and 61,700+ forks on n8n-io/n8n.",
+      "limitations": "Fair-code Sustainable Use License restricts competing commercial white-label hosting.",
+      "url": "https://n8n.io",
+      "citations": [
+        {
+          "text": "n8n Official Platform",
+          "url": "https://n8n.io"
+        },
+        {
+          "text": "n8n-io/n8n on GitHub",
+          "url": "https://github.com/n8n-io/n8n"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Fair-code workflow automation platform with native AI agent nodes, LangChain integration, vector store connectors, and 400+ app integrations deployable on cloud or self-hosted infrastructure."
+    },
+    {
+      "name": "The Stack v3",
+      "org": "Hugging Face",
+      "type": "Dataset",
+      "task": "AI Coding",
+      "license": "ODC-By 1.0",
+      "year": 2026,
+      "size": "100M<n<1B",
+      "summary": "Large-scale open source-code pretraining corpus curated under Hugging Face's BigCode/HuggingFaceCode initiative from permissively licensed GitHub repositories with rich file and repository metadata.",
+      "architecture": "Parquet structured repository-level code corpus with commit IDs, language tags, license detection, and star/fork metadata.",
+      "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"HuggingFaceCode/stack-v3-train\", streaming=True)",
+      "benchmarks": "Hugging Face Likes: 409, Downloads: 118,439, 100M to 1B file records",
+      "limitations": "Massive storage footprint requires streaming mode or distributed cluster processing; subject to ODC-By attribution and opt-out compliance.",
+      "url": "https://huggingface.co/datasets/HuggingFaceCode/stack-v3-train",
+      "citations": [
+        {
+          "text": "HuggingFaceCode/stack-v3-train on Hugging Face",
+          "url": "https://huggingface.co/datasets/HuggingFaceCode/stack-v3-train"
+        }
+      ],
+      "popular": true,
+      "approved": true,
+      "description": "Large-scale open source-code pretraining corpus curated under Hugging Face's BigCode/HuggingFaceCode initiative from permissively licensed GitHub repositories with rich file and repository metadata."
+    },
+    {
+      "name": "3DCodeFactory",
+      "org": "3DCodeFactory",
+      "type": "Dataset",
+      "task": "Computer Vision",
+      "license": "Apache-2.0",
+      "year": 2026,
+      "size": "10K<n<100K",
+      "summary": "Structured training corpus for 3D code-generation agents pairing visual 3D scenes with executable spatial modeling code across 401 Zstandard-compressed JSONL shards.",
+      "architecture": "Sharded JSONL multimodal SFT corpus for text-to-3D and image-to-3D code generation agents.",
+      "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"3DCodeFactory/3DCodeFactory\")",
+      "benchmarks": "Hugging Face Likes: 102, Downloads: 8,565, 6,414 SFT records across 401 shards",
+      "limitations": "Requires 3D rendering engines or code execution sandboxes to verify generated scene scripts.",
+      "url": "https://huggingface.co/datasets/3DCodeFactory/3DCodeFactory",
+      "citations": [
+        {
+          "text": "3DCodeFactory/3DCodeFactory on Hugging Face",
+          "url": "https://huggingface.co/datasets/3DCodeFactory/3DCodeFactory"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "Structured training corpus for 3D code-generation agents pairing visual 3D scenes with executable spatial modeling code across 401 Zstandard-compressed JSONL shards."
+    },
+    {
+      "name": "NeoWorld-10K",
+      "org": "Doxi-AI",
+      "type": "Dataset",
+      "task": "Multimodal",
+      "license": "CC-BY-4.0",
+      "year": 2026,
+      "size": "1K<n<10K",
+      "summary": "Dataset of articulated 3D assets built for simulation-ready scene construction and embodied robotics interaction, spanning household goods, furniture, and kitchenware.",
+      "architecture": "Articulated 3D mesh and kinematic asset repository structured for embodied simulation environments.",
+      "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"Doxi-AI/NeoWorld-10K\")",
+      "benchmarks": "Hugging Face Likes: 69, Downloads: 8,294, 10K articulated 3D asset target (1,324 v0.1 release)",
+      "limitations": "Initial v0.1 public release ships 1,324 object instances toward the full 10K target.",
+      "url": "https://huggingface.co/datasets/Doxi-AI/NeoWorld-10K",
+      "citations": [
+        {
+          "text": "Doxi-AI/NeoWorld-10K on Hugging Face",
+          "url": "https://huggingface.co/datasets/Doxi-AI/NeoWorld-10K"
+        },
+        {
+          "text": "NeoWorld-10K Paper (arXiv:2610.27690)",
+          "url": "https://arxiv.org/abs/2610.27690"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "Dataset of articulated 3D assets built for simulation-ready scene construction and embodied robotics interaction, spanning household goods, furniture, and kitchenware."
+    },
+    {
+      "name": "AutoOntologyBench",
+      "org": "Vinyeh",
+      "type": "Dataset",
+      "task": "Research",
+      "license": "CC-BY-4.0",
+      "year": 2026,
+      "size": "10K<n<100K",
+      "summary": "Task-grounded benchmark evaluating whether foundation-model agents can acquire, organize, repair, and construct domain ontologies that improve verified downstream task execution.",
+      "architecture": "Multi-domain ontology construction and agentic knowledge engineering evaluation suite grounded in 18 real-world domains.",
+      "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"Vinyeh/AutoOntologyBench\")",
+      "benchmarks": "Hugging Face Likes: 41, Downloads: 864, 18 evaluation domains",
+      "limitations": "Evaluation focuses on structured knowledge engineering tasks rather than open-ended prose.",
+      "url": "https://huggingface.co/datasets/Vinyeh/AutoOntologyBench",
+      "citations": [
+        {
+          "text": "Vinyeh/AutoOntologyBench on Hugging Face",
+          "url": "https://huggingface.co/datasets/Vinyeh/AutoOntologyBench"
+        },
+        {
+          "text": "AutoOntologyBench Paper (arXiv:2611.27734)",
+          "url": "https://arxiv.org/abs/2611.27734"
+        }
+      ],
+      "popular": false,
+      "approved": true,
+      "description": "Task-grounded benchmark evaluating whether foundation-model agents can acquire, organize, repair, and construct domain ontologies that improve verified downstream task execution."
     }
   ],
   "typeFilters": [
