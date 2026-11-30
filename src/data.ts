@@ -8697,6 +8697,28 @@ export const entries: Entry[] = [
     "description": "StepFun's frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 29, Briefcase Elo of 1425, and a massive 1M context window."
   },
   {
+    "name": "StudyArena",
+    "type": "AI",
+    "summary": "Study tool that shows three AI answers to the same question side by side, with model names hidden until the student votes.",
+    "task": "Education",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "A1Base Inc.",
+    "size": "N/A",
+    "architecture": "Web application that sends a study question to multiple AI models.",
+    "usage": "Create a free account to compare three answers, vote, reveal the models, and save your history.",
+    "benchmarks": "N/A",
+    "limitations": "An account is required. Choosing the models or comparing six answers requires Supporter.",
+    "popular": false,
+    "url": "https://studyarena.com",
+    "citations": [
+      {
+        "text": "StudyArena official site",
+        "url": "https://studyarena.com"
+      }
+    ]
+  },
+  {
     "name": "Suno",
     "org": "Suno",
     "type": "AI",
