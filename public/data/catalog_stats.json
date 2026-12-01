@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T16:28:33.492Z",
+  "timestamp": "2026-12-01T07:28:09.461Z",
   "totalEntries": 569,
   "popularEntries": 300,
   "totalUsers": 10,
@@ -85,27 +85,27 @@
     "Sustainable Use License": 1
   },
   "toolOfTheDay": {
-    "name": "CLM-v0.1-8B",
-    "org": "Contrastive-LM",
+    "name": "Code Llama",
+    "org": "Meta AI",
     "type": "Model",
-    "task": "NLP",
-    "license": "Apache-2.0",
-    "year": 2026,
-    "size": "8B params",
-    "summary": "Open-weights NLP model developed by Contrastive-LM.",
-    "architecture": "Contrastive-LM text ranking architecture with community-tuned weights.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"Contrastive-LM/CLM-v0.1-8B\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"Contrastive-LM/CLM-v0.1-8B\")",
-    "benchmarks": "Trending Score: 522, Likes: 531, Downloads: 1,910",
-    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-    "url": "https://huggingface.co/Contrastive-LM/CLM-v0.1-8B",
+    "task": "AI Coding",
+    "license": "Llama 2 Community License",
+    "year": 2023,
+    "size": "7B to 70B params",
+    "summary": "Meta's family of open-source code-specialized models (7B–70B) built on Llama 2, supporting code generation, infilling, and instruction-following for 100+ programming languages.",
+    "architecture": "Llama 2 fine-tuned on 500B code tokens, with infilling and long-context capability.",
+    "usage": "from transformers import AutoTokenizer, AutoModelForCausalLM\r\ntokenizer = AutoTokenizer.from_pretrained(\"meta-llama/CodeLlama-34b-Instruct-hf\")\r\nmodel = AutoModelForCausalLM.from_pretrained(\"meta-llama/CodeLlama-34b-Instruct-hf\")",
+    "benchmarks": "HumanEval: 53.7% (34B), pass@1",
+    "limitations": "Commercial use constraints from Llama 2 license.",
+    "url": "https://ai.meta.com/blog/code-llama-large-language-model-coding/",
     "citations": [
       {
-        "url": "https://huggingface.co/Contrastive-LM/CLM-v0.1-8B",
-        "text": "Contrastive-LM/CLM-v0.1-8B on Hugging Face"
+        "url": "https://arxiv.org/abs/2308.12950",
+        "text": "Code Llama Paper"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "Open-weights NLP model developed by Contrastive-LM."
+    "description": "Meta's family of open-source code-specialized models (7B–70B) built on Llama 2, supporting code generation, infilling, and instruction-following for 100+ programming languages."
   }
 }

@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-11-30)
+### ⚡ AiVerse AI Radar (2026-12-01)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Nova Micro** (`Model`), **MoonshotAI: Kimi Pro Latest** (`Model`), **UXInteract** (`Dataset`) |
-| 🌟 **Tool of the Day** | **CLM-v0.1-8B** (Contrastive-LM) — [Explore](https://huggingface.co/Contrastive-LM/CLM-v0.1-8B) |
+| 📥 **Queued for Review** | **Nemotron 3.5 Bolt E4B (Q4_K_M)** (`Model`), **Gemini Hydrogen Latest** (`Model`), **HABI-12K** (`Dataset`) |
+| 🌟 **Tool of the Day** | **Code Llama** (Meta AI) — [Explore](https://ai.meta.com/blog/code-llama-large-language-model-coding/) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Learning to Persist in Visual Search...](https://huggingface.co/papers/2611.36436) |
-| 🛡️ **Catalog Links Checked** | **23/25** operational |
-| 🕒 **Last Synchronized** | `Mon, 30 Nov 2026 16:29:24 GMT` |
+| 📜 **Top Daily Paper** | [Ref-Renderer: Beyond Geometric Proxies for Appeara...](https://huggingface.co/papers/2611.41277) |
+| 🛡️ **Catalog Links Checked** | **25/25** operational |
+| 🕒 **Last Synchronized** | `Tue, 01 Dec 2026 07:28:51 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->
