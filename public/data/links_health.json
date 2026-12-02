@@ -1,7 +1,18 @@
 {
-  "timestamp": "2026-12-01T07:28:09.696Z",
+  "timestamp": "2026-12-02T07:28:06.183Z",
   "checked": 25,
-  "healthy": 25,
-  "broken": 0,
-  "issues": []
+  "healthy": 23,
+  "broken": 2,
+  "issues": [
+    {
+      "name": "Midjourney",
+      "url": "https://www.midjourney.com",
+      "status": 403
+    },
+    {
+      "name": "Poe",
+      "url": "https://poe.com",
+      "status": 403
+    }
+  ]
 }

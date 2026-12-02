@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T07:28:09.470Z",
+  "timestamp": "2026-12-02T07:28:06.010Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -29,6 +29,24 @@
       "source": "Artificial Analysis"
     },
     {
+      "id": "Z.ai: GLM 5.4",
+      "author": "z-ai",
+      "likes": 120,
+      "downloads": 1048576,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/z-ai/glm-5.4",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "Amazon Ergo",
+      "author": "Amazon Web Services",
+      "likes": 120,
+      "downloads": 1048576,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/amazon/ergo-1.0",
+      "source": "OpenRouter"
+    },
+    {
       "id": "Gemini Hydrogen Latest",
       "author": "~google",
       "likes": 120,
@@ -38,100 +56,82 @@
       "source": "OpenRouter"
     },
     {
-      "id": "Gemini Carbon Latest",
-      "author": "~google",
-      "likes": 120,
-      "downloads": 1048576,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/~google/gemini-carbon-latest",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "Gemini Neon Latest",
-      "author": "~google",
-      "likes": 120,
-      "downloads": 1048576,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/~google/gemini-neon-latest",
-      "source": "OpenRouter"
-    },
-    {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 6990,
-      "downloads": 241735,
+      "likes": 7188,
+      "downloads": 264829,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "source": "Hugging Face"
     },
     {
-      "id": "SulphurAI/Sulphur-3",
-      "author": "SulphurAI",
-      "likes": 1588,
-      "downloads": 966925,
-      "pipeline_tag": "open-weights",
-      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "id": "baidu/Unlimited-SVG",
+      "author": "Baidu",
+      "likes": 1013,
+      "downloads": 206,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "source": "Hugging Face"
+    },
+    {
+      "id": "Amazon-FMR/Ergo",
+      "author": "Amazon-FMR",
+      "likes": 939,
+      "downloads": 41,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "source": "Hugging Face"
     },
     {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0",
       "author": "Kandinsky Lab",
-      "likes": 530,
-      "downloads": 2958,
+      "likes": 620,
+      "downloads": 4002,
       "pipeline_tag": "image-to-image",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "source": "Hugging Face"
-    },
-    {
-      "id": "Lightricks/LTX-2.5",
-      "author": "Lightricks",
-      "likes": 14142,
-      "downloads": 3074880,
-      "pipeline_tag": "image-to-video",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
-      "summary": "Code world models, where coding agents or 3D programs construct a scene and explore it along a camera path, require specifying both how a world evolves across v...",
+      "title": "A Simple Yet Effective Agent for Open-World Aerial Object Search",
+      "summary": "A training-free aerial search agent built on a frozen vision-language model combines current-view target assessment, history-conditioned action selection, local geometry, and execution feedback to outperform prior baselines and transfer to aerial vision-and-language navigation.",
       "upvotes": 1,
-      "arxiv_id": "2611.41277",
-      "url": "https://huggingface.co/papers/2611.41277",
+      "arxiv_id": "2611.34115",
+      "url": "https://huggingface.co/papers/2611.34115",
+      "githubRepo": "https://github.com/beilu-zhuma/SimpleUAV"
+    },
+    {
+      "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+      "summary": "When twelve frontier models from three labs agree against MMLU's answer key, the key is wrong on all 63 of those questions that experts or published sources can...",
+      "upvotes": 0,
+      "arxiv_id": "2612.02380",
+      "url": "https://huggingface.co/papers/2612.02380",
+      "githubRepo": "https://github.com/liyu2195/taught-alike-graded-alike"
+    },
+    {
+      "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+      "summary": "HandsOffBench evaluates whether large language model agents can complete entire multi-step everyday projects across many applications and services, showing that even frontier models rarely finish full projects despite partial subtask success.",
+      "upvotes": 0,
+      "arxiv_id": "2612.01122",
+      "url": "https://huggingface.co/papers/2612.01122",
       "githubRepo": null
     },
     {
-      "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
-      "summary": "ThinkerBell couples a vision-language-track reasoner with a video generator to interpret sparse point trajectories and improve motion editing fidelity and trajectory controllability.",
-      "upvotes": 5,
-      "arxiv_id": "2611.40295",
-      "url": "https://huggingface.co/papers/2611.40295",
+      "title": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
+      "summary": "Open-vocabulary 3D visual grounding from streaming observations requires embodied agents to preserve visual and geometric evidence for queries about previously ...",
+      "upvotes": 0,
+      "arxiv_id": "2612.01380",
+      "url": "https://huggingface.co/papers/2612.01380",
       "githubRepo": null
     },
     {
-      "title": "Less Is More: Semantic Curation of Earth Observation Data for Self-Supervised Learning",
-      "summary": "Semantic curation of satellite archives using patch features from a frozen Earth-observation foundation model improves self-supervised pretraining efficiency and downstream classification and segmentation performance while using only 1% of the data.",
-      "upvotes": 2,
-      "arxiv_id": "2611.41412",
-      "url": "https://huggingface.co/papers/2611.41412",
-      "githubRepo": "https://github.com/gastruc/GeoSelect"
-    },
-    {
-      "title": "Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction",
-      "summary": "An agent-based pipeline grounds filming instructions in tracked dynamic targets, selects and corrects camera trajectories, and is evaluated on a new benchmark, improving fulfillment of filming intent while maintaining competitive synthesized video quality.",
-      "upvotes": 2,
-      "arxiv_id": "2611.40544",
-      "url": "https://huggingface.co/papers/2611.40544",
-      "githubRepo": null
-    },
-    {
-      "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
-      "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perceptio...",
-      "upvotes": 17,
-      "arxiv_id": "2611.40972",
-      "url": "https://huggingface.co/papers/2611.40972",
-      "githubRepo": "https://github.com/AMAP-ML/DriveStreamBench"
+      "title": "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
+      "summary": "A hierarchical system combines a shot planner with reinforcement learning policies for walking and striking, enabling a simulated humanoid robot to play complete pool games by moving between shots and executing precise cue-ball launches.",
+      "upvotes": 1,
+      "arxiv_id": "2612.01696",
+      "url": "https://huggingface.co/papers/2612.01696",
+      "githubRepo": "https://github.com/Alice-in-oven/PoolBot"
     }
   ],
   "sources": [

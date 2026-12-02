@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "tool": {
-    "name": "Code Llama",
-    "org": "Meta AI",
+    "name": "Codestral 22B",
+    "org": "Mistral AI",
     "type": "Model",
     "task": "AI Coding",
-    "license": "Llama 2 Community License",
-    "year": 2023,
-    "size": "7B to 70B params",
-    "summary": "Meta's family of open-source code-specialized models (7B–70B) built on Llama 2, supporting code generation, infilling, and instruction-following for 100+ programming languages.",
-    "architecture": "Llama 2 fine-tuned on 500B code tokens, with infilling and long-context capability.",
-    "usage": "from transformers import AutoTokenizer, AutoModelForCausalLM\r\ntokenizer = AutoTokenizer.from_pretrained(\"meta-llama/CodeLlama-34b-Instruct-hf\")\r\nmodel = AutoModelForCausalLM.from_pretrained(\"meta-llama/CodeLlama-34b-Instruct-hf\")",
-    "benchmarks": "HumanEval: 53.7% (34B), pass@1",
-    "limitations": "Commercial use constraints from Llama 2 license.",
-    "url": "https://ai.meta.com/blog/code-llama-large-language-model-coding/",
+    "license": "Mistral Non-Production License",
+    "year": 2024,
+    "size": "22B params",
+    "summary": "Mistral AI's code generation model tailored for fill-in-the-middle (FIM), code completion, unit test drafting, and repository navigation across 80+ languages.",
+    "architecture": "Dense autoregressive model with 32k context and bidirectional FIM tokens.",
+    "usage": "from mistralai import Mistral\r\nclient = Mistral(api_key=\"API_KEY\")\r\nresponse = client.fim.complete(\r\n  model=\"codestral-latest\",\r\n  prompt=\"def calculate_fibonacci(n):\",\r\n  suffix=\"return result\"\r\n)",
+    "benchmarks": "HumanEval: 81.1%, MBPP: 78.2%, Spider: 67.5%",
+    "limitations": "Non-commercial license for direct weights use unless licensed via Mistral API.",
+    "url": "https://mistral.ai/news/codestral/",
     "citations": [
       {
-        "url": "https://arxiv.org/abs/2308.12950",
-        "text": "Code Llama Paper"
+        "url": "https://mistral.ai/news/codestral/",
+        "text": "Codestral Announcement"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "Meta's family of open-source code-specialized models (7B–70B) built on Llama 2, supporting code generation, infilling, and instruction-following for 100+ programming languages."
+    "description": "Mistral AI's code generation model tailored for fill-in-the-middle (FIM), code completion, unit test drafting, and repository navigation across 80+ languages."
   }
 }

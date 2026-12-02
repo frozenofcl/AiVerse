@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-01)
+### ⚡ AiVerse AI Radar (2026-12-02)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Nemotron 3.5 Bolt E4B (Q4_K_M)** (`Model`), **Gemini Hydrogen Latest** (`Model`), **HABI-12K** (`Dataset`) |
-| 🌟 **Tool of the Day** | **Code Llama** (Meta AI) — [Explore](https://ai.meta.com/blog/code-llama-large-language-model-coding/) |
+| 📥 **Queued for Review** | **Muse Spark Open** (`Model`), **Z.ai: GLM 5.4** (`Model`), **granite-docling-v2-2b** (`Model`), **granite-docling-v2-playground** (`Platform`), **tweet-human-vs-ai-v5** (`Dataset`) |
+| 🌟 **Tool of the Day** | **Codestral 22B** (Mistral AI) — [Explore](https://mistral.ai/news/codestral/) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Ref-Renderer: Beyond Geometric Proxies for Appeara...](https://huggingface.co/papers/2611.41277) |
-| 🛡️ **Catalog Links Checked** | **25/25** operational |
-| 🕒 **Last Synchronized** | `Tue, 01 Dec 2026 07:28:51 GMT` |
+| 📜 **Top Daily Paper** | [A Simple Yet Effective Agent for Open-World Aerial...](https://huggingface.co/papers/2611.34115) |
+| 🛡️ **Catalog Links Checked** | **23/25** operational |
+| 🕒 **Last Synchronized** | `Wed, 02 Dec 2026 07:28:56 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

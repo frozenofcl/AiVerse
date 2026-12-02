@@ -1,5 +1,58 @@
 [
   {
+    "id": "action_1796196536803_bxdjl",
+    "created_at": "2026-12-02T07:28:56.803Z",
+    "timestamp": "2026-12-02T07:28:56.803Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 5 new asset(s) queued",
+    "details": "Ingested 5 asset(s): Muse Spark Open, Z.ai: GLM 5.4, granite-docling-v2-2b, granite-docling-v2-playground, tweet-human-vs-ai-v5. Checked health for 25 links (2 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 52530ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 5,
+      "newlyIngested": [
+        {
+          "name": "Muse Spark Open",
+          "type": "Model",
+          "org": "Meta AI"
+        },
+        {
+          "name": "Z.ai: GLM 5.4",
+          "type": "Model",
+          "org": "z-ai"
+        },
+        {
+          "name": "granite-docling-v2-2b",
+          "type": "Model",
+          "org": "IBM"
+        },
+        {
+          "name": "granite-docling-v2-playground",
+          "type": "Platform",
+          "org": "IBM"
+        },
+        {
+          "name": "tweet-human-vs-ai-v5",
+          "type": "Dataset",
+          "org": "poseljacob"
+        }
+      ],
+      "brokenLinks": 2,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 52530,
+      "runId": "46832853852",
+      "runNumber": "168",
+      "sha": "acd12e2",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1796162571306_msrji",
     "created_at": "2026-12-01T22:02:51.305Z",
     "timestamp": "2026-12-01T22:02:51.305Z",

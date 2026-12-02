@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-01T07:28:11.135Z",
+  "timestamp": "2026-12-02T07:28:06.921Z",
   "vulnerabilities": {
     "info": 0,
     "low": 0,
     "moderate": 14,
-    "high": 26,
+    "high": 27,
     "critical": 2,
-    "total": 42
+    "total": 43
   },
   "totalDependencies": 578
 }
