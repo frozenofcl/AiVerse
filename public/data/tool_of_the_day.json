@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "tool": {
-    "name": "Codestral 22B",
-    "org": "Mistral AI",
+    "name": "Codex",
+    "org": "OpenAI",
     "type": "Model",
     "task": "AI Coding",
-    "license": "Mistral Non-Production License",
-    "year": 2024,
-    "size": "22B params",
-    "summary": "Mistral AI's code generation model tailored for fill-in-the-middle (FIM), code completion, unit test drafting, and repository navigation across 80+ languages.",
-    "architecture": "Dense autoregressive model with 32k context and bidirectional FIM tokens.",
-    "usage": "from mistralai import Mistral\r\nclient = Mistral(api_key=\"API_KEY\")\r\nresponse = client.fim.complete(\r\n  model=\"codestral-latest\",\r\n  prompt=\"def calculate_fibonacci(n):\",\r\n  suffix=\"return result\"\r\n)",
-    "benchmarks": "HumanEval: 81.1%, MBPP: 78.2%, Spider: 67.5%",
-    "limitations": "Non-commercial license for direct weights use unless licensed via Mistral API.",
-    "url": "https://mistral.ai/news/codestral/",
+    "license": "Proprietary",
+    "year": 2021,
+    "size": "12B params",
+    "summary": "OpenAI's code-specialized GPT model that powers GitHub Copilot, fine-tuned on billions of lines of public code.",
+    "architecture": "GPT-3 fine-tuned on 159GB of GitHub code across 54 programming languages.",
+    "usage": "# Codex is accessed via the OpenAI Completions API (deprecated in favor of GPT-4)\r\nfrom openai import OpenAI\r\nclient = OpenAI()\r\nresponse = client.completions.create(\r\n  model=\"code-davinci-002\",\r\n  prompt=\"# Python function to sort a list\\ndef sort_list(\",\r\n  max_tokens=100\r\n)",
+    "benchmarks": "HumanEval: 72% pass@100",
+    "limitations": "Deprecated — succeeded by GPT-4, can generate insecure code.",
+    "url": "https://openai.com/blog/openai-codex",
     "citations": [
       {
-        "url": "https://mistral.ai/news/codestral/",
-        "text": "Codestral Announcement"
+        "url": "https://arxiv.org/abs/2107.03374",
+        "text": "Chen et al. (2021) - Codex Paper"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "Mistral AI's code generation model tailored for fill-in-the-middle (FIM), code completion, unit test drafting, and repository navigation across 80+ languages."
+    "description": "OpenAI's code-specialized GPT model that powers GitHub Copilot, fine-tuned on billions of lines of public code."
   }
 }

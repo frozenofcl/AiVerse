@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T07:28:06.010Z",
+  "timestamp": "2026-12-03T12:13:14.170Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -56,37 +56,37 @@
       "source": "OpenRouter"
     },
     {
-      "id": "thinkingmachines/Inkling-2-Mini",
-      "author": "Thinking Machines",
-      "likes": 7188,
-      "downloads": 264829,
-      "pipeline_tag": "image-text-to-text",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "source": "Hugging Face"
-    },
-    {
-      "id": "baidu/Unlimited-SVG",
-      "author": "Baidu",
-      "likes": 1013,
-      "downloads": 206,
-      "pipeline_tag": "image-text-to-text",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "source": "Hugging Face"
-    },
-    {
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
-      "likes": 939,
-      "downloads": 41,
+      "likes": 1818,
+      "downloads": 10312,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "source": "Hugging Face"
     },
     {
+      "id": "baidu/Unlimited-SVG",
+      "author": "Baidu",
+      "likes": 1465,
+      "downloads": 20060,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "source": "Hugging Face"
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "author": "Thinking Machines",
+      "likes": 3953,
+      "downloads": 300528,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "source": "Hugging Face"
+    },
+    {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0",
       "author": "Kandinsky Lab",
-      "likes": 620,
-      "downloads": 4002,
+      "likes": 585,
+      "downloads": 7870,
       "pipeline_tag": "image-to-image",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "source": "Hugging Face"
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "A Simple Yet Effective Agent for Open-World Aerial Object Search",
-      "summary": "A training-free aerial search agent built on a frozen vision-language model combines current-view target assessment, history-conditioned action selection, local geometry, and execution feedback to outperform prior baselines and transfer to aerial vision-and-language navigation.",
+      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+      "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
+      "upvotes": 11,
+      "arxiv_id": "2612.01618",
+      "url": "https://huggingface.co/papers/2612.01618",
+      "githubRepo": "https://github.com/WeChatCV/WeGen2"
+    },
+    {
+      "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+      "summary": "Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe t...",
+      "upvotes": 0,
+      "arxiv_id": "2612.02459",
+      "url": "https://huggingface.co/papers/2612.02459",
+      "githubRepo": "https://github.com/crasmarum/CNet"
+    },
+    {
+      "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds",
+      "summary": "The World Turing Machine uses learned read-write operations over an evolving Address-Content memory to accumulate spatial evidence, enabling accurate feature prediction at unobserved viewpoints and pose matching without task-specific training.",
       "upvotes": 1,
-      "arxiv_id": "2611.34115",
-      "url": "https://huggingface.co/papers/2611.34115",
-      "githubRepo": "https://github.com/beilu-zhuma/SimpleUAV"
-    },
-    {
-      "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
-      "summary": "When twelve frontier models from three labs agree against MMLU's answer key, the key is wrong on all 63 of those questions that experts or published sources can...",
-      "upvotes": 0,
-      "arxiv_id": "2612.02380",
-      "url": "https://huggingface.co/papers/2612.02380",
-      "githubRepo": "https://github.com/liyu2195/taught-alike-graded-alike"
-    },
-    {
-      "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
-      "summary": "HandsOffBench evaluates whether large language model agents can complete entire multi-step everyday projects across many applications and services, showing that even frontier models rarely finish full projects despite partial subtask success.",
-      "upvotes": 0,
-      "arxiv_id": "2612.01122",
-      "url": "https://huggingface.co/papers/2612.01122",
+      "arxiv_id": "2612.00140",
+      "url": "https://huggingface.co/papers/2612.00140",
       "githubRepo": null
     },
     {
-      "title": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
-      "summary": "Open-vocabulary 3D visual grounding from streaming observations requires embodied agents to preserve visual and geometric evidence for queries about previously ...",
+      "title": "CORO-V: Consistent Orientations of Multiple Objects in Video",
+      "summary": "A model for multi-object orientation estimation in video leverages shared scene context and temporal rotation consistency, achieving state-of-the-art accuracy and speed while improving spatial reasoning in frozen vision-language models.",
       "upvotes": 0,
-      "arxiv_id": "2612.01380",
-      "url": "https://huggingface.co/papers/2612.01380",
+      "arxiv_id": "2612.04204",
+      "url": "https://huggingface.co/papers/2612.04204",
       "githubRepo": null
     },
     {
-      "title": "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
-      "summary": "A hierarchical system combines a shot planner with reinforcement learning policies for walking and striking, enabling a simulated humanoid robot to play complete pool games by moving between shots and executing precise cue-ball launches.",
-      "upvotes": 1,
-      "arxiv_id": "2612.01696",
-      "url": "https://huggingface.co/papers/2612.01696",
-      "githubRepo": "https://github.com/Alice-in-oven/PoolBot"
+      "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
+      "summary": "Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests. Yet much software runs inside a live...",
+      "upvotes": 4,
+      "arxiv_id": "2611.39516",
+      "url": "https://huggingface.co/papers/2611.39516",
+      "githubRepo": "https://github.com/Touchstone-AI-Lab/Game-SWE"
     }
   ],
   "sources": [

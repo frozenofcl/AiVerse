@@ -1,60 +1,53 @@
-# ⚡ AiVerse AI Radar (2026-12-02)
+# ⚡ AiVerse AI Radar (2026-12-03)
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Wed, 02 Dec 2026 07:28:56 GMT`*
+*Last Synchronized: `Thu, 03 Dec 2026 12:13:51 GMT`*
 
 ---
 
-## 📥 Newly Queued Assets for Review (5)
+## 📥 Newly Queued Assets for Review (4)
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Muse Spark Open** (`Model` • *Meta AI*)
-> Frontier Research model by Meta AI benchmarked on Artificial Analysis with an Intelligence Index of 24.9 and a verified 1049k Context window.
+### **Nex-N2-Pro** (`Model` • *Nex AGI*)
+> Frontier Research model by Nex AGI benchmarked on Artificial Analysis and a verified 262k Context window.
 
 - 🏷️ **Domain & License**: `Research` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Context Window: 1049k Context, Intelligence Index: 24.9, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/muse-spark-open](https://artificialanalysis.ai/models/muse-spark-open)
+- ⚡ **Metrics**: `Context Window: 262k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/nex-n2-pro](https://artificialanalysis.ai/models/nex-n2-pro)
 
-### **Z.ai: GLM 5.4** (`Model` • *z-ai*)
-> GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.
+### **Amazon Ergo** (`Model` • *Amazon Web Services*)
+> Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters.
 
-- 🏷️ **Domain & License**: `AI Coding` • `Proprietary` (2026)
+- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
 - ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/z-ai/glm-5.4](https://openrouter.ai/z-ai/glm-5.4)
+- 🔗 **Resource Link**: [https://openrouter.ai/amazon/ergo-1.0](https://openrouter.ai/amazon/ergo-1.0)
 
-### **granite-docling-v2-2b** (`Model` • *IBM*)
-> Open-weights Multimodal model developed by IBM (2B params).
+### **Ergo** (`Model` • *Amazon-FMR*)
+> Open-weights NLP model developed by Amazon-FMR.
 
-- 🏷️ **Domain & License**: `Multimodal` • `Apache-2.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 301, Downloads: 602`
-- 🔗 **Resource Link**: [https://huggingface.co/ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b)
+- 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 1,818, Downloads: 10,312`
+- 🔗 **Resource Link**: [https://huggingface.co/Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)
 
-### **granite-docling-v2-playground** (`Platform` • *IBM*)
-> Interactive multimodal showcase hosted by IBM on Hugging Face Spaces.
+### **Lumine2-data** (`Dataset` • *LumineResearch*)
+> Lumine2-data 中文 | English Lumine2-data is the gameplay dataset released with Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games. It contains 8,788 hours of human gameplay across 134 commercial PC games in 13 genres: clean 1080p/60 Hz video (with Chinese in-game HUD and UI) paired with synchronized Windows keyboard and mouse event logs, recorded by experienced players, often across full main storylines. (a) Recording hours by game (tile area ∝… See the full description on the dataset page:.
 
-- 🏷️ **Domain & License**: `Multimodal` • `Community Hosted` (2026)
-- ⚡ **Metrics**: `Hugging Face Space Likes: 54`
-- 🔗 **Resource Link**: [https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground](https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground)
-
-### **tweet-human-vs-ai-v5** (`Dataset` • *poseljacob*)
-> tweet-human-vs-ai-v5 Matched-topic Human-vs-AI X (Twitter) speech dataset and full evaluation traces accompanying poseljacob/Inkling-2-Mini-tweet-v5. Contents human_vs_ai_train_v5.jsonl (2,526 matched-topic training rows: 619 candid real human tweets across 64 accounts vs. Opus Standard, Opus "Casual", Writer v3, and adversarial Writer v4). human_vs_ai_eval_v5.jsonl (327 strictly unseen-author eval rows: 71 real human tweets across 10 held-out authors vs. all 4… See the full description on the dataset page:.
-
-- 🏷️ **Domain & License**: `NLP` • `MIT` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 40, Downloads: 777`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5](https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5)
+- 🏷️ **Domain & License**: `Multimodal` • `CC-BY-4.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 77, Downloads: 7,829`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/LumineResearch/Lumine2-data](https://huggingface.co/datasets/LumineResearch/Lumine2-data)
 
 ---
 
 ## 🌟 Featured AI Tool of the Day
-### **Codestral 22B** (`Model` • *Mistral AI*)
-> Mistral AI's code generation model tailored for fill-in-the-middle (FIM), code completion, unit test drafting, and repository navigation across 80+ languages.
+### **Codex** (`Model` • *OpenAI*)
+> OpenAI's code-specialized GPT model that powers GitHub Copilot, fine-tuned on billions of lines of public code.
 
-- 🏛️ **Architecture**: Dense autoregressive model with 32k context and bidirectional FIM tokens.
-- ⚡ **Benchmarks**: `HumanEval: 81.1%, MBPP: 78.2%, Spider: 67.5%`
-- 🏷️ **Domain & License**: `AI Coding` • `Mistral Non-Production License` (Released: 2024)
-- 🔗 **Resource Link**: [https://mistral.ai/news/codestral/](https://mistral.ai/news/codestral/)
+- 🏛️ **Architecture**: GPT-3 fine-tuned on 159GB of GitHub code across 54 programming languages.
+- ⚡ **Benchmarks**: `HumanEval: 72% pass@100`
+- 🏷️ **Domain & License**: `AI Coding` • `Proprietary` (Released: 2021)
+- 🔗 **Resource Link**: [https://openai.com/blog/openai-codex](https://openai.com/blog/openai-codex)
 
 ---
 ## 🔥 Multi-Platform AI Model Radar
@@ -68,10 +61,10 @@
 | **Z.ai: GLM 5.4** | `OpenRouter` | z-ai (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/z-ai/glm-5.4) |
 | **Amazon Ergo** | `OpenRouter` | Amazon Web Services (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/amazon/ergo-1.0) |
 | **Gemini Hydrogen Latest** | `OpenRouter` | ~google (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/~google/gemini-hydrogen-latest) |
-| **thinkingmachines/Inkling-2-Mini** | `Hugging Face` | Thinking Machines (image-text-to-text) | ❤️ 7,188 · 📥 264,829 | [View](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
-| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 1,013 · 📥 206 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
-| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 939 · 📥 41 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
-| **kandinskylab/Kandinsky-ImageSR-2.0** | `Hugging Face` | Kandinsky Lab (image-to-image) | ❤️ 620 · 📥 4,002 | [View](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) |
+| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 1,818 · 📥 10,312 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
+| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 1,465 · 📥 20,060 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
+| **thinkingmachines/Inkling-2-Mini** | `Hugging Face` | Thinking Machines (image-text-to-text) | ❤️ 3,953 · 📥 300,528 | [View](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| **kandinskylab/Kandinsky-ImageSR-2.0** | `Hugging Face` | Kandinsky Lab (image-to-image) | ❤️ 585 · 📥 7,870 | [View](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) |
 
 
 ---
@@ -81,11 +74,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **A Simple Yet Effective Agent for Open-World Aerial Object Search** | 👍 1 | A training-free aerial search agent built on a frozen vision-language model combines current-view target assessment, history-conditioned action selection, local geometry, and execution feedback to outperform prior baselines and transfer to aerial vision-and-language navigation. | [Read](https://huggingface.co/papers/2611.34115) |
-| **Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes** | 👍 0 | When twelve frontier models from three labs agree against MMLU's answer key, the key is wrong on all 63 of those questions that experts or published sources can... | [Read](https://huggingface.co/papers/2612.02380) |
-| **HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?** | 👍 0 | HandsOffBench evaluates whether large language model agents can complete entire multi-step everyday projects across many applications and services, showing that even frontier models rarely finish full projects despite partial subtask success. | [Read](https://huggingface.co/papers/2612.01122) |
-| **OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding** | 👍 0 | Open-vocabulary 3D visual grounding from streaming observations requires embodied agents to preserve visual and geometric evidence for queries about previously ... | [Read](https://huggingface.co/papers/2612.01380) |
-| **PoolBot: A Humanoid Robot for Playing Complete Racks of Pool** | 👍 1 | A hierarchical system combines a shot planner with reinforcement learning policies for walking and striking, enabling a simulated humanoid robot to play complete pool games by moving between shots and executing precise cue-ball launches. | [Read](https://huggingface.co/papers/2612.01696) |
+| **WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation** | 👍 11 | WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context. | [Read](https://huggingface.co/papers/2612.01618) |
+| **Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement** | 👍 0 | Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe t... | [Read](https://huggingface.co/papers/2612.02459) |
+| **World Turing Machine: Learning Read-Write Memory for 3D Worlds** | 👍 1 | The World Turing Machine uses learned read-write operations over an evolving Address-Content memory to accumulate spatial evidence, enabling accurate feature prediction at unobserved viewpoints and pose matching without task-specific training. | [Read](https://huggingface.co/papers/2612.00140) |
+| **CORO-V: Consistent Orientations of Multiple Objects in Video** | 👍 0 | A model for multi-object orientation estimation in video leverages shared scene context and temporal rotation consistency, achieving state-of-the-art accuracy and speed while improving spatial reasoning in frozen vision-language models. | [Read](https://huggingface.co/papers/2612.04204) |
+| **GameSWE: Evaluating Coding Agents in Live Game Runtimes** | 👍 4 | Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests. Yet much software runs inside a live... | [Read](https://huggingface.co/papers/2611.39516) |
 
 
 ---

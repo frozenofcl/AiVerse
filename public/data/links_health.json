@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-02T07:28:06.183Z",
+  "timestamp": "2026-12-03T12:13:14.474Z",
   "checked": 25,
   "healthy": 23,
   "broken": 2,
   "issues": [
     {
-      "name": "Midjourney",
-      "url": "https://www.midjourney.com",
+      "name": "Leonardo.ai",
+      "url": "https://leonardo.ai",
       "status": 403
     },
     {
-      "name": "Poe",
-      "url": "https://poe.com",
+      "name": "Canva AI",
+      "url": "https://www.canva.com/ai-image-generator",
       "status": 403
     }
   ]
