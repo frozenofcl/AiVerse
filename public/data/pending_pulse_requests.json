@@ -1,5 +1,113 @@
 [
   {
+    "name": "audio-fc",
+    "type": "Dataset",
+    "summary": "AudioFC v1.0 Blog post GitHub AudioFC evaluates function calling from speech. It tests whether a model can choose the right tools and arguments, ask for clarification or confirmation when needed, and explain when no available tool can fulfill the request. The dataset contains 1,000 English scenarios across eight tasks and six domains, with 1,417 user-turn recordings and matching written transcripts. The user-turn audio was synthesized with VoxCPM2 using… See the full description on the dataset page:.",
+    "task": "Audio",
+    "license": "CC-BY-4.0",
+    "year": 2026,
+    "org": "Liquid AI",
+    "size": "1K<n<10K",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"LiquidAI/audio-fc\")",
+    "benchmarks": "Hugging Face Likes: 80, Downloads: 435",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/LiquidAI/audio-fc",
+    "citations": [
+      {
+        "text": "LiquidAI/audio-fc on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/LiquidAI/audio-fc"
+      }
+    ],
+    "description": "AudioFC v1.0 Blog post GitHub AudioFC evaluates function calling from speech. It tests whether a model can choose the right tools and arguments, ask for clarification or confirmation when needed, and explain when no available tool can fulfill the request. The dataset contains 1,000 English scenarios across eight tasks and six domains, with 1,417 user-turn recordings and matching written transcripts. The user-turn audio was synthesized with VoxCPM2 using… See the full description on the dataset page:.",
+    "created_at": "2026-12-04T18:37:27.748Z"
+  },
+  {
+    "name": "cellgemma-e4b",
+    "type": "Model",
+    "summary": "Open-weights NLP model developed by Google DeepMind (4B params).",
+    "task": "NLP",
+    "license": "Apache-2.0",
+    "year": 2026,
+    "org": "Google DeepMind",
+    "size": "4B params",
+    "architecture": "Google DeepMind text generation architecture with open weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"google/cellgemma-e4b\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"google/cellgemma-e4b\")",
+    "benchmarks": "Hugging Face Likes: 470, Downloads: 6,108",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/google/cellgemma-e4b",
+    "citations": [
+      {
+        "text": "google/cellgemma-e4b on Hugging Face",
+        "url": "https://huggingface.co/google/cellgemma-e4b"
+      }
+    ],
+    "description": "Open-weights NLP model developed by Google DeepMind (4B params).",
+    "created_at": "2026-12-04T18:37:27.748Z"
+  },
+  {
+    "name": "Qwen4 35B A3B",
+    "type": "Model",
+    "summary": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max.",
+    "task": "AI Coding",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Alibaba (Qwen)",
+    "size": "1049k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"qwen/qwen4-35b-a3b\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+    "citations": [
+      {
+        "text": "Qwen4 35B A3B on OpenRouter",
+        "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
+      }
+    ],
+    "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max.",
+    "created_at": "2026-12-04T18:37:27.748Z"
+  },
+  {
+    "name": "JT-MINI",
+    "type": "Model",
+    "summary": "Frontier NLP model by China Mobile benchmarked on Artificial Analysis and a verified 128k Context window.",
+    "task": "NLP",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "China Mobile",
+    "size": "128k Context · Proprietary Model",
+    "architecture": "Proprietary frontier neural architecture developed by China Mobile, featuring native 128k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/jt-mini",
+    "benchmarks": "Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/jt-mini",
+    "citations": [
+      {
+        "text": "JT-MINI on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/jt-mini"
+      },
+      {
+        "text": "JT-MINI Inference Providers",
+        "url": "https://artificialanalysis.ai/models/jt-mini/providers"
+      }
+    ],
+    "description": "Frontier NLP model by China Mobile benchmarked on Artificial Analysis and a verified 128k Context window.",
+    "created_at": "2026-12-04T18:37:27.748Z"
+  },
+  {
     "name": "CounterStrike-Dataset",
     "type": "Dataset",
     "summary": "CounterStrike-10K Anirudhh Ramesh ETH Zürich Work done while student at ETH Zürich A large-scale, 10-POV Counter-Strike 2 gameplay dataset for multi-agent world modeling, action modeling, and 3D scene understanding. Every retained round captures all 10 synchronized player perspectives from professional HLTV matches at 1280×720, 32 FPS with lossless audio, aligned 64 Hz replay controls, player/game states, sparse game events, 2D… See the full description on the dataset page:.",

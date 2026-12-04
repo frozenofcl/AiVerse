@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T08:27:03.577Z",
+  "timestamp": "2026-12-04T18:37:27.772Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -29,6 +29,15 @@
       "source": "Artificial Analysis"
     },
     {
+      "id": "Qwen4 35B A3B",
+      "author": "Alibaba (Qwen)",
+      "likes": 120,
+      "downloads": 1048576,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+      "source": "OpenRouter"
+    },
+    {
       "id": "MiniMax: MiniMax M4",
       "author": "MiniMax",
       "likes": 120,
@@ -47,18 +56,9 @@
       "source": "OpenRouter"
     },
     {
-      "id": "Amazon Ergo",
-      "author": "Amazon Web Services",
-      "likes": 120,
-      "downloads": 1048576,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/amazon/ergo-1.0",
-      "source": "OpenRouter"
-    },
-    {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 2266,
+      "likes": 3815,
       "downloads": 12,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -67,7 +67,7 @@
     {
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
-      "likes": 2092,
+      "likes": 2179,
       "downloads": 10312,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
@@ -76,7 +76,7 @@
     {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 1662,
+      "likes": 1741,
       "downloads": 20060,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
@@ -85,7 +85,7 @@
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 4071,
+      "likes": 4109,
       "downloads": 300528,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "ZoomLynx: Learning to Zoom In on What Matters",
-      "summary": "Active reasoning matters. High-resolution visual tasks require models to seek local evidence and adapt their next move to what they observe. Yet base vision-lan...",
-      "upvotes": 4,
-      "arxiv_id": "2611.40816",
-      "url": "https://huggingface.co/papers/2611.40816",
-      "githubRepo": "https://github.com/Skywalker-yqz/ZoomLynx"
-    },
-    {
-      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
-      "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represent...",
-      "upvotes": 14,
-      "arxiv_id": "2611.40817",
-      "url": "https://huggingface.co/papers/2611.40817",
-      "githubRepo": "https://github.com/Skywalker-yqz/CodingDINO"
-    },
-    {
-      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
-      "summary": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operatin...",
-      "upvotes": 10,
-      "arxiv_id": "2612.02332",
-      "url": "https://huggingface.co/papers/2612.02332",
-      "githubRepo": "https://github.com/LumineResearch/Lumine2"
-    },
-    {
-      "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
-      "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare,...",
-      "upvotes": 4,
-      "arxiv_id": "2612.05501",
-      "url": "https://huggingface.co/papers/2612.05501",
-      "githubRepo": "https://github.com/RadGB/RadGB"
-    },
-    {
-      "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
-      "summary": "PhysGenHOI generates hand-object interaction videos that are physically consistent by combining physical reasoning, simulation, hand-motion fitting, and physics-reward optimization of a pretrained video model.",
-      "upvotes": 1,
-      "arxiv_id": "2612.02329",
-      "url": "https://huggingface.co/papers/2612.02329",
+      "title": "A possible path towards intelligence",
+      "summary": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one cru...",
+      "upvotes": 0,
+      "arxiv_id": "2612.02533",
+      "url": "https://huggingface.co/papers/2612.02533",
       "githubRepo": null
+    },
+    {
+      "title": "Variable-size Discovery and Representation of Atomic Propositions",
+      "summary": "Atomic Proposition Embeddings dynamically encode sentences as variable-size bags of atomic proposition vectors via a slot mechanism, matching larger sentence encoders and improving proposition-level retrieval without task-specific fine-tuning.",
+      "upvotes": 6,
+      "arxiv_id": "2612.04123",
+      "url": "https://huggingface.co/papers/2612.04123",
+      "githubRepo": "https://github.com/SapienzaNLP/APE"
+    },
+    {
+      "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
+      "summary": "A lightweight learned comparator isolates geometric consistency cues from frozen VGGT-Ω features to measure physical scene changes and transfers zero-shot across robot recordings, viewpoints, and appearances.",
+      "upvotes": 1,
+      "arxiv_id": "2612.03699",
+      "url": "https://huggingface.co/papers/2612.03699",
+      "githubRepo": "https://github.com/shamangary/lpegs"
+    },
+    {
+      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+      "summary": "Intervention-to-Skill converts execution-supported large-model interventions into reusable procedural skills, allowing fixed small and large models to improve task quality and reduce large-model involvement through cumulative collaboration.",
+      "upvotes": 1,
+      "arxiv_id": "2612.05100",
+      "url": "https://huggingface.co/papers/2612.05100",
+      "githubRepo": "https://github.com/ModalityDance/I2S"
+    },
+    {
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that...",
+      "upvotes": 7,
+      "arxiv_id": "2612.06318",
+      "url": "https://huggingface.co/papers/2612.06318",
+      "githubRepo": "https://github.com/samynhn/LiteCa"
     }
   ],
   "sources": [
