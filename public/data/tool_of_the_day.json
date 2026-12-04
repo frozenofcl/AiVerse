@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "tool": {
-    "name": "Codex",
-    "org": "OpenAI",
-    "type": "Model",
-    "task": "AI Coding",
-    "license": "Proprietary",
-    "year": 2021,
-    "size": "12B params",
-    "summary": "OpenAI's code-specialized GPT model that powers GitHub Copilot, fine-tuned on billions of lines of public code.",
-    "architecture": "GPT-3 fine-tuned on 159GB of GitHub code across 54 programming languages.",
-    "usage": "# Codex is accessed via the OpenAI Completions API (deprecated in favor of GPT-4)\r\nfrom openai import OpenAI\r\nclient = OpenAI()\r\nresponse = client.completions.create(\r\n  model=\"code-davinci-002\",\r\n  prompt=\"# Python function to sort a list\\ndef sort_list(\",\r\n  max_tokens=100\r\n)",
-    "benchmarks": "HumanEval: 72% pass@100",
-    "limitations": "Deprecated — succeeded by GPT-4, can generate insecure code.",
-    "url": "https://openai.com/blog/openai-codex",
+    "name": "Common Crawl",
+    "org": "Common Crawl",
+    "type": "Dataset",
+    "task": "NLP",
+    "license": "Public Domain (Terms of Use apply)",
+    "year": 2008,
+    "size": "3+ billion web pages, ~1PB compressed",
+    "summary": "A massive open repository of web crawl data containing petabytes of raw text used as the primary pre-training corpus for most modern LLMs.",
+    "architecture": "WARC/WET file format of crawled web content across decades.",
+    "usage": "# Access via AWS S3 public dataset\r\nimport boto3\r\ns3 = boto3.client('s3', region_name='us-east-1')\r\n# Browse at s3://commoncrawl/\r\nresponse = s3.list_objects_v2(Bucket='commoncrawl', Prefix='crawl-data/CC-MAIN-2024-10/')",
+    "benchmarks": "Used to train GPT-3, LLaMA, Falcon, and virtually all frontier models",
+    "limitations": "Requires extensive filtering (toxic content, duplicates, low quality) before use.",
+    "url": "https://commoncrawl.org/",
     "citations": [
       {
-        "url": "https://arxiv.org/abs/2107.03374",
-        "text": "Chen et al. (2021) - Codex Paper"
+        "url": "https://commoncrawl.org/",
+        "text": "Common Crawl Official Site"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "OpenAI's code-specialized GPT model that powers GitHub Copilot, fine-tuned on billions of lines of public code."
+    "description": "A massive open repository of web crawl data containing petabytes of raw text used as the primary pre-training corpus for most modern LLMs."
   }
 }

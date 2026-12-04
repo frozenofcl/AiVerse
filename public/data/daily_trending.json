@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T12:13:14.170Z",
+  "timestamp": "2026-12-04T08:27:03.577Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -29,6 +29,15 @@
       "source": "Artificial Analysis"
     },
     {
+      "id": "MiniMax: MiniMax M4",
+      "author": "MiniMax",
+      "likes": 120,
+      "downloads": 1000000,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/minimax/minimax-m4",
+      "source": "OpenRouter"
+    },
+    {
       "id": "Z.ai: GLM 5.4",
       "author": "z-ai",
       "likes": 120,
@@ -47,18 +56,18 @@
       "source": "OpenRouter"
     },
     {
-      "id": "Gemini Hydrogen Latest",
-      "author": "~google",
-      "likes": 120,
-      "downloads": 1048576,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
-      "source": "OpenRouter"
+      "id": "Qwen/Qwen4-35B-A3B",
+      "author": "Alibaba (Qwen)",
+      "likes": 2266,
+      "downloads": 12,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hugging Face"
     },
     {
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
-      "likes": 1818,
+      "likes": 2092,
       "downloads": 10312,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
@@ -67,7 +76,7 @@
     {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 1465,
+      "likes": 1662,
       "downloads": 20060,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
@@ -76,62 +85,53 @@
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 3953,
+      "likes": 4071,
       "downloads": 300528,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "source": "Hugging Face"
-    },
-    {
-      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "author": "Kandinsky Lab",
-      "likes": 585,
-      "downloads": 7870,
-      "pipeline_tag": "image-to-image",
-      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-      "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
-      "upvotes": 11,
-      "arxiv_id": "2612.01618",
-      "url": "https://huggingface.co/papers/2612.01618",
-      "githubRepo": "https://github.com/WeChatCV/WeGen2"
-    },
-    {
-      "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-      "summary": "Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe t...",
-      "upvotes": 0,
-      "arxiv_id": "2612.02459",
-      "url": "https://huggingface.co/papers/2612.02459",
-      "githubRepo": "https://github.com/crasmarum/CNet"
-    },
-    {
-      "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds",
-      "summary": "The World Turing Machine uses learned read-write operations over an evolving Address-Content memory to accumulate spatial evidence, enabling accurate feature prediction at unobserved viewpoints and pose matching without task-specific training.",
-      "upvotes": 1,
-      "arxiv_id": "2612.00140",
-      "url": "https://huggingface.co/papers/2612.00140",
-      "githubRepo": null
-    },
-    {
-      "title": "CORO-V: Consistent Orientations of Multiple Objects in Video",
-      "summary": "A model for multi-object orientation estimation in video leverages shared scene context and temporal rotation consistency, achieving state-of-the-art accuracy and speed while improving spatial reasoning in frozen vision-language models.",
-      "upvotes": 0,
-      "arxiv_id": "2612.04204",
-      "url": "https://huggingface.co/papers/2612.04204",
-      "githubRepo": null
-    },
-    {
-      "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
-      "summary": "Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests. Yet much software runs inside a live...",
+      "title": "ZoomLynx: Learning to Zoom In on What Matters",
+      "summary": "Active reasoning matters. High-resolution visual tasks require models to seek local evidence and adapt their next move to what they observe. Yet base vision-lan...",
       "upvotes": 4,
-      "arxiv_id": "2611.39516",
-      "url": "https://huggingface.co/papers/2611.39516",
-      "githubRepo": "https://github.com/Touchstone-AI-Lab/Game-SWE"
+      "arxiv_id": "2611.40816",
+      "url": "https://huggingface.co/papers/2611.40816",
+      "githubRepo": "https://github.com/Skywalker-yqz/ZoomLynx"
+    },
+    {
+      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represent...",
+      "upvotes": 14,
+      "arxiv_id": "2611.40817",
+      "url": "https://huggingface.co/papers/2611.40817",
+      "githubRepo": "https://github.com/Skywalker-yqz/CodingDINO"
+    },
+    {
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "summary": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operatin...",
+      "upvotes": 10,
+      "arxiv_id": "2612.02332",
+      "url": "https://huggingface.co/papers/2612.02332",
+      "githubRepo": "https://github.com/LumineResearch/Lumine2"
+    },
+    {
+      "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+      "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare,...",
+      "upvotes": 4,
+      "arxiv_id": "2612.05501",
+      "url": "https://huggingface.co/papers/2612.05501",
+      "githubRepo": "https://github.com/RadGB/RadGB"
+    },
+    {
+      "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
+      "summary": "PhysGenHOI generates hand-object interaction videos that are physically consistent by combining physical reasoning, simulation, hand-motion fitting, and physics-reward optimization of a pretrained video model.",
+      "upvotes": 1,
+      "arxiv_id": "2612.02329",
+      "url": "https://huggingface.co/papers/2612.02329",
+      "githubRepo": null
     }
   ],
   "sources": [

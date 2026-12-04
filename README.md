@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-03)
+### ⚡ AiVerse AI Radar (2026-12-04)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Nex-N2-Pro** (`Model`), **Amazon Ergo** (`Model`), **Ergo** (`Model`), **Lumine2-data** (`Dataset`) |
-| 🌟 **Tool of the Day** | **Codex** (OpenAI) — [Explore](https://openai.com/blog/openai-codex) |
+| 📥 **Queued for Review** | **LFM2.5-VL-1.6B** (`Model`), **MiniMax: MiniMax M4** (`Model`), **Unlimited-SVG** (`Model`), **CounterStrike-Dataset** (`Dataset`) |
+| 🌟 **Tool of the Day** | **Common Crawl** (Common Crawl) — [Explore](https://commoncrawl.org/) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [WeGen2: Native Pixel-Space Modeling for Unified Mu...](https://huggingface.co/papers/2612.01618) |
-| 🛡️ **Catalog Links Checked** | **23/25** operational |
-| 🕒 **Last Synchronized** | `Thu, 03 Dec 2026 12:13:51 GMT` |
+| 📜 **Top Daily Paper** | [ZoomLynx: Learning to Zoom In on What Matters...](https://huggingface.co/papers/2611.40816) |
+| 🛡️ **Catalog Links Checked** | **20/25** operational |
+| 🕒 **Last Synchronized** | `Fri, 04 Dec 2026 08:27:54 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

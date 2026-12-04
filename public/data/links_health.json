@@ -1,18 +1,33 @@
 {
-  "timestamp": "2026-12-03T12:13:14.474Z",
+  "timestamp": "2026-12-04T08:27:03.786Z",
   "checked": 25,
-  "healthy": 23,
-  "broken": 2,
+  "healthy": 20,
+  "broken": 5,
   "issues": [
+    {
+      "name": "Lovable.dev",
+      "url": "https://lovable.dev",
+      "status": 403
+    },
     {
       "name": "Leonardo.ai",
       "url": "https://leonardo.ai",
       "status": 403
     },
     {
-      "name": "Canva AI",
-      "url": "https://www.canva.com/ai-image-generator",
-      "status": 403
+      "name": "UltraFeedback",
+      "url": "https://huggingface.co/datasets/argilla/ultrafeedback",
+      "status": 401
+    },
+    {
+      "name": "Microsoft Copilot",
+      "url": "https://copilot.microsoft.com",
+      "status": 405
+    },
+    {
+      "name": "GPT-3",
+      "url": "https://openai.com/research/language-models-are-few-shot-learners",
+      "status": 404
     }
   ]
 }

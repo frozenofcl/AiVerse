@@ -1,5 +1,53 @@
 [
   {
+    "id": "action_1796372874678_etqv3",
+    "created_at": "2026-12-04T08:27:54.678Z",
+    "timestamp": "2026-12-04T08:27:54.678Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 4 new asset(s) queued",
+    "details": "Ingested 4 asset(s): LFM2.5-VL-1.6B, MiniMax: MiniMax M4, Unlimited-SVG, CounterStrike-Dataset. Checked health for 25 links (5 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 52413ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 4,
+      "newlyIngested": [
+        {
+          "name": "LFM2.5-VL-1.6B",
+          "type": "Model",
+          "org": "Liquid AI"
+        },
+        {
+          "name": "MiniMax: MiniMax M4",
+          "type": "Model",
+          "org": "MiniMax"
+        },
+        {
+          "name": "Unlimited-SVG",
+          "type": "Model",
+          "org": "Baidu"
+        },
+        {
+          "name": "CounterStrike-Dataset",
+          "type": "Dataset",
+          "org": "ArnieRamesh"
+        }
+      ],
+      "brokenLinks": 5,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 52413,
+      "runId": "47297610084",
+      "runNumber": "170",
+      "sha": "835bfc7",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1796360016550_t22mu",
     "created_at": "2026-12-04T04:53:36.550Z",
     "timestamp": "2026-12-04T04:53:36.550Z",
