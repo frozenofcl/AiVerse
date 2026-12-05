@@ -1,5 +1,113 @@
 [
   {
+    "name": "atlantic-cc-v1.0",
+    "type": "Dataset",
+    "summary": "Atlantic-CC v1.0 Atlantic-CC is a 17.1T-token open pretraining dataset built from Common Crawl with Generative Curation. Unlike prior open datasets, which rely on cheap heuristics and classifiers to decide what to keep, Generative Curation curates with a strong LLM that follows a natural-language specification describing useful training data. To scale this to all of Common Crawl, we distilled the LLM into a fast cascade of three classifiers and ran it over 8.58M WARCs from 2013… See the full description on the dataset page:.",
+    "task": "NLP",
+    "license": "Open Data",
+    "year": 2026,
+    "org": "commoncrawl",
+    "size": "1B<n<10B",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"commoncrawl/atlantic-cc-v1.0\")",
+    "benchmarks": "Hugging Face Likes: 72, Downloads: 1,710",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
+    "citations": [
+      {
+        "text": "commoncrawl/atlantic-cc-v1.0 on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0"
+      }
+    ],
+    "description": "Atlantic-CC v1.0 Atlantic-CC is a 17.1T-token open pretraining dataset built from Common Crawl with Generative Curation. Unlike prior open datasets, which rely on cheap heuristics and classifiers to decide what to keep, Generative Curation curates with a strong LLM that follows a natural-language specification describing useful training data. To scale this to all of Common Crawl, we distilled the LLM into a fast cascade of three classifiers and ran it over 8.58M WARCs from 2013… See the full description on the dataset page:.",
+    "created_at": "2026-12-05T10:02:14.746Z"
+  },
+  {
+    "name": "Qwen4-35B-A3B-FP8",
+    "type": "Model",
+    "summary": "Open-weights Multimodal model developed by Alibaba (Qwen) (35B params).",
+    "task": "Multimodal",
+    "license": "Apache-2.0",
+    "year": 2026,
+    "org": "Alibaba (Qwen)",
+    "size": "35B params",
+    "architecture": "Alibaba (Qwen) image text to text architecture with open weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"Qwen/Qwen4-35B-A3B-FP8\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"Qwen/Qwen4-35B-A3B-FP8\")",
+    "benchmarks": "Hugging Face Likes: 458, Downloads: 18,379",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+    "citations": [
+      {
+        "text": "Qwen/Qwen4-35B-A3B-FP8 on Hugging Face",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+      }
+    ],
+    "description": "Open-weights Multimodal model developed by Alibaba (Qwen) (35B params).",
+    "created_at": "2026-12-05T10:02:14.746Z"
+  },
+  {
+    "name": "Gemini Carbon Latest",
+    "type": "Model",
+    "summary": "This model always redirects to the latest model in the Gemini Carbon family.",
+    "task": "NLP",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "~google",
+    "size": "1049k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"~google/gemini-carbon-latest\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/~google/gemini-carbon-latest",
+    "citations": [
+      {
+        "text": "Gemini Carbon Latest on OpenRouter",
+        "url": "https://openrouter.ai/~google/gemini-carbon-latest"
+      }
+    ],
+    "description": "This model always redirects to the latest model in the Gemini Carbon family.",
+    "created_at": "2026-12-05T10:02:14.746Z"
+  },
+  {
+    "name": "Qwen3.5 0.8B",
+    "type": "Model",
+    "summary": "Frontier NLP model by Alibaba (Qwen) benchmarked on Artificial Analysis and a verified 262k Context window.",
+    "task": "NLP",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "Alibaba (Qwen)",
+    "size": "262k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by Alibaba (Qwen), featuring native 262k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/qwen3-5-0-8b",
+    "benchmarks": "Context Window: 262k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/qwen3-5-0-8b",
+    "citations": [
+      {
+        "text": "Qwen3.5 0.8B on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/qwen3-5-0-8b"
+      },
+      {
+        "text": "Qwen3.5 0.8B Inference Providers",
+        "url": "https://artificialanalysis.ai/models/qwen3-5-0-8b/providers"
+      }
+    ],
+    "description": "Frontier NLP model by Alibaba (Qwen) benchmarked on Artificial Analysis and a verified 262k Context window.",
+    "created_at": "2026-12-05T10:02:14.745Z"
+  },
+  {
     "name": "cs2-chat-toxicity-5m",
     "type": "Dataset",
     "summary": "CS2 Chat Toxicity 5M 5 million lines of real Counter-Strike 2 match chat from 340,202 matches, each line labelled for toxicity. To my knowledge this is the largest openly available labelled dataset of in-game chat. The previous ones are GameTox (2025, ~53K World of Tanks messages) and CONDA (2021, 44,869 Dota 2 chat lines). Content warning. The text is unfiltered. It contains slurs, threats, sexual harassment and other hateful content. At a glance… See the full description on the dataset page:.",

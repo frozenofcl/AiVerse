@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T01:29:14.812Z",
+  "timestamp": "2026-12-05T10:02:14.768Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 4286,
+      "likes": 4643,
       "downloads": 33535,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -67,7 +67,7 @@
     {
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
-      "likes": 2241,
+      "likes": 2281,
       "downloads": 17772,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
@@ -76,7 +76,7 @@
     {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 1811,
+      "likes": 1850,
       "downloads": 23118,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
@@ -85,7 +85,7 @@
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 3969,
+      "likes": 3955,
       "downloads": 326255,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
@@ -93,6 +93,14 @@
     }
   ],
   "papers": [
+    {
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, c...",
+      "upvotes": 0,
+      "arxiv_id": "2612.04936",
+      "url": "https://huggingface.co/papers/2612.04936",
+      "githubRepo": null
+    },
     {
       "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
       "summary": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging beca...",
@@ -120,18 +128,10 @@
     {
       "title": "Diffusion-Based View Synthesis Revisited",
       "summary": "A video diffusion model adapted for novel view synthesis preserves the frozen backbone’s strengths while adding precise camera control, enabling both sparse-view and continuous-trajectory generation with high perceptual quality and low training cost.",
-      "upvotes": 4,
+      "upvotes": 5,
       "arxiv_id": "2612.06207",
       "url": "https://huggingface.co/papers/2612.06207",
       "githubRepo": "https://github.com/phai-lab/ViewNext"
-    },
-    {
-      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-      "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass t...",
-      "upvotes": 6,
-      "arxiv_id": "2612.04874",
-      "url": "https://huggingface.co/papers/2612.04874",
-      "githubRepo": "https://github.com/joykirat18/Tmin"
     }
   ],
   "sources": [

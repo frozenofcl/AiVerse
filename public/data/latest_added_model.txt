@@ -1,1 +1,1 @@
-MiniMax-M4
+Qwen3.5 0.8B

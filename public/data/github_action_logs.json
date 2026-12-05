@@ -1,5 +1,53 @@
 [
   {
+    "id": "action_1796464977850_tw4ni",
+    "created_at": "2026-12-05T10:02:57.850Z",
+    "timestamp": "2026-12-05T10:02:57.850Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 4 new asset(s) queued",
+    "details": "Ingested 4 asset(s): Qwen3.5 0.8B, Gemini Carbon Latest, Qwen4-35B-A3B-FP8, atlantic-cc-v1.0. Checked health for 25 links (4 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 44533ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 4,
+      "newlyIngested": [
+        {
+          "name": "Qwen3.5 0.8B",
+          "type": "Model",
+          "org": "Alibaba (Qwen)"
+        },
+        {
+          "name": "Gemini Carbon Latest",
+          "type": "Model",
+          "org": "~google"
+        },
+        {
+          "name": "Qwen4-35B-A3B-FP8",
+          "type": "Model",
+          "org": "Alibaba (Qwen)"
+        },
+        {
+          "name": "atlantic-cc-v1.0",
+          "type": "Dataset",
+          "org": "commoncrawl"
+        }
+      ],
+      "brokenLinks": 4,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 44533,
+      "runId": "47507267383",
+      "runNumber": "173",
+      "sha": "15d110d",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1796434197129_mng6k",
     "created_at": "2026-12-05T01:29:57.129Z",
     "timestamp": "2026-12-05T01:29:57.129Z",

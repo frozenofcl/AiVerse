@@ -2,7 +2,7 @@
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Sat, 05 Dec 2026 01:29:57 GMT`*
+*Last Synchronized: `Sat, 05 Dec 2026 10:02:57 GMT`*
 
 ---
 
@@ -10,33 +10,33 @@
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **MiniMax-M4** (`Model` • *MiniMax*)
-> Frontier Research model by MiniMax benchmarked on Artificial Analysis with an Intelligence Index of 46.7 and a verified 1000k Context window.
+### **Qwen3.5 0.8B** (`Model` • *Alibaba (Qwen)*)
+> Frontier NLP model by Alibaba (Qwen) benchmarked on Artificial Analysis and a verified 262k Context window.
 
-- 🏷️ **Domain & License**: `Research` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1000k Context, Intelligence Index: 46.7, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/minimax-m4](https://artificialanalysis.ai/models/minimax-m4)
+- 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
+- ⚡ **Metrics**: `Context Window: 262k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/qwen3-5-0-8b](https://artificialanalysis.ai/models/qwen3-5-0-8b)
 
-### **Tinsel Alpha** (`Model` • *stealth*)
-> Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents.
+### **Gemini Carbon Latest** (`Model` • *~google*)
+> This model always redirects to the latest model in the Gemini Carbon family.
 
-- 🏷️ **Domain & License**: `AI Coding` • `Proprietary` (2026)
+- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
 - ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/stealth/tinsel-alpha](https://openrouter.ai/stealth/tinsel-alpha)
+- 🔗 **Resource Link**: [https://openrouter.ai/~google/gemini-carbon-latest](https://openrouter.ai/~google/gemini-carbon-latest)
 
-### **medgemma-2-26B-A4B-it** (`Model` • *Google DeepMind*)
-> Open-weights Multimodal model developed by Google DeepMind (26B params).
+### **Qwen4-35B-A3B-FP8** (`Model` • *Alibaba (Qwen)*)
+> Open-weights Multimodal model developed by Alibaba (Qwen) (35B params).
 
-- 🏷️ **Domain & License**: `Multimodal` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 274, Downloads: 2,280`
-- 🔗 **Resource Link**: [https://huggingface.co/google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it)
+- 🏷️ **Domain & License**: `Multimodal` • `Apache-2.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 458, Downloads: 18,379`
+- 🔗 **Resource Link**: [https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)
 
-### **cs2-chat-toxicity-5m** (`Dataset` • *facedev0*)
-> CS2 Chat Toxicity 5M 5 million lines of real Counter-Strike 2 match chat from 340,202 matches, each line labelled for toxicity. To my knowledge this is the largest openly available labelled dataset of in-game chat. The previous ones are GameTox (2025, ~53K World of Tanks messages) and CONDA (2021, 44,869 Dota 2 chat lines). Content warning. The text is unfiltered. It contains slurs, threats, sexual harassment and other hateful content. At a glance… See the full description on the dataset page:.
+### **atlantic-cc-v1.0** (`Dataset` • *commoncrawl*)
+> Atlantic-CC v1.0 Atlantic-CC is a 17.1T-token open pretraining dataset built from Common Crawl with Generative Curation. Unlike prior open datasets, which rely on cheap heuristics and classifiers to decide what to keep, Generative Curation curates with a strong LLM that follows a natural-language specification describing useful training data. To scale this to all of Common Crawl, we distilled the LLM into a fast cascade of three classifiers and ran it over 8.58M WARCs from 2013… See the full description on the dataset page:.
 
-- 🏷️ **Domain & License**: `Audio` • `CC-BY-NC-4.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 120, Downloads: 459`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m)
+- 🏷️ **Domain & License**: `NLP` • `Open Data` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 72, Downloads: 1,710`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0)
 
 ---
 
@@ -61,10 +61,10 @@
 | **Tinsel Alpha** | `OpenRouter` | stealth (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/stealth/tinsel-alpha) |
 | **Qwen4 35B A3B** | `OpenRouter` | Alibaba (Qwen) (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/qwen/qwen4-35b-a3b) |
 | **MiniMax: MiniMax M4** | `OpenRouter` | MiniMax (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/minimax/minimax-m4) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 4,286 · 📥 33,535 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 2,241 · 📥 17,772 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
-| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 1,811 · 📥 23,118 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
-| **thinkingmachines/Inkling-2-Mini** | `Hugging Face` | Thinking Machines (image-text-to-text) | ❤️ 3,969 · 📥 326,255 | [View](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 4,643 · 📥 33,535 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 2,281 · 📥 17,772 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
+| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 1,850 · 📥 23,118 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
+| **thinkingmachines/Inkling-2-Mini** | `Hugging Face` | Thinking Machines (image-text-to-text) | ❤️ 3,955 · 📥 326,255 | [View](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 
 
 ---
@@ -74,11 +74,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
+| **Copanion: Towards a Trustworthy Autonomous Research Agent** | 👍 0 | Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, c... | [Read](https://huggingface.co/papers/2612.04936) |
 | **Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal** | 👍 0 | Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging beca... | [Read](https://huggingface.co/papers/2610.10703) |
 | **ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments** | 👍 0 | Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3... | [Read](https://huggingface.co/papers/2612.02599) |
 | **IPE: Inverse Physics Engine for Video** | 👍 1 | We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from rea... | [Read](https://huggingface.co/papers/2612.06280) |
-| **Diffusion-Based View Synthesis Revisited** | 👍 4 | A video diffusion model adapted for novel view synthesis preserves the frozen backbone’s strengths while adding precise camera control, enabling both sparse-view and continuous-trajectory generation with high perceptual quality and low training cost. | [Read](https://huggingface.co/papers/2612.06207) |
-| **TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute** | 👍 6 | Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass t... | [Read](https://huggingface.co/papers/2612.04874) |
+| **Diffusion-Based View Synthesis Revisited** | 👍 5 | A video diffusion model adapted for novel view synthesis preserves the frozen backbone’s strengths while adding precise camera control, enabling both sparse-view and continuous-trajectory generation with high perceptual quality and low training cost. | [Read](https://huggingface.co/papers/2612.06207) |
 
 
 ---
@@ -91,7 +91,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `25/25` healthy verified (`0` flagged / timed out)
+- **Sample Link Health Check**: `21/25` healthy verified (`4` flagged / timed out)
 - **Dependency Security**: `43` advisories flagged across `578` dependencies (`2` critical, `27` high)
 
 ---
