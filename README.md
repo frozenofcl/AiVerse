@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-04)
+### ⚡ AiVerse AI Radar (2026-12-05)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **JT-MINI** (`Model`), **Qwen4 35B A3B** (`Model`), **cellgemma-e4b** (`Model`), **audio-fc** (`Dataset`) |
-| 🌟 **Tool of the Day** | **Common Crawl** (Common Crawl) — [Explore](https://commoncrawl.org/) |
+| 📥 **Queued for Review** | **MiniMax-M4** (`Model`), **Tinsel Alpha** (`Model`), **medgemma-2-26B-A4B-it** (`Model`), **cs2-chat-toxicity-5m** (`Dataset`) |
+| 🌟 **Tool of the Day** | **Continue** (Continue) — [Explore](https://github.com/continuedev/continue) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [A possible path towards intelligence...](https://huggingface.co/papers/2612.02533) |
-| 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Fri, 04 Dec 2026 18:38:13 GMT` |
+| 📜 **Top Daily Paper** | [Seeing Through the Glare: A Multi-Source Benchmark...](https://huggingface.co/papers/2610.10703) |
+| 🛡️ **Catalog Links Checked** | **25/25** operational |
+| 🕒 **Last Synchronized** | `Sat, 05 Dec 2026 01:29:57 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

@@ -1,27 +1,31 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "tool": {
-    "name": "Common Crawl",
-    "org": "Common Crawl",
-    "type": "Dataset",
-    "task": "NLP",
-    "license": "Public Domain (Terms of Use apply)",
-    "year": 2008,
-    "size": "3+ billion web pages, ~1PB compressed",
-    "summary": "A massive open repository of web crawl data containing petabytes of raw text used as the primary pre-training corpus for most modern LLMs.",
-    "architecture": "WARC/WET file format of crawled web content across decades.",
-    "usage": "# Access via AWS S3 public dataset\r\nimport boto3\r\ns3 = boto3.client('s3', region_name='us-east-1')\r\n# Browse at s3://commoncrawl/\r\nresponse = s3.list_objects_v2(Bucket='commoncrawl', Prefix='crawl-data/CC-MAIN-2024-10/')",
-    "benchmarks": "Used to train GPT-3, LLaMA, Falcon, and virtually all frontier models",
-    "limitations": "Requires extensive filtering (toxic content, duplicates, low quality) before use.",
-    "url": "https://commoncrawl.org/",
+    "name": "Continue",
+    "org": "Continue",
+    "type": "AI",
+    "task": "AI Coding",
+    "license": "Apache-2.0",
+    "year": 2023,
+    "size": "VS Code & JetBrains Extension",
+    "summary": "Open-source AI code assistant extension for VS Code and JetBrains, connecting any commercial or local model to your IDE for tab autocomplete, in-line code generation, and custom context providers.",
+    "architecture": "TypeScript/Python IDE extension supporting custom @-context providers, Model Context Protocol (MCP), and local inference engines (Ollama, LM Studio).",
+    "usage": "Install Continue from the VS Code Marketplace. Press Cmd/Ctrl+I for inline edits or Cmd/Ctrl+L to chat with your codebase using local Ollama or cloud models.",
+    "benchmarks": "Over 20,000 GitHub stars; supports fully offline air-gapped deployments with local LLMs and enterprise telemetry controls.",
+    "limitations": "Autocomplete speed depends heavily on local GPU hardware when running local models; custom slash commands require config.json setup.",
+    "url": "https://github.com/continuedev/continue",
     "citations": [
       {
-        "url": "https://commoncrawl.org/",
-        "text": "Common Crawl Official Site"
+        "url": "https://github.com/continuedev/continue",
+        "text": "Continue GitHub Repository"
+      },
+      {
+        "url": "https://docs.continue.dev/",
+        "text": "Continue Official Documentation"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "A massive open repository of web crawl data containing petabytes of raw text used as the primary pre-training corpus for most modern LLMs."
+    "description": "Open-source AI code assistant extension for VS Code and JetBrains, connecting any commercial or local model to your IDE for tab autocomplete, in-line code generation, and custom context providers."
   }
 }

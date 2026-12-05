@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T18:37:27.772Z",
+  "timestamp": "2026-12-05T01:29:14.812Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -8,6 +8,15 @@
       "downloads": 256000,
       "pipeline_tag": "Frontier Leaderboard",
       "url": "https://artificialanalysis.ai/models/jt-35b-flash",
+      "source": "Artificial Analysis"
+    },
+    {
+      "id": "MiniMax-M4",
+      "author": "MiniMax",
+      "likes": 467,
+      "downloads": 1000000,
+      "pipeline_tag": "Reasoning Frontier",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
       "source": "Artificial Analysis"
     },
     {
@@ -20,13 +29,13 @@
       "source": "Artificial Analysis"
     },
     {
-      "id": "Nova 2.0 Omni",
-      "author": "Amazon Web Services",
-      "likes": 95,
-      "downloads": 1000000,
-      "pipeline_tag": "Reasoning Frontier",
-      "url": "https://artificialanalysis.ai/models/nova-2-0-omni",
-      "source": "Artificial Analysis"
+      "id": "Tinsel Alpha",
+      "author": "stealth",
+      "likes": 120,
+      "downloads": 1048576,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/stealth/tinsel-alpha",
+      "source": "OpenRouter"
     },
     {
       "id": "Qwen4 35B A3B",
@@ -47,19 +56,10 @@
       "source": "OpenRouter"
     },
     {
-      "id": "Z.ai: GLM 5.4",
-      "author": "z-ai",
-      "likes": 120,
-      "downloads": 1048576,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/z-ai/glm-5.4",
-      "source": "OpenRouter"
-    },
-    {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 3815,
-      "downloads": 12,
+      "likes": 4286,
+      "downloads": 33535,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
@@ -67,8 +67,8 @@
     {
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
-      "likes": 2179,
-      "downloads": 10312,
+      "likes": 2241,
+      "downloads": 17772,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "source": "Hugging Face"
@@ -76,8 +76,8 @@
     {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 1741,
-      "downloads": 20060,
+      "likes": 1811,
+      "downloads": 23118,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "source": "Hugging Face"
@@ -85,8 +85,8 @@
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 4109,
-      "downloads": 300528,
+      "likes": 3969,
+      "downloads": 326255,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "source": "Hugging Face"
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "A possible path towards intelligence",
-      "summary": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one cru...",
+      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+      "summary": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging beca...",
       "upvotes": 0,
-      "arxiv_id": "2612.02533",
-      "url": "https://huggingface.co/papers/2612.02533",
-      "githubRepo": null
+      "arxiv_id": "2610.10703",
+      "url": "https://huggingface.co/papers/2610.10703",
+      "githubRepo": "https://github.com/NTU-AI4X/OcuFlow"
     },
     {
-      "title": "Variable-size Discovery and Representation of Atomic Propositions",
-      "summary": "Atomic Proposition Embeddings dynamically encode sentences as variable-size bags of atomic proposition vectors via a slot mechanism, matching larger sentence encoders and improving proposition-level retrieval without task-specific fine-tuning.",
+      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+      "summary": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3...",
+      "upvotes": 0,
+      "arxiv_id": "2612.02599",
+      "url": "https://huggingface.co/papers/2612.02599",
+      "githubRepo": "https://github.com/nicolasugrinovic/ARC3D"
+    },
+    {
+      "title": "IPE: Inverse Physics Engine for Video",
+      "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from rea...",
+      "upvotes": 1,
+      "arxiv_id": "2612.06280",
+      "url": "https://huggingface.co/papers/2612.06280",
+      "githubRepo": "https://github.com/phai-lab/IPE"
+    },
+    {
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "summary": "A video diffusion model adapted for novel view synthesis preserves the frozen backbone’s strengths while adding precise camera control, enabling both sparse-view and continuous-trajectory generation with high perceptual quality and low training cost.",
+      "upvotes": 4,
+      "arxiv_id": "2612.06207",
+      "url": "https://huggingface.co/papers/2612.06207",
+      "githubRepo": "https://github.com/phai-lab/ViewNext"
+    },
+    {
+      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass t...",
       "upvotes": 6,
-      "arxiv_id": "2612.04123",
-      "url": "https://huggingface.co/papers/2612.04123",
-      "githubRepo": "https://github.com/SapienzaNLP/APE"
-    },
-    {
-      "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
-      "summary": "A lightweight learned comparator isolates geometric consistency cues from frozen VGGT-Ω features to measure physical scene changes and transfers zero-shot across robot recordings, viewpoints, and appearances.",
-      "upvotes": 1,
-      "arxiv_id": "2612.03699",
-      "url": "https://huggingface.co/papers/2612.03699",
-      "githubRepo": "https://github.com/shamangary/lpegs"
-    },
-    {
-      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
-      "summary": "Intervention-to-Skill converts execution-supported large-model interventions into reusable procedural skills, allowing fixed small and large models to improve task quality and reduce large-model involvement through cumulative collaboration.",
-      "upvotes": 1,
-      "arxiv_id": "2612.05100",
-      "url": "https://huggingface.co/papers/2612.05100",
-      "githubRepo": "https://github.com/ModalityDance/I2S"
-    },
-    {
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that...",
-      "upvotes": 7,
-      "arxiv_id": "2612.06318",
-      "url": "https://huggingface.co/papers/2612.06318",
-      "githubRepo": "https://github.com/samynhn/LiteCa"
+      "arxiv_id": "2612.04874",
+      "url": "https://huggingface.co/papers/2612.04874",
+      "githubRepo": "https://github.com/joykirat18/Tmin"
     }
   ],
   "sources": [

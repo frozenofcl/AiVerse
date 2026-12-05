@@ -1,13 +1,7 @@
 {
-  "timestamp": "2026-12-04T18:37:28.016Z",
+  "timestamp": "2026-12-05T01:29:15.093Z",
   "checked": 25,
-  "healthy": 24,
-  "broken": 1,
-  "issues": [
-    {
-      "name": "OpenWebText",
-      "url": "https://huggingface.co/datasets/openwebtext",
-      "status": 404
-    }
-  ]
+  "healthy": 25,
+  "broken": 0,
+  "issues": []
 }
