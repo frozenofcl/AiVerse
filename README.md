@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-05)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Qwen3.5 0.8B** (`Model`), **Gemini Carbon Latest** (`Model`), **Qwen4-35B-A3B-FP8** (`Model`), **atlantic-cc-v1.0** (`Dataset`) |
+| 📥 **Queued for Review** | **Ling-3.0-flash-VL** (`Model`), **Gemini Neon Latest** (`Model`), **MiniCPM5-15B-A2.5B** (`Model`), **USDCraft-Daily-10K** (`Dataset`) |
 | 🌟 **Tool of the Day** | **Continue** (Continue) — [Explore](https://github.com/continuedev/continue) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
 | 📜 **Top Daily Paper** | [Copanion: Towards a Trustworthy Autonomous Researc...](https://huggingface.co/papers/2612.04936) |
-| 🛡️ **Catalog Links Checked** | **21/25** operational |
-| 🕒 **Last Synchronized** | `Sat, 05 Dec 2026 10:02:57 GMT` |
+| 🛡️ **Catalog Links Checked** | **24/25** operational |
+| 🕒 **Last Synchronized** | `Sat, 05 Dec 2026 19:46:01 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

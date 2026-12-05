@@ -1,5 +1,53 @@
 [
   {
+    "id": "action_1796499961583_hzw34",
+    "created_at": "2026-12-05T19:46:01.583Z",
+    "timestamp": "2026-12-05T19:46:01.583Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 4 new asset(s) queued",
+    "details": "Ingested 4 asset(s): Ling-3.0-flash-VL, Gemini Neon Latest, MiniCPM5-15B-A2.5B, USDCraft-Daily-10K. Checked health for 25 links (1 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 52714ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 4,
+      "newlyIngested": [
+        {
+          "name": "Ling-3.0-flash-VL",
+          "type": "Model",
+          "org": "InclusionAI"
+        },
+        {
+          "name": "Gemini Neon Latest",
+          "type": "Model",
+          "org": "~google"
+        },
+        {
+          "name": "MiniCPM5-15B-A2.5B",
+          "type": "Model",
+          "org": "OpenBMB"
+        },
+        {
+          "name": "USDCraft-Daily-10K",
+          "type": "Dataset",
+          "org": "NVIDIA"
+        }
+      ],
+      "brokenLinks": 1,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 52714,
+      "runId": "47561365621",
+      "runNumber": "174",
+      "sha": "ca61fd1",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1796474746759_vdyhj",
     "created_at": "2026-12-05T12:45:46.759Z",
     "timestamp": "2026-12-05T12:45:46.759Z",

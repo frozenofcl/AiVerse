@@ -1,1 +1,1 @@
-Qwen3.5 0.8B
+Ling-3.0-flash-VL

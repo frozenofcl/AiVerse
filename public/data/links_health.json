@@ -1,28 +1,13 @@
 {
-  "timestamp": "2026-12-05T10:02:14.981Z",
+  "timestamp": "2026-12-05T19:45:10.378Z",
   "checked": 25,
-  "healthy": 21,
-  "broken": 4,
+  "healthy": 24,
+  "broken": 1,
   "issues": [
     {
-      "name": "Microsoft Copilot",
-      "url": "https://copilot.microsoft.com",
-      "status": 405
-    },
-    {
-      "name": "DeepSeek Chat",
-      "url": "https://chat.deepseek.com",
+      "name": "Canva AI",
+      "url": "https://www.canva.com/ai-image-generator",
       "status": 403
-    },
-    {
-      "name": "OpenWebText",
-      "url": "https://huggingface.co/datasets/openwebtext",
-      "status": 404
-    },
-    {
-      "name": "GPT-3",
-      "url": "https://openai.com/research/language-models-are-few-shot-learners",
-      "status": 404
     }
   ]
 }

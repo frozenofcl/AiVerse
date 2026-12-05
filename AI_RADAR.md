@@ -2,7 +2,7 @@
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Sat, 05 Dec 2026 10:02:57 GMT`*
+*Last Synchronized: `Sat, 05 Dec 2026 19:46:01 GMT`*
 
 ---
 
@@ -10,33 +10,33 @@
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Qwen3.5 0.8B** (`Model` • *Alibaba (Qwen)*)
-> Frontier NLP model by Alibaba (Qwen) benchmarked on Artificial Analysis and a verified 262k Context window.
+### **Ling-3.0-flash-VL** (`Model` • *InclusionAI*)
+> Frontier Multimodal model by InclusionAI benchmarked on Artificial Analysis and a verified 262k Context window.
 
-- 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
+- 🏷️ **Domain & License**: `Multimodal` • `Open Weights` (2026)
 - ⚡ **Metrics**: `Context Window: 262k Context, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/qwen3-5-0-8b](https://artificialanalysis.ai/models/qwen3-5-0-8b)
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/ling-3-0-flash-vl](https://artificialanalysis.ai/models/ling-3-0-flash-vl)
 
-### **Gemini Carbon Latest** (`Model` • *~google*)
-> This model always redirects to the latest model in the Gemini Carbon family.
+### **Gemini Neon Latest** (`Model` • *~google*)
+> This model always redirects to the latest model in the Gemini Neon family.
 
 - 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
 - ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/~google/gemini-carbon-latest](https://openrouter.ai/~google/gemini-carbon-latest)
+- 🔗 **Resource Link**: [https://openrouter.ai/~google/gemini-neon-latest](https://openrouter.ai/~google/gemini-neon-latest)
 
-### **Qwen4-35B-A3B-FP8** (`Model` • *Alibaba (Qwen)*)
-> Open-weights Multimodal model developed by Alibaba (Qwen) (35B params).
+### **MiniCPM5-15B-A2.5B** (`Model` • *OpenBMB*)
+> Open-weights NLP model developed by OpenBMB (15B params).
 
-- 🏷️ **Domain & License**: `Multimodal` • `Apache-2.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 458, Downloads: 18,379`
-- 🔗 **Resource Link**: [https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)
+- 🏷️ **Domain & License**: `NLP` • `Apache-2.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 709, Downloads: 6,248`
+- 🔗 **Resource Link**: [https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)
 
-### **atlantic-cc-v1.0** (`Dataset` • *commoncrawl*)
-> Atlantic-CC v1.0 Atlantic-CC is a 17.1T-token open pretraining dataset built from Common Crawl with Generative Curation. Unlike prior open datasets, which rely on cheap heuristics and classifiers to decide what to keep, Generative Curation curates with a strong LLM that follows a natural-language specification describing useful training data. To scale this to all of Common Crawl, we distilled the LLM into a fast cascade of three classifiers and ran it over 8.58M WARCs from 2013… See the full description on the dataset page:.
+### **USDCraft-Daily-10K** (`Dataset` • *NVIDIA*)
+> USDCraft-Daily-10K: Simulation-Ready Deformable 3D Assets of Everyday Objects in OpenUSD USDCraft-Daily-10K is a dataset of simulation-ready deformable and mixed rigid/soft 3D assets of everyday objects in OpenUSD, built with USDCraft v2 (Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation, arXiv:2612.0). USDCraft has a language model write each object as an asset program, which is compiled into a USD asset with cloth and thin… See the full description on the dataset page:.
 
-- 🏷️ **Domain & License**: `NLP` • `Open Data` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 72, Downloads: 1,710`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0)
+- 🏷️ **Domain & License**: `Computer Vision` • `Apache-2.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 90, Downloads: 49,155`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K)
 
 ---
 
@@ -61,10 +61,10 @@
 | **Tinsel Alpha** | `OpenRouter` | stealth (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/stealth/tinsel-alpha) |
 | **Qwen4 35B A3B** | `OpenRouter` | Alibaba (Qwen) (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/qwen/qwen4-35b-a3b) |
 | **MiniMax: MiniMax M4** | `OpenRouter` | MiniMax (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/minimax/minimax-m4) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 4,643 · 📥 33,535 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 2,281 · 📥 17,772 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
-| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 1,850 · 📥 23,118 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
-| **thinkingmachines/Inkling-2-Mini** | `Hugging Face` | Thinking Machines (image-text-to-text) | ❤️ 3,955 · 📥 326,255 | [View](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 5,046 · 📥 63,617 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 2,334 · 📥 20,274 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
+| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 1,900 · 📥 24,016 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
+| **thinkingmachines/Inkling-2-Mini** | `Hugging Face` | Thinking Machines (image-text-to-text) | ❤️ 3,981 · 📥 335,645 | [View](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 
 
 ---
@@ -74,11 +74,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **Copanion: Towards a Trustworthy Autonomous Research Agent** | 👍 0 | Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, c... | [Read](https://huggingface.co/papers/2612.04936) |
+| **Copanion: Towards a Trustworthy Autonomous Research Agent** | 👍 2 | Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, c... | [Read](https://huggingface.co/papers/2612.04936) |
 | **Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal** | 👍 0 | Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging beca... | [Read](https://huggingface.co/papers/2610.10703) |
-| **ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments** | 👍 0 | Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3... | [Read](https://huggingface.co/papers/2612.02599) |
-| **IPE: Inverse Physics Engine for Video** | 👍 1 | We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from rea... | [Read](https://huggingface.co/papers/2612.06280) |
-| **Diffusion-Based View Synthesis Revisited** | 👍 5 | A video diffusion model adapted for novel view synthesis preserves the frozen backbone’s strengths while adding precise camera control, enabling both sparse-view and continuous-trajectory generation with high perceptual quality and low training cost. | [Read](https://huggingface.co/papers/2612.06207) |
+| **ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments** | 👍 1 | Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3... | [Read](https://huggingface.co/papers/2612.02599) |
+| **IPE: Inverse Physics Engine for Video** | 👍 2 | We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from rea... | [Read](https://huggingface.co/papers/2612.06280) |
+| **Diffusion-Based View Synthesis Revisited** | 👍 7 | A video diffusion model adapted for novel view synthesis preserves the frozen backbone’s strengths while adding precise camera control, enabling both sparse-view and continuous-trajectory generation with high perceptual quality and low training cost. | [Read](https://huggingface.co/papers/2612.06207) |
 
 
 ---
@@ -91,7 +91,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `21/25` healthy verified (`4` flagged / timed out)
+- **Sample Link Health Check**: `24/25` healthy verified (`1` flagged / timed out)
 - **Dependency Security**: `43` advisories flagged across `578` dependencies (`2` critical, `27` high)
 
 ---

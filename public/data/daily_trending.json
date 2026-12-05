@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T10:02:14.768Z",
+  "timestamp": "2026-12-05T19:45:10.223Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,8 +58,8 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 4643,
-      "downloads": 33535,
+      "likes": 5046,
+      "downloads": 63617,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
@@ -67,8 +67,8 @@
     {
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
-      "likes": 2281,
-      "downloads": 17772,
+      "likes": 2334,
+      "downloads": 20274,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "source": "Hugging Face"
@@ -76,8 +76,8 @@
     {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 1850,
-      "downloads": 23118,
+      "likes": 1900,
+      "downloads": 24016,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "source": "Hugging Face"
@@ -85,8 +85,8 @@
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 3955,
-      "downloads": 326255,
+      "likes": 3981,
+      "downloads": 335645,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "source": "Hugging Face"
@@ -96,7 +96,7 @@
     {
       "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
       "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, c...",
-      "upvotes": 0,
+      "upvotes": 2,
       "arxiv_id": "2612.04936",
       "url": "https://huggingface.co/papers/2612.04936",
       "githubRepo": null
@@ -112,7 +112,7 @@
     {
       "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
       "summary": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3...",
-      "upvotes": 0,
+      "upvotes": 1,
       "arxiv_id": "2612.02599",
       "url": "https://huggingface.co/papers/2612.02599",
       "githubRepo": "https://github.com/nicolasugrinovic/ARC3D"
@@ -120,7 +120,7 @@
     {
       "title": "IPE: Inverse Physics Engine for Video",
       "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from rea...",
-      "upvotes": 1,
+      "upvotes": 2,
       "arxiv_id": "2612.06280",
       "url": "https://huggingface.co/papers/2612.06280",
       "githubRepo": "https://github.com/phai-lab/IPE"
@@ -128,7 +128,7 @@
     {
       "title": "Diffusion-Based View Synthesis Revisited",
       "summary": "A video diffusion model adapted for novel view synthesis preserves the frozen backbone’s strengths while adding precise camera control, enabling both sparse-view and continuous-trajectory generation with high perceptual quality and low training cost.",
-      "upvotes": 5,
+      "upvotes": 7,
       "arxiv_id": "2612.06207",
       "url": "https://huggingface.co/papers/2612.06207",
       "githubRepo": "https://github.com/phai-lab/ViewNext"
