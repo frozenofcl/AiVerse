@@ -1,5 +1,26 @@
 [
   {
+    "id": "action_1796474746759_vdyhj",
+    "created_at": "2026-12-05T12:45:46.759Z",
+    "timestamp": "2026-12-05T12:45:46.759Z",
+    "workflow": "Leaderboard Sync",
+    "action": "LEADERBOARD_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "Leaderboard Sync completed: 293 benchmarked frontier models active",
+    "details": "Ingested live flight data from Artificial Analysis and OpenRouter. Compiled into src/data/leaderboardData.ts in 491ms.",
+    "metadata": {
+      "totalModels": 293,
+      "durationMs": 491,
+      "targetFile": "src/data/leaderboardData.ts",
+      "runId": "47521264458",
+      "runNumber": "21",
+      "sha": "78dd6a1",
+      "ref": "refs/heads/main",
+      "workflow": "Leaderboard Sync"
+    }
+  },
+  {
     "id": "action_1796464977850_tw4ni",
     "created_at": "2026-12-05T10:02:57.850Z",
     "timestamp": "2026-12-05T10:02:57.850Z",
