@@ -1,8 +1,8 @@
-# ⚡ AiVerse AI Radar (2026-12-05)
+# ⚡ AiVerse AI Radar (2026-12-06)
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Sat, 05 Dec 2026 19:46:01 GMT`*
+*Last Synchronized: `Sun, 06 Dec 2026 02:56:24 GMT`*
 
 ---
 
@@ -10,44 +10,44 @@
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Ling-3.0-flash-VL** (`Model` • *InclusionAI*)
-> Frontier Multimodal model by InclusionAI benchmarked on Artificial Analysis and a verified 262k Context window.
+### **MiniCPM-V 4.6 1.3B** (`Model` • *OpenBMB*)
+> Frontier NLP model by OpenBMB benchmarked on Artificial Analysis and a verified 262k Context window.
 
-- 🏷️ **Domain & License**: `Multimodal` • `Open Weights` (2026)
+- 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
 - ⚡ **Metrics**: `Context Window: 262k Context, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/ling-3-0-flash-vl](https://artificialanalysis.ai/models/ling-3-0-flash-vl)
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/minicpm-v-4-6-1-3b](https://artificialanalysis.ai/models/minicpm-v-4-6-1-3b)
 
-### **Gemini Neon Latest** (`Model` • *~google*)
-> This model always redirects to the latest model in the Gemini Neon family.
+### **StepFun: Step 5** (`Model` • *StepFun*)
+> Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters.
 
 - 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
 - ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/~google/gemini-neon-latest](https://openrouter.ai/~google/gemini-neon-latest)
+- 🔗 **Resource Link**: [https://openrouter.ai/stepfun/step-5](https://openrouter.ai/stepfun/step-5)
 
-### **MiniCPM5-15B-A2.5B** (`Model` • *OpenBMB*)
-> Open-weights NLP model developed by OpenBMB (15B params).
+### **medgemma-2-E4B-it** (`Model` • *Google DeepMind*)
+> Open-weights NLP model developed by Google DeepMind (4B params).
 
-- 🏷️ **Domain & License**: `NLP` • `Apache-2.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 709, Downloads: 6,248`
-- 🔗 **Resource Link**: [https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)
+- 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 266, Downloads: 3,193`
+- 🔗 **Resource Link**: [https://huggingface.co/google/medgemma-2-E4B-it](https://huggingface.co/google/medgemma-2-E4B-it)
 
-### **USDCraft-Daily-10K** (`Dataset` • *NVIDIA*)
-> USDCraft-Daily-10K: Simulation-Ready Deformable 3D Assets of Everyday Objects in OpenUSD USDCraft-Daily-10K is a dataset of simulation-ready deformable and mixed rigid/soft 3D assets of everyday objects in OpenUSD, built with USDCraft v2 (Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation, arXiv:2612.0). USDCraft has a language model write each object as an asset program, which is compiled into a USD asset with cloth and thin… See the full description on the dataset page:.
+### **librivox-character-voices** (`Dataset` • *RPGForgeAI*)
+> LibriVox Character Voices 3,713 voices, ready to clone. Each one is a single clean clip (5–30 s, mono 24 kHz WAV) with the exact transcript of what is spoken in it. The clips are cut from LibriVox full-cast dramatic readings, where each part in a play or novel is read by a different volunteer. So most of these are people performing a character: the stern nanny, the pompous duke, the frightened child. They're not narrators reading. Alongside them are 413 plain reading voices for… See the full description on the dataset page:.
 
-- 🏷️ **Domain & License**: `Computer Vision` • `Apache-2.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 90, Downloads: 49,155`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K)
+- 🏷️ **Domain & License**: `Audio` • `CC0-1.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 113, Downloads: 1,437`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices)
 
 ---
 
 ## 🌟 Featured AI Tool of the Day
-### **Continue** (`AI` • *Continue*)
-> Open-source AI code assistant extension for VS Code and JetBrains, connecting any commercial or local model to your IDE for tab autocomplete, in-line code generation, and custom context providers.
+### **Copilot for Microsoft 365** (`AI` • *Microsoft*)
+> Microsoft's AI assistant embedded in Word, Excel, PowerPoint, Outlook, and Teams, helping users draft, summarize, and analyze within their daily M365 workflow.
 
-- 🏛️ **Architecture**: TypeScript/Python IDE extension supporting custom @-context providers, Model Context Protocol (MCP), and local inference engines (Ollama, LM Studio).
-- ⚡ **Benchmarks**: `Over 20,000 GitHub stars; supports fully offline air-gapped deployments with local LLMs and enterprise telemetry controls.`
-- 🏷️ **Domain & License**: `AI Coding` • `Apache-2.0` (Released: 2023)
-- 🔗 **Resource Link**: [https://github.com/continuedev/continue](https://github.com/continuedev/continue)
+- 🏛️ **Architecture**: SaaS Integration (Powered by GPT-4 with Microsoft Graph data grounding)
+- ⚡ **Benchmarks**: `N/A`
+- 🏷️ **Domain & License**: `Productivity` • `Proprietary` (Released: 2023)
+- 🔗 **Resource Link**: [https://www.microsoft.com/en-us/microsoft-365/copilot](https://www.microsoft.com/en-us/microsoft-365/copilot)
 
 ---
 ## 🔥 Multi-Platform AI Model Radar
@@ -61,10 +61,10 @@
 | **Tinsel Alpha** | `OpenRouter` | stealth (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/stealth/tinsel-alpha) |
 | **Qwen4 35B A3B** | `OpenRouter` | Alibaba (Qwen) (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/qwen/qwen4-35b-a3b) |
 | **MiniMax: MiniMax M4** | `OpenRouter` | MiniMax (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/minimax/minimax-m4) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 5,046 · 📥 63,617 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 2,334 · 📥 20,274 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
-| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 1,900 · 📥 24,016 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
-| **thinkingmachines/Inkling-2-Mini** | `Hugging Face` | Thinking Machines (image-text-to-text) | ❤️ 3,981 · 📥 335,645 | [View](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 5,254 · 📥 63,617 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 2,386 · 📥 20,274 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
+| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 1,949 · 📥 24,016 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
+| **thinkingmachines/Inkling-2-Mini** | `Hugging Face` | Thinking Machines (image-text-to-text) | ❤️ 4,012 · 📥 335,645 | [View](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 
 
 ---
@@ -91,7 +91,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `24/25` healthy verified (`1` flagged / timed out)
+- **Sample Link Health Check**: `22/25` healthy verified (`3` flagged / timed out)
 - **Dependency Security**: `43` advisories flagged across `578` dependencies (`2` critical, `27` high)
 
 ---

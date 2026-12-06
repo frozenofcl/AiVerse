@@ -1,13 +1,23 @@
 {
-  "timestamp": "2026-12-05T19:45:10.378Z",
+  "timestamp": "2026-12-06T02:55:36.573Z",
   "checked": 25,
-  "healthy": 24,
-  "broken": 1,
+  "healthy": 22,
+  "broken": 3,
   "issues": [
     {
-      "name": "Canva AI",
-      "url": "https://www.canva.com/ai-image-generator",
+      "name": "Leonardo.ai",
+      "url": "https://leonardo.ai",
       "status": 403
+    },
+    {
+      "name": "Character.ai",
+      "url": "https://character.ai",
+      "status": 403
+    },
+    {
+      "name": "ImageNet",
+      "url": "https://image-net.org",
+      "status": "Timeout"
     }
   ]
 }

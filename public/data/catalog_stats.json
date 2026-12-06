@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T19:45:10.214Z",
+  "timestamp": "2026-12-06T02:55:36.250Z",
   "totalEntries": 569,
   "popularEntries": 300,
   "totalUsers": 10,
@@ -85,31 +85,27 @@
     "Sustainable Use License": 1
   },
   "toolOfTheDay": {
-    "name": "Continue",
-    "org": "Continue",
+    "name": "Copilot for Microsoft 365",
+    "org": "Microsoft",
     "type": "AI",
-    "task": "AI Coding",
-    "license": "Apache-2.0",
+    "task": "Productivity",
+    "license": "Proprietary",
     "year": 2023,
-    "size": "VS Code & JetBrains Extension",
-    "summary": "Open-source AI code assistant extension for VS Code and JetBrains, connecting any commercial or local model to your IDE for tab autocomplete, in-line code generation, and custom context providers.",
-    "architecture": "TypeScript/Python IDE extension supporting custom @-context providers, Model Context Protocol (MCP), and local inference engines (Ollama, LM Studio).",
-    "usage": "Install Continue from the VS Code Marketplace. Press Cmd/Ctrl+I for inline edits or Cmd/Ctrl+L to chat with your codebase using local Ollama or cloud models.",
-    "benchmarks": "Over 20,000 GitHub stars; supports fully offline air-gapped deployments with local LLMs and enterprise telemetry controls.",
-    "limitations": "Autocomplete speed depends heavily on local GPU hardware when running local models; custom slash commands require config.json setup.",
-    "url": "https://github.com/continuedev/continue",
+    "size": "N/A",
+    "summary": "Microsoft's AI assistant embedded in Word, Excel, PowerPoint, Outlook, and Teams, helping users draft, summarize, and analyze within their daily M365 workflow.",
+    "architecture": "SaaS Integration (Powered by GPT-4 with Microsoft Graph data grounding)",
+    "usage": "Requires a Microsoft 365 subscription with a Copilot add-on; accessible within all M365 apps.",
+    "benchmarks": "N/A",
+    "limitations": "Expensive add-on ($30/user/month); quality depends heavily on organizational data quality.",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/copilot",
     "citations": [
       {
-        "url": "https://github.com/continuedev/continue",
-        "text": "Continue GitHub Repository"
-      },
-      {
-        "url": "https://docs.continue.dev/",
-        "text": "Continue Official Documentation"
+        "url": "https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/",
+        "text": "Microsoft 365 Copilot"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "Open-source AI code assistant extension for VS Code and JetBrains, connecting any commercial or local model to your IDE for tab autocomplete, in-line code generation, and custom context providers."
+    "description": "Microsoft's AI assistant embedded in Word, Excel, PowerPoint, Outlook, and Teams, helping users draft, summarize, and analyze within their daily M365 workflow."
   }
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T19:45:10.223Z",
+  "timestamp": "2026-12-06T02:55:36.258Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 5046,
+      "likes": 5254,
       "downloads": 63617,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -67,7 +67,7 @@
     {
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
-      "likes": 2334,
+      "likes": 2386,
       "downloads": 20274,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
@@ -76,7 +76,7 @@
     {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 1900,
+      "likes": 1949,
       "downloads": 24016,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
@@ -85,7 +85,7 @@
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 3981,
+      "likes": 4012,
       "downloads": 335645,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",

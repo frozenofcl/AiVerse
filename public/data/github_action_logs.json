@@ -1,5 +1,53 @@
 [
   {
+    "id": "action_1796525784866_7etlu",
+    "created_at": "2026-12-06T02:56:24.866Z",
+    "timestamp": "2026-12-06T02:56:24.866Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 4 new asset(s) queued",
+    "details": "Ingested 4 asset(s): MiniCPM-V 4.6 1.3B, StepFun: Step 5, medgemma-2-E4B-it, librivox-character-voices. Checked health for 25 links (3 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 50120ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 4,
+      "newlyIngested": [
+        {
+          "name": "MiniCPM-V 4.6 1.3B",
+          "type": "Model",
+          "org": "OpenBMB"
+        },
+        {
+          "name": "StepFun: Step 5",
+          "type": "Model",
+          "org": "StepFun"
+        },
+        {
+          "name": "medgemma-2-E4B-it",
+          "type": "Model",
+          "org": "Google DeepMind"
+        },
+        {
+          "name": "librivox-character-voices",
+          "type": "Dataset",
+          "org": "RPGForgeAI"
+        }
+      ],
+      "brokenLinks": 3,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 50120,
+      "runId": "47600647257",
+      "runNumber": "175",
+      "sha": "578d873",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1796499961583_hzw34",
     "created_at": "2026-12-05T19:46:01.583Z",
     "timestamp": "2026-12-05T19:46:01.583Z",
