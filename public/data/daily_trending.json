@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T14:07:32.311Z",
+  "timestamp": "2026-12-06T23:01:59.218Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 5568,
+      "likes": 5807,
       "downloads": 102783,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -67,7 +67,7 @@
     {
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
-      "likes": 2439,
+      "likes": 2487,
       "downloads": 22534,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
@@ -76,7 +76,7 @@
     {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 2408,
+      "likes": 2478,
       "downloads": 25432,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
@@ -85,7 +85,7 @@
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "author": "Thinking Machines",
-      "likes": 4001,
+      "likes": 4020,
       "downloads": 350195,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
@@ -96,7 +96,7 @@
     {
       "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
       "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, c...",
-      "upvotes": 2,
+      "upvotes": 3,
       "arxiv_id": "2612.04936",
       "url": "https://huggingface.co/papers/2612.04936",
       "githubRepo": null
