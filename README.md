@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-06)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **MiniCPM-V 4.6 1.3B** (`Model`), **StepFun: Step 5** (`Model`), **medgemma-2-E4B-it** (`Model`), **librivox-character-voices** (`Dataset`) |
+| 📥 **Queued for Review** | **Llama 3.1 Instruct 405B** (`Model`), **Claude Mythos 5.2** (`Model`), **flung-8b** (`Model`), **PrevisWorld** (`Dataset`) |
 | 🌟 **Tool of the Day** | **Copilot for Microsoft 365** (Microsoft) — [Explore](https://www.microsoft.com/en-us/microsoft-365/copilot) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
 | 📜 **Top Daily Paper** | [Copanion: Towards a Trustworthy Autonomous Researc...](https://huggingface.co/papers/2612.04936) |
-| 🛡️ **Catalog Links Checked** | **22/25** operational |
-| 🕒 **Last Synchronized** | `Sun, 06 Dec 2026 02:56:24 GMT` |
+| 🛡️ **Catalog Links Checked** | **21/25** operational |
+| 🕒 **Last Synchronized** | `Sun, 06 Dec 2026 14:08:25 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->
