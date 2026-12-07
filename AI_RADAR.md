@@ -1,8 +1,8 @@
-# ⚡ AiVerse AI Radar (2026-12-06)
+# ⚡ AiVerse AI Radar (2026-12-07)
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Sun, 06 Dec 2026 23:02:42 GMT`*
+*Last Synchronized: `Mon, 07 Dec 2026 05:43:38 GMT`*
 
 ---
 
@@ -10,44 +10,44 @@
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Ring-flash-2.0** (`Model` • *InclusionAI*)
-> Frontier Research model by InclusionAI benchmarked on Artificial Analysis and a verified 128k Context window.
+### **LFM2.5-1.2B-Instruct** (`Model` • *Liquid AI*)
+> Frontier NLP model by Liquid AI benchmarked on Artificial Analysis and a verified 32k Context window.
 
-- 🏷️ **Domain & License**: `Research` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/ring-flash-2-0](https://artificialanalysis.ai/models/ring-flash-2-0)
+- 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
+- ⚡ **Metrics**: `Context Window: 32k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/lfm2-5-1-2b-instruct](https://artificialanalysis.ai/models/lfm2-5-1-2b-instruct)
 
-### **GPT-5.6 Cyber** (`Model` • *OpenAI*)
-> GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing.
+### **Claude Mythos 5** (`Model` • *Anthropic*)
+> Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity.
 
-- 🏷️ **Domain & License**: `Multimodal` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 400k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/openai/gpt-5.6-cyber](https://openrouter.ai/openai/gpt-5.6-cyber)
+- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 1000k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/anthropic/claude-mythos-5](https://openrouter.ai/anthropic/claude-mythos-5)
 
-### **Mistral-Multimodal-Embed-1B** (`Model` • *Mistral AI*)
-> Open-weights NLP model developed by Mistral AI (1B params).
+### **Lumine2** (`Model` • *LumineResearch*)
+> Open-weights Multimodal model developed by LumineResearch.
 
-- 🏷️ **Domain & License**: `NLP` • `Apache-2.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 713, Downloads: 7,498`
-- 🔗 **Resource Link**: [https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B)
+- 🏷️ **Domain & License**: `Multimodal` • `Apache-2.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 505, Downloads: 3,086`
+- 🔗 **Resource Link**: [https://huggingface.co/LumineResearch/Lumine2](https://huggingface.co/LumineResearch/Lumine2)
 
-### **TAE-Bench** (`Dataset` • *SeerRay-Lab*)
-> TAE-Bench: Beyond Task Success — A Tool-Use Agent Efficiency Benchmark Give a model a real problem, a set of files and a set of tools, and let it complete the task on its own; check whether the final answer is correct, and label every tool call according to the task's evidence graph and rules. TAE-Bench evaluates LLM agents on 191 long-horizon multimodal tool-use tasks with real materials (receipts, charts, documents, spreadsheets, audio, code). Each task has an automatic… See the full description on the dataset page:.
+### **LongAlign-10k** (`Dataset` • *Zhipu AI (THUDM)*)
+> LongAlign-10k [LongAlign Dataset] • [Github Repo] • [LongAlign Paper] LongAlign is the first full recipe for LLM alignment on long context. We propose the LongAlign-10k dataset, containing 10,000 long instruction data of 8k-64k in length. We investigate on trianing strategies, namely packing (with loss weighting) and sorted batching, which are all implemented in our code. For real-world long context evaluation, we introduce LongBench-Chat that evaluate the… See the full description on the dataset page:.
 
-- 🏷️ **Domain & License**: `Computer Vision` • `Open Data` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 133, Downloads: 691`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench](https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench)
+- 🏷️ **Domain & License**: `NLP` • `Open Data` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 134, Downloads: 5,775`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/zai-org/LongAlign-10k](https://huggingface.co/datasets/zai-org/LongAlign-10k)
 
 ---
 
 ## 🌟 Featured AI Tool of the Day
-### **Copilot for Microsoft 365** (`AI` • *Microsoft*)
-> Microsoft's AI assistant embedded in Word, Excel, PowerPoint, Outlook, and Teams, helping users draft, summarize, and analyze within their daily M365 workflow.
+### **Copy.ai** (`AI` • *Copy.ai*)
+> An AI-powered copywriting tool that generates marketing copy, product descriptions, email sequences, social media posts, and more from short prompts.
 
-- 🏛️ **Architecture**: SaaS Integration (Powered by GPT-4 with Microsoft Graph data grounding)
+- 🏛️ **Architecture**: Web Application (Powered by GPT-4 with marketing-specific workflows and templates)
 - ⚡ **Benchmarks**: `N/A`
-- 🏷️ **Domain & License**: `Productivity` • `Proprietary` (Released: 2023)
-- 🔗 **Resource Link**: [https://www.microsoft.com/en-us/microsoft-365/copilot](https://www.microsoft.com/en-us/microsoft-365/copilot)
+- 🏷️ **Domain & License**: `Productivity` • `Proprietary` (Released: 2020)
+- 🔗 **Resource Link**: [https://www.copy.ai](https://www.copy.ai)
 
 ---
 ## 🔥 Multi-Platform AI Model Radar
@@ -61,10 +61,10 @@
 | **Tinsel Alpha** | `OpenRouter` | stealth (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/stealth/tinsel-alpha) |
 | **Qwen4 35B A3B** | `OpenRouter` | Alibaba (Qwen) (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/qwen/qwen4-35b-a3b) |
 | **MiniMax: MiniMax M4** | `OpenRouter` | MiniMax (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/minimax/minimax-m4) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 5,807 · 📥 102,783 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 2,487 · 📥 22,534 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
-| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 2,478 · 📥 25,432 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
-| **thinkingmachines/Inkling-2-Mini** | `Hugging Face` | Thinking Machines (image-text-to-text) | ❤️ 4,020 · 📥 350,195 | [View](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 5,969 · 📥 102,783 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 2,560 · 📥 22,534 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
+| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 2,562 · 📥 25,432 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
+| **thinkingmachines/Inkling-2-Mini** | `Hugging Face` | Thinking Machines (image-text-to-text) | ❤️ 4,062 · 📥 350,195 | [View](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 
 
 ---
@@ -74,11 +74,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **Copanion: Towards a Trustworthy Autonomous Research Agent** | 👍 3 | Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, c... | [Read](https://huggingface.co/papers/2612.04936) |
-| **Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal** | 👍 0 | Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging beca... | [Read](https://huggingface.co/papers/2610.10703) |
-| **ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments** | 👍 1 | Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3... | [Read](https://huggingface.co/papers/2612.02599) |
-| **IPE: Inverse Physics Engine for Video** | 👍 2 | We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from rea... | [Read](https://huggingface.co/papers/2612.06280) |
-| **Diffusion-Based View Synthesis Revisited** | 👍 7 | A video diffusion model adapted for novel view synthesis preserves the frozen backbone’s strengths while adding precise camera control, enabling both sparse-view and continuous-trajectory generation with high perceptual quality and low training cost. | [Read](https://huggingface.co/papers/2612.06207) |
+| **EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars** | 👍 9 | EasySwitch decouples persistent reference storage from content-dependent reference use to improve reference fidelity, avatar similarity, and visual quality in streaming avatar generation with switching and revisiting. | [Read](https://huggingface.co/papers/2612.05000) |
+| **Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?** | 👍 1 | Domain-specific models often make repeated prediction errors on certain inputs -- mistakes that are hard to fix when data and technical support are limited. Can... | [Read](https://huggingface.co/papers/2612.04093) |
+| **Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence** | 👍 3 | Visual diversity is essential for learning robot policies from limited demonstrations, but language-controlled editing must preserve fine details and consistenc... | [Read](https://huggingface.co/papers/2612.01730) |
+| **ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents** | 👍 8 | ProgramGen turns real repositories into scalable training environments where coding agents learn forward and reverse engineering, improving their performance on several software engineering benchmarks. | [Read](https://huggingface.co/papers/2612.03336) |
+| **Toward Social World Models: Emergent Stories and Playable Cinematic Worlds** | 👍 15 | We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, ... | [Read](https://huggingface.co/papers/2611.35062) |
 
 
 ---
@@ -91,7 +91,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `20/25` healthy verified (`5` flagged / timed out)
+- **Sample Link Health Check**: `22/25` healthy verified (`3` flagged / timed out)
 - **Dependency Security**: `43` advisories flagged across `578` dependencies (`2` critical, `27` high)
 
 ---

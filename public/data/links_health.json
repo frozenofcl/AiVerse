@@ -1,33 +1,23 @@
 {
-  "timestamp": "2026-12-06T23:01:59.538Z",
+  "timestamp": "2026-12-07T05:42:55.481Z",
   "checked": 25,
-  "healthy": 20,
-  "broken": 5,
+  "healthy": 22,
+  "broken": 3,
   "issues": [
-    {
-      "name": "Arena-Hard-Auto",
-      "url": "https://github.com/sunshanghai/arena-hard-auto",
-      "status": 404
-    },
-    {
-      "name": "Claude",
-      "url": "https://claude.ai",
-      "status": 403
-    },
     {
       "name": "Midjourney",
       "url": "https://www.midjourney.com",
       "status": 403
     },
     {
-      "name": "GPT-3",
-      "url": "https://openai.com/research/language-models-are-few-shot-learners",
-      "status": 404
+      "name": "Gamma",
+      "url": "https://gamma.app",
+      "status": 403
     },
     {
-      "name": "LMSYS Chatbot Arena Conversations",
-      "url": "https://chat.lmsys.org",
-      "status": "Network Error"
+      "name": "Microsoft Copilot",
+      "url": "https://copilot.microsoft.com",
+      "status": 405
     }
   ]
 }

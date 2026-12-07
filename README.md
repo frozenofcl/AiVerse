@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-06)
+### ⚡ AiVerse AI Radar (2026-12-07)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Ring-flash-2.0** (`Model`), **GPT-5.6 Cyber** (`Model`), **Mistral-Multimodal-Embed-1B** (`Model`), **TAE-Bench** (`Dataset`) |
-| 🌟 **Tool of the Day** | **Copilot for Microsoft 365** (Microsoft) — [Explore](https://www.microsoft.com/en-us/microsoft-365/copilot) |
+| 📥 **Queued for Review** | **LFM2.5-1.2B-Instruct** (`Model`), **Claude Mythos 5** (`Model`), **Lumine2** (`Model`), **LongAlign-10k** (`Dataset`) |
+| 🌟 **Tool of the Day** | **Copy.ai** (Copy.ai) — [Explore](https://www.copy.ai) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Copanion: Towards a Trustworthy Autonomous Researc...](https://huggingface.co/papers/2612.04936) |
-| 🛡️ **Catalog Links Checked** | **20/25** operational |
-| 🕒 **Last Synchronized** | `Sun, 06 Dec 2026 23:02:42 GMT` |
+| 📜 **Top Daily Paper** | [EasySwitch: Flexible Reference Switching for Long-...](https://huggingface.co/papers/2612.05000) |
+| 🛡️ **Catalog Links Checked** | **22/25** operational |
+| 🕒 **Last Synchronized** | `Mon, 07 Dec 2026 05:43:38 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

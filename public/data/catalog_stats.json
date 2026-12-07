@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T23:01:59.188Z",
+  "timestamp": "2026-12-07T05:42:55.162Z",
   "totalEntries": 569,
   "popularEntries": 300,
   "totalUsers": 10,
@@ -85,27 +85,27 @@
     "Sustainable Use License": 1
   },
   "toolOfTheDay": {
-    "name": "Copilot for Microsoft 365",
-    "org": "Microsoft",
+    "name": "Copy.ai",
+    "org": "Copy.ai",
     "type": "AI",
     "task": "Productivity",
     "license": "Proprietary",
-    "year": 2023,
+    "year": 2020,
     "size": "N/A",
-    "summary": "Microsoft's AI assistant embedded in Word, Excel, PowerPoint, Outlook, and Teams, helping users draft, summarize, and analyze within their daily M365 workflow.",
-    "architecture": "SaaS Integration (Powered by GPT-4 with Microsoft Graph data grounding)",
-    "usage": "Requires a Microsoft 365 subscription with a Copilot add-on; accessible within all M365 apps.",
+    "summary": "An AI-powered copywriting tool that generates marketing copy, product descriptions, email sequences, social media posts, and more from short prompts.",
+    "architecture": "Web Application (Powered by GPT-4 with marketing-specific workflows and templates)",
+    "usage": "Visit copy.ai, select a content type template, enter your product info, and generate copy.",
     "benchmarks": "N/A",
-    "limitations": "Expensive add-on ($30/user/month); quality depends heavily on organizational data quality.",
-    "url": "https://www.microsoft.com/en-us/microsoft-365/copilot",
+    "limitations": "Outputs often require editing; free tier limits monthly word count.",
+    "url": "https://www.copy.ai",
     "citations": [
       {
-        "url": "https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/",
-        "text": "Microsoft 365 Copilot"
+        "url": "https://www.copy.ai",
+        "text": "Copy.ai"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "Microsoft's AI assistant embedded in Word, Excel, PowerPoint, Outlook, and Teams, helping users draft, summarize, and analyze within their daily M365 workflow."
+    "description": "An AI-powered copywriting tool that generates marketing copy, product descriptions, email sequences, social media posts, and more from short prompts."
   }
 }
