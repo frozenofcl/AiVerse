@@ -1,23 +1,13 @@
 {
-  "timestamp": "2026-12-07T05:42:55.481Z",
+  "timestamp": "2026-12-07T20:26:20.459Z",
   "checked": 25,
-  "healthy": 22,
-  "broken": 3,
+  "healthy": 24,
+  "broken": 1,
   "issues": [
     {
-      "name": "Midjourney",
-      "url": "https://www.midjourney.com",
-      "status": 403
-    },
-    {
-      "name": "Gamma",
-      "url": "https://gamma.app",
-      "status": 403
-    },
-    {
-      "name": "Microsoft Copilot",
-      "url": "https://copilot.microsoft.com",
-      "status": 405
+      "name": "Google Gemini",
+      "url": "https://gemini.google.com",
+      "status": "Network Error"
     }
   ]
 }

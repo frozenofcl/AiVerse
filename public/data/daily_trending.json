@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T05:42:55.169Z",
+  "timestamp": "2026-12-07T20:26:19.435Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -47,19 +47,19 @@
       "source": "OpenRouter"
     },
     {
-      "id": "MiniMax: MiniMax M4",
-      "author": "MiniMax",
+      "id": "Qwen4 35B A3B (TEE)",
+      "author": "Alibaba (Qwen)",
       "likes": 120,
-      "downloads": 1000000,
+      "downloads": 1048576,
       "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/minimax/minimax-m4",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
       "source": "OpenRouter"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 5969,
-      "downloads": 102783,
+      "likes": 6359,
+      "downloads": 133411,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
@@ -67,8 +67,8 @@
     {
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
-      "likes": 2560,
-      "downloads": 22534,
+      "likes": 2634,
+      "downloads": 27306,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "source": "Hugging Face"
@@ -76,62 +76,62 @@
     {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 2562,
-      "downloads": 25432,
+      "likes": 2681,
+      "downloads": 28491,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "source": "Hugging Face"
     },
     {
-      "id": "thinkingmachines/Inkling-2-Mini",
-      "author": "Thinking Machines",
-      "likes": 4062,
-      "downloads": 350195,
-      "pipeline_tag": "image-text-to-text",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "id": "google/cellgemma-e4b",
+      "author": "Google DeepMind",
+      "likes": 691,
+      "downloads": 16530,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
-      "summary": "EasySwitch decouples persistent reference storage from content-dependent reference use to improve reference fidelity, avatar similarity, and visual quality in streaming avatar generation with switching and revisiting.",
-      "upvotes": 9,
-      "arxiv_id": "2612.05000",
-      "url": "https://huggingface.co/papers/2612.05000",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and con...",
+      "upvotes": 2,
+      "arxiv_id": "2612.06252",
+      "url": "https://huggingface.co/papers/2612.06252",
       "githubRepo": null
     },
     {
-      "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
-      "summary": "Domain-specific models often make repeated prediction errors on certain inputs -- mistakes that are hard to fix when data and technical support are limited. Can...",
+      "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
+      "summary": "Human move prediction models generalize worse to Chess960 than standard chess, but larger models adapt more efficiently from fewer Chess960 games while retaining standard chess performance.",
       "upvotes": 1,
-      "arxiv_id": "2612.04093",
-      "url": "https://huggingface.co/papers/2612.04093",
-      "githubRepo": "https://github.com/HeartyHaven/Bench-DoReMi"
-    },
-    {
-      "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
-      "summary": "Visual diversity is essential for learning robot policies from limited demonstrations, but language-controlled editing must preserve fine details and consistenc...",
-      "upvotes": 3,
-      "arxiv_id": "2612.01730",
-      "url": "https://huggingface.co/papers/2612.01730",
-      "githubRepo": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1"
-    },
-    {
-      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
-      "summary": "ProgramGen turns real repositories into scalable training environments where coding agents learn forward and reverse engineering, improving their performance on several software engineering benchmarks.",
-      "upvotes": 8,
-      "arxiv_id": "2612.03336",
-      "url": "https://huggingface.co/papers/2612.03336",
-      "githubRepo": "https://github.com/LegoX/ProgramGen"
-    },
-    {
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, ...",
-      "upvotes": 15,
-      "arxiv_id": "2611.35062",
-      "url": "https://huggingface.co/papers/2611.35062",
+      "arxiv_id": "2612.07598",
+      "url": "https://huggingface.co/papers/2612.07598",
       "githubRepo": null
+    },
+    {
+      "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+      "summary": "O-JAT combines object-centric visual grounding tools with a three-stage agentic training strategy to achieve efficient, state-of-the-art video understanding on physics-based anomaly detection and human-object interaction tasks.",
+      "upvotes": 1,
+      "arxiv_id": "2612.06478",
+      "url": "https://huggingface.co/papers/2612.06478",
+      "githubRepo": "https://github.com/o-jat/O-JAT"
+    },
+    {
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "summary": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person ...",
+      "upvotes": 1,
+      "arxiv_id": "2612.06945",
+      "url": "https://huggingface.co/papers/2612.06945",
+      "githubRepo": "https://github.com/Jasper-Burns/AgentMixerBench"
+    },
+    {
+      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+      "summary": "A modular dual-stream video world model uses explicit state information and LLM priors to improve training efficiency, learn from mostly unpaired video, and estimate uncertainty, with state-based metrics assessing physics understanding.",
+      "upvotes": 1,
+      "arxiv_id": "2612.07837",
+      "url": "https://huggingface.co/papers/2612.07837",
+      "githubRepo": "https://github.com/kyutai-labs/beyondpixels"
     }
   ],
   "sources": [

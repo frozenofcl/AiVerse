@@ -1,5 +1,48 @@
 [
   {
+    "id": "action_1796675231032_z873a",
+    "created_at": "2026-12-07T20:27:11.032Z",
+    "timestamp": "2026-12-07T20:27:11.032Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 3 new asset(s) queued",
+    "details": "Ingested 3 asset(s): GLM-5.4, Qwen4 35B A3B (TEE), PaddleOCR-VL-1.8. Checked health for 25 links (1 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 53224ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 3,
+      "newlyIngested": [
+        {
+          "name": "GLM-5.4",
+          "type": "Model",
+          "org": "Zhipu AI (THUDM)"
+        },
+        {
+          "name": "Qwen4 35B A3B (TEE)",
+          "type": "Model",
+          "org": "Alibaba (Qwen)"
+        },
+        {
+          "name": "PaddleOCR-VL-1.8",
+          "type": "Model",
+          "org": "PaddlePaddle"
+        }
+      ],
+      "brokenLinks": 1,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 53224,
+      "runId": "47911350481",
+      "runNumber": "179",
+      "sha": "ab737d8",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1796653445970_gy3du",
     "created_at": "2026-12-07T14:24:05.969Z",
     "timestamp": "2026-12-07T14:24:05.969Z",

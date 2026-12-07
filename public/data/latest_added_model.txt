@@ -1,1 +1,1 @@
-LFM2.5-1.2B-Instruct
+GLM-5.4
