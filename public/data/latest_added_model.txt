@@ -1,1 +1,1 @@
-GLM-5.4
+Apertus 70B Instruct

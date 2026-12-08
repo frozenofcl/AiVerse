@@ -1,5 +1,87 @@
 [
   {
+    "name": "gta-6-driving-84K",
+    "type": "Dataset",
+    "summary": "GTA 6 driving footage with per-frame controller inputs ~47 minutes (84,681 frames at 30 fps) of my own GTA 6 driving, with the controller state read off an on-screen input overlay every frame. Used to train the models in (weights: avbiswas/diffusion-world-models). file what actions.parquet / actions.csv one row per frame: throttle (R2), brake (max of L2, X), steer (left stick x, −1..1), camera_x/y (right stick), raw… See the full description on the dataset page:.",
+    "task": "NLP",
+    "license": "Open Data",
+    "year": 2026,
+    "org": "avbiswas",
+    "size": "n<1K",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"avbiswas/gta-6-driving-84K\")",
+    "benchmarks": "Hugging Face Likes: 141, Downloads: 988",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/avbiswas/gta-6-driving-84K",
+    "citations": [
+      {
+        "text": "avbiswas/gta-6-driving-84K on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/avbiswas/gta-6-driving-84K"
+      }
+    ],
+    "description": "GTA 6 driving footage with per-frame controller inputs ~47 minutes (84,681 frames at 30 fps) of my own GTA 6 driving, with the controller state read off an on-screen input overlay every frame. Used to train the models in (weights: avbiswas/diffusion-world-models). file what actions.parquet / actions.csv one row per frame: throttle (R2), brake (max of L2, X), steer (left stick x, −1..1), camera_x/y (right stick), raw… See the full description on the dataset page:.",
+    "created_at": "2026-12-08T07:22:45.438Z"
+  },
+  {
+    "name": "Inkling 2 Mini (TEE)",
+    "type": "Model",
+    "summary": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE).",
+    "task": "Multimodal",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Thinking Machines",
+    "size": "262k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 262k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"thinkingmachines/inkling-2-mini:tee\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 262k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
+    "citations": [
+      {
+        "text": "Inkling 2 Mini (TEE) on OpenRouter",
+        "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee"
+      }
+    ],
+    "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE).",
+    "created_at": "2026-12-08T07:22:45.438Z"
+  },
+  {
+    "name": "Apertus 70B Instruct",
+    "type": "Model",
+    "summary": "Frontier NLP model by Swiss AI Initiative benchmarked on Artificial Analysis and a verified 66k Context window.",
+    "task": "NLP",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "Swiss AI Initiative",
+    "size": "66k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by Swiss AI Initiative, featuring native 66k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/apertus-70b-instruct",
+    "benchmarks": "Context Window: 66k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/apertus-70b-instruct",
+    "citations": [
+      {
+        "text": "Apertus 70B Instruct on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/apertus-70b-instruct"
+      },
+      {
+        "text": "Apertus 70B Instruct Inference Providers",
+        "url": "https://artificialanalysis.ai/models/apertus-70b-instruct/providers"
+      }
+    ],
+    "description": "Frontier NLP model by Swiss AI Initiative benchmarked on Artificial Analysis and a verified 66k Context window.",
+    "created_at": "2026-12-08T07:22:45.438Z"
+  },
+  {
     "name": "PaddleOCR-VL-1.8",
     "type": "Model",
     "summary": "Open-weights Multimodal model developed by PaddlePaddle.",

@@ -1,5 +1,48 @@
 [
   {
+    "id": "action_1796714603362_9ual6",
+    "created_at": "2026-12-08T07:23:23.362Z",
+    "timestamp": "2026-12-08T07:23:23.362Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 3 new asset(s) queued",
+    "details": "Ingested 3 asset(s): Apertus 70B Instruct, Inkling 2 Mini (TEE), gta-6-driving-84K. Checked health for 25 links (3 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 39539ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 3,
+      "newlyIngested": [
+        {
+          "name": "Apertus 70B Instruct",
+          "type": "Model",
+          "org": "Swiss AI Initiative"
+        },
+        {
+          "name": "Inkling 2 Mini (TEE)",
+          "type": "Model",
+          "org": "Thinking Machines"
+        },
+        {
+          "name": "gta-6-driving-84K",
+          "type": "Dataset",
+          "org": "avbiswas"
+        }
+      ],
+      "brokenLinks": 3,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 39539,
+      "runId": "48010074739",
+      "runNumber": "180",
+      "sha": "4fc95f4",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1796675231032_z873a",
     "created_at": "2026-12-07T20:27:11.032Z",
     "timestamp": "2026-12-07T20:27:11.032Z",

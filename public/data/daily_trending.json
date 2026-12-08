@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T20:26:19.435Z",
+  "timestamp": "2026-12-08T07:22:45.460Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 6359,
+      "likes": 6599,
       "downloads": 133411,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -67,7 +67,7 @@
     {
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
-      "likes": 2634,
+      "likes": 2686,
       "downloads": 27306,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
@@ -76,7 +76,7 @@
     {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 2681,
+      "likes": 2752,
       "downloads": 28491,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
@@ -85,7 +85,7 @@
     {
       "id": "google/cellgemma-e4b",
       "author": "Google DeepMind",
-      "likes": 691,
+      "likes": 722,
       "downloads": 16530,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/google/cellgemma-e4b",
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
-      "summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and con...",
-      "upvotes": 2,
-      "arxiv_id": "2612.06252",
-      "url": "https://huggingface.co/papers/2612.06252",
+      "title": "ManyUp: Multi-View Any Feature Upsampling",
+      "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understandin...",
+      "upvotes": 10,
+      "arxiv_id": "2612.10935",
+      "url": "https://huggingface.co/papers/2612.10935",
+      "githubRepo": "https://github.com/cvlab-kaist/ManyUp"
+    },
+    {
+      "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+      "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, act...",
+      "upvotes": 1,
+      "arxiv_id": "2612.11007",
+      "url": "https://huggingface.co/papers/2612.11007",
       "githubRepo": null
     },
     {
-      "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
-      "summary": "Human move prediction models generalize worse to Chess960 than standard chess, but larger models adapt more efficiently from fewer Chess960 games while retaining standard chess performance.",
+      "title": "CarryQ: Temporal Error Compensation for Robot Action Tokenization",
+      "summary": "A residual-feedback encoder for robot action tokenization coordinates errors across time to reduce cumulative command error and improve replay and real-robot insertion success under fixed token budgets.",
       "upvotes": 1,
-      "arxiv_id": "2612.07598",
-      "url": "https://huggingface.co/papers/2612.07598",
+      "arxiv_id": "2611.35389",
+      "url": "https://huggingface.co/papers/2611.35389",
+      "githubRepo": "https://github.com/NEBULIS-Lab/CarryQ"
+    },
+    {
+      "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
+      "summary": "StepJEPA encodes logical steps into latent blocks and trains a shared autoregressive transformer with a JEPA transition loss, collapse regularization, joint step decoding, and adaptive halting to improve latent reasoning and depth extrapolation.",
+      "upvotes": 1,
+      "arxiv_id": "2611.40377",
+      "url": "https://huggingface.co/papers/2611.40377",
+      "githubRepo": "https://github.com/afz225/stepjepa"
+    },
+    {
+      "title": "Revisiting SPIR-Based PSI: A Computational Perspective",
+      "summary": "Private Information Retrieval (PIR) and Private Set Intersection (PSI) are fundamental privacy-enhancing primitives with growing relevance in cloud-based applic...",
+      "upvotes": 0,
+      "arxiv_id": "2612.01093",
+      "url": "https://huggingface.co/papers/2612.01093",
       "githubRepo": null
-    },
-    {
-      "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
-      "summary": "O-JAT combines object-centric visual grounding tools with a three-stage agentic training strategy to achieve efficient, state-of-the-art video understanding on physics-based anomaly detection and human-object interaction tasks.",
-      "upvotes": 1,
-      "arxiv_id": "2612.06478",
-      "url": "https://huggingface.co/papers/2612.06478",
-      "githubRepo": "https://github.com/o-jat/O-JAT"
-    },
-    {
-      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
-      "summary": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person ...",
-      "upvotes": 1,
-      "arxiv_id": "2612.06945",
-      "url": "https://huggingface.co/papers/2612.06945",
-      "githubRepo": "https://github.com/Jasper-Burns/AgentMixerBench"
-    },
-    {
-      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
-      "summary": "A modular dual-stream video world model uses explicit state information and LLM priors to improve training efficiency, learn from mostly unpaired video, and estimate uncertainty, with state-based metrics assessing physics understanding.",
-      "upvotes": 1,
-      "arxiv_id": "2612.07837",
-      "url": "https://huggingface.co/papers/2612.07837",
-      "githubRepo": "https://github.com/kyutai-labs/beyondpixels"
     }
   ],
   "sources": [

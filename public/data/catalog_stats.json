@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T20:26:19.425Z",
+  "timestamp": "2026-12-08T07:22:45.452Z",
   "totalEntries": 569,
   "popularEntries": 300,
   "totalUsers": 10,
@@ -85,27 +85,27 @@
     "Sustainable Use License": 1
   },
   "toolOfTheDay": {
-    "name": "Copy.ai",
-    "org": "Copy.ai",
-    "type": "AI",
+    "name": "CrewAI",
+    "org": "CrewAI",
+    "type": "Framework",
     "task": "Productivity",
-    "license": "Proprietary",
-    "year": 2020,
+    "license": "MIT",
+    "year": 2024,
     "size": "N/A",
-    "summary": "An AI-powered copywriting tool that generates marketing copy, product descriptions, email sequences, social media posts, and more from short prompts.",
-    "architecture": "Web Application (Powered by GPT-4 with marketing-specific workflows and templates)",
-    "usage": "Visit copy.ai, select a content type template, enter your product info, and generate copy.",
-    "benchmarks": "N/A",
-    "limitations": "Outputs often require editing; free tier limits monthly word count.",
-    "url": "https://www.copy.ai",
+    "summary": "Production-ready framework for orchestrating role-playing autonomous AI agents that collaborate seamlessly to solve complex tasks.",
+    "architecture": "Role-based agent abstraction with task delegation and hierarchical memory.",
+    "usage": "from crewai import Agent, Task, Crew\r\nresearcher = Agent(role='Researcher', goal='Investigate tech trends', memory=True)\r\ntask = Task(description='Summarize 2025 AI models', expected_output='Bullet summary', agent=researcher)\r\ncrew = Crew(agents=[researcher], tasks=[task])\r\ncrew.kickoff()",
+    "benchmarks": "Over 25,000 GitHub stars; widely used in enterprise workflow automation.",
+    "limitations": "Iterative agent loops can quickly trigger API rate limits without rate limiting.",
+    "url": "https://github.com/crewAIInc/crewAI",
     "citations": [
       {
-        "url": "https://www.copy.ai",
-        "text": "Copy.ai"
+        "url": "https://docs.crewai.com",
+        "text": "CrewAI Documentation"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "An AI-powered copywriting tool that generates marketing copy, product descriptions, email sequences, social media posts, and more from short prompts."
+    "description": "Production-ready framework for orchestrating role-playing autonomous AI agents that collaborate seamlessly to solve complex tasks."
   }
 }

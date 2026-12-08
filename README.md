@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-07)
+### ⚡ AiVerse AI Radar (2026-12-08)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **GLM-5.4** (`Model`), **Qwen4 35B A3B (TEE)** (`Model`), **PaddleOCR-VL-1.8** (`Model`) |
-| 🌟 **Tool of the Day** | **Copy.ai** (Copy.ai) — [Explore](https://www.copy.ai) |
+| 📥 **Queued for Review** | **Apertus 70B Instruct** (`Model`), **Inkling 2 Mini (TEE)** (`Model`), **gta-6-driving-84K** (`Dataset`) |
+| 🌟 **Tool of the Day** | **CrewAI** (CrewAI) — [Explore](https://github.com/crewAIInc/crewAI) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Agentic Data Curation: Coding Agents Can Train Pol...](https://huggingface.co/papers/2612.06252) |
-| 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Mon, 07 Dec 2026 20:27:11 GMT` |
+| 📜 **Top Daily Paper** | [ManyUp: Multi-View Any Feature Upsampling...](https://huggingface.co/papers/2612.10935) |
+| 🛡️ **Catalog Links Checked** | **22/25** operational |
+| 🕒 **Last Synchronized** | `Tue, 08 Dec 2026 07:23:23 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

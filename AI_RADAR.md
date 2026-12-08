@@ -1,8 +1,8 @@
-# ⚡ AiVerse AI Radar (2026-12-07)
+# ⚡ AiVerse AI Radar (2026-12-08)
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Mon, 07 Dec 2026 20:27:11 GMT`*
+*Last Synchronized: `Tue, 08 Dec 2026 07:23:23 GMT`*
 
 ---
 
@@ -10,37 +10,37 @@
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **GLM-5.4** (`Model` • *Zhipu AI (THUDM)*)
-> Frontier Research model by Zhipu AI (THUDM) benchmarked on Artificial Analysis with an Intelligence Index of 31 and a verified 1000k Context window.
+### **Apertus 70B Instruct** (`Model` • *Swiss AI Initiative*)
+> Frontier NLP model by Swiss AI Initiative benchmarked on Artificial Analysis and a verified 66k Context window.
 
-- 🏷️ **Domain & License**: `Research` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1000k Context, Intelligence Index: 31, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/glm-5-4](https://artificialanalysis.ai/models/glm-5-4)
+- 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
+- ⚡ **Metrics**: `Context Window: 66k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/apertus-70b-instruct](https://artificialanalysis.ai/models/apertus-70b-instruct)
 
-### **Qwen4 35B A3B (TEE)** (`Model` • *Alibaba (Qwen)*)
-> Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max.
+### **Inkling 2 Mini (TEE)** (`Model` • *Thinking Machines*)
+> Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE).
 
-- 🏷️ **Domain & License**: `AI Coding` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/qwen/qwen4-35b-a3b:tee](https://openrouter.ai/qwen/qwen4-35b-a3b:tee)
+- 🏷️ **Domain & License**: `Multimodal` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 262k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/thinkingmachines/inkling-2-mini:tee](https://openrouter.ai/thinkingmachines/inkling-2-mini:tee)
 
-### **PaddleOCR-VL-1.8** (`Model` • *PaddlePaddle*)
-> Open-weights Multimodal model developed by PaddlePaddle.
+### **gta-6-driving-84K** (`Dataset` • *avbiswas*)
+> GTA 6 driving footage with per-frame controller inputs ~47 minutes (84,681 frames at 30 fps) of my own GTA 6 driving, with the controller state read off an on-screen input overlay every frame. Used to train the models in (weights: avbiswas/diffusion-world-models). file what actions.parquet / actions.csv one row per frame: throttle (R2), brake (max of L2, X), steer (left stick x, −1..1), camera_x/y (right stick), raw… See the full description on the dataset page:.
 
-- 🏷️ **Domain & License**: `Multimodal` • `Apache-2.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 546, Downloads: 29,840`
-- 🔗 **Resource Link**: [https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8)
+- 🏷️ **Domain & License**: `NLP` • `Open Data` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 141, Downloads: 988`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/avbiswas/gta-6-driving-84K](https://huggingface.co/datasets/avbiswas/gta-6-driving-84K)
 
 ---
 
 ## 🌟 Featured AI Tool of the Day
-### **Copy.ai** (`AI` • *Copy.ai*)
-> An AI-powered copywriting tool that generates marketing copy, product descriptions, email sequences, social media posts, and more from short prompts.
+### **CrewAI** (`Framework` • *CrewAI*)
+> Production-ready framework for orchestrating role-playing autonomous AI agents that collaborate seamlessly to solve complex tasks.
 
-- 🏛️ **Architecture**: Web Application (Powered by GPT-4 with marketing-specific workflows and templates)
-- ⚡ **Benchmarks**: `N/A`
-- 🏷️ **Domain & License**: `Productivity` • `Proprietary` (Released: 2020)
-- 🔗 **Resource Link**: [https://www.copy.ai](https://www.copy.ai)
+- 🏛️ **Architecture**: Role-based agent abstraction with task delegation and hierarchical memory.
+- ⚡ **Benchmarks**: `Over 25,000 GitHub stars; widely used in enterprise workflow automation.`
+- 🏷️ **Domain & License**: `Productivity` • `MIT` (Released: 2024)
+- 🔗 **Resource Link**: [https://github.com/crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
 
 ---
 ## 🔥 Multi-Platform AI Model Radar
@@ -54,10 +54,10 @@
 | **Tinsel Alpha** | `OpenRouter` | stealth (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/stealth/tinsel-alpha) |
 | **Qwen4 35B A3B** | `OpenRouter` | Alibaba (Qwen) (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/qwen/qwen4-35b-a3b) |
 | **Qwen4 35B A3B (TEE)** | `OpenRouter` | Alibaba (Qwen) (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/qwen/qwen4-35b-a3b:tee) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 6,359 · 📥 133,411 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 2,634 · 📥 27,306 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
-| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 2,681 · 📥 28,491 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
-| **google/cellgemma-e4b** | `Hugging Face` | Google DeepMind (text-generation) | ❤️ 691 · 📥 16,530 | [View](https://huggingface.co/google/cellgemma-e4b) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 6,599 · 📥 133,411 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 2,686 · 📥 27,306 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
+| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 2,752 · 📥 28,491 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
+| **google/cellgemma-e4b** | `Hugging Face` | Google DeepMind (text-generation) | ❤️ 722 · 📥 16,530 | [View](https://huggingface.co/google/cellgemma-e4b) |
 
 
 ---
@@ -67,11 +67,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates** | 👍 2 | Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and con... | [Read](https://huggingface.co/papers/2612.06252) |
-| **Out of Book: Predicting Human Chess Moves When Opening Theory Disappears** | 👍 1 | Human move prediction models generalize worse to Chess960 than standard chess, but larger models adapt more efficiently from fewer Chess960 games while retaining standard chess performance. | [Read](https://huggingface.co/papers/2612.07598) |
-| **O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding** | 👍 1 | O-JAT combines object-centric visual grounding tools with a three-stage agentic training strategy to achieve efficient, state-of-the-art video understanding on physics-based anomaly detection and human-object interaction tasks. | [Read](https://huggingface.co/papers/2612.06478) |
-| **AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems** | 👍 1 | AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person ... | [Read](https://huggingface.co/papers/2612.06945) |
-| **Beyond Pixels: Grounding Video World Models with State-Centric Information** | 👍 1 | A modular dual-stream video world model uses explicit state information and LLM priors to improve training efficiency, learn from mostly unpaired video, and estimate uncertainty, with state-based metrics assessing physics understanding. | [Read](https://huggingface.co/papers/2612.07837) |
+| **ManyUp: Multi-View Any Feature Upsampling** | 👍 10 | Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understandin... | [Read](https://huggingface.co/papers/2612.10935) |
+| **ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer** | 👍 1 | Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, act... | [Read](https://huggingface.co/papers/2612.11007) |
+| **CarryQ: Temporal Error Compensation for Robot Action Tokenization** | 👍 1 | A residual-feedback encoder for robot action tokenization coordinates errors across time to reduce cumulative command error and improve replay and real-robot insertion success under fixed token budgets. | [Read](https://huggingface.co/papers/2611.35389) |
+| **StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models** | 👍 1 | StepJEPA encodes logical steps into latent blocks and trains a shared autoregressive transformer with a JEPA transition loss, collapse regularization, joint step decoding, and adaptive halting to improve latent reasoning and depth extrapolation. | [Read](https://huggingface.co/papers/2611.40377) |
+| **Revisiting SPIR-Based PSI: A Computational Perspective** | 👍 0 | Private Information Retrieval (PIR) and Private Set Intersection (PSI) are fundamental privacy-enhancing primitives with growing relevance in cloud-based applic... | [Read](https://huggingface.co/papers/2612.01093) |
 
 
 ---
@@ -84,7 +84,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `24/25` healthy verified (`1` flagged / timed out)
+- **Sample Link Health Check**: `22/25` healthy verified (`3` flagged / timed out)
 - **Dependency Security**: `43` advisories flagged across `578` dependencies (`2` critical, `27` high)
 
 ---
