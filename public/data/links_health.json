@@ -1,23 +1,13 @@
 {
-  "timestamp": "2026-12-08T07:22:45.752Z",
+  "timestamp": "2026-12-08T21:40:27.129Z",
   "checked": 25,
-  "healthy": 22,
-  "broken": 3,
+  "healthy": 24,
+  "broken": 1,
   "issues": [
     {
-      "name": "Canva AI",
-      "url": "https://www.canva.com/ai-image-generator",
+      "name": "Poe",
+      "url": "https://poe.com",
       "status": 403
-    },
-    {
-      "name": "Lovable.dev",
-      "url": "https://lovable.dev",
-      "status": 403
-    },
-    {
-      "name": "Grammarly",
-      "url": "https://www.grammarly.com",
-      "status": 405
     }
   ]
 }

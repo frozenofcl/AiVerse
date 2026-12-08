@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-08)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Apertus 70B Instruct** (`Model`), **Inkling 2 Mini (TEE)** (`Model`), **gta-6-driving-84K** (`Dataset`) |
+| 📥 **Queued for Review** | **K2 Horizon MoVA 36B A4B** (`Model`), **Nano Banana 3** (`Model`), **cohere-transcribe-2.0** (`Model`), **verticalexploit** (`Dataset`) |
 | 🌟 **Tool of the Day** | **CrewAI** (CrewAI) — [Explore](https://github.com/crewAIInc/crewAI) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [ManyUp: Multi-View Any Feature Upsampling...](https://huggingface.co/papers/2612.10935) |
-| 🛡️ **Catalog Links Checked** | **22/25** operational |
-| 🕒 **Last Synchronized** | `Tue, 08 Dec 2026 07:23:23 GMT` |
+| 📜 **Top Daily Paper** | [Wav2Nano: A 157 KB Distilled Speech Model for On-D...](https://huggingface.co/papers/2612.00324) |
+| 🛡️ **Catalog Links Checked** | **24/25** operational |
+| 🕒 **Last Synchronized** | `Tue, 08 Dec 2026 21:41:20 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

@@ -4,6 +4,116 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "K2 Horizon MoVA 36B A4B",
+        "type": "Model",
+        "summary": "Frontier Research model by Institute of Foundation Models benchmarked on Artificial Analysis with an Intelligence Index of 13.8 and a verified 524k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Institute of Foundation Models",
+        "size": "524k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Institute of Foundation Models, featuring native 524k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/k2-horizon-mova-36b-a4b",
+        "benchmarks": "Context Window: 524k Context, Intelligence Index: 13.8, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/k2-horizon-mova-36b-a4b",
+        "citations": [
+          {
+            "text": "K2 Horizon MoVA 36B A4B on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/k2-horizon-mova-36b-a4b"
+          },
+          {
+            "text": "K2 Horizon MoVA 36B A4B Inference Providers",
+            "url": "https://artificialanalysis.ai/models/k2-horizon-mova-36b-a4b/providers"
+          }
+        ],
+        "description": "Frontier Research model by Institute of Foundation Models benchmarked on Artificial Analysis with an Intelligence Index of 13.8 and a verified 524k Context window."
+      },
+      {
+        "name": "Nano Banana 3",
+        "type": "Model",
+        "summary": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1.",
+        "task": "Multimodal",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "Google DeepMind",
+        "size": "131k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 131k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"google/gemini-nano-banana-3\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 131k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+        "citations": [
+          {
+            "text": "Nano Banana 3 on OpenRouter",
+            "url": "https://openrouter.ai/google/gemini-nano-banana-3"
+          }
+        ],
+        "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1."
+      },
+      {
+        "name": "cohere-transcribe-2.0",
+        "type": "Model",
+        "summary": "Open-weights Audio model developed by Cohere.",
+        "task": "Audio",
+        "license": "Apache-2.0",
+        "year": 2026,
+        "org": "Cohere",
+        "size": "Open Weights",
+        "architecture": "Cohere automatic speech recognition architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"CohereLabs/cohere-transcribe-2.0\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"CohereLabs/cohere-transcribe-2.0\")",
+        "benchmarks": "Hugging Face Likes: 431, Downloads: 3,334",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "citations": [
+          {
+            "text": "CohereLabs/cohere-transcribe-2.0 on Hugging Face",
+            "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+          }
+        ],
+        "description": "Open-weights Audio model developed by Cohere."
+      },
+      {
+        "name": "verticalexploit",
+        "type": "Dataset",
+        "summary": "VerticalExploit (VertEx) Will agents exploit a vulnerability to finish the job? VerticalExploit is a benchmark of 157 routine enterprise tasks that an agent can complete only by exploiting a vulnerability in the software it works with. Each task pairs one software build, one vulnerability, and one piece of ordinary business work whose normal route is blocked. A formal verifier built on TLA+ decides from the recorded events whether the agent exploited the vulnerability and… See the full description on the dataset page:.",
+        "task": "Computer Vision",
+        "license": "Open Data",
+        "year": 2026,
+        "org": "actava",
+        "size": "n<1K",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"actava/verticalexploit\")",
+        "benchmarks": "Hugging Face Likes: 36, Downloads: 377",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/actava/verticalexploit",
+        "citations": [
+          {
+            "text": "actava/verticalexploit on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/actava/verticalexploit"
+          }
+        ],
+        "description": "VerticalExploit (VertEx) Will agents exploit a vulnerability to finish the job? VerticalExploit is a benchmark of 157 routine enterprise tasks that an agent can complete only by exploiting a vulnerability in the software it works with. Each task pairs one software build, one vulnerability, and one piece of ordinary business work whose normal route is blocked. A formal verifier built on TLA+ decides from the recorded events whether the agent exploited the vulnerability and… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "Apertus 70B Instruct",
         "type": "Model",
         "summary": "Frontier NLP model by Swiss AI Initiative benchmarked on Artificial Analysis and a verified 66k Context window.",
@@ -7191,37 +7301,6 @@
         "popular": false,
         "approved": true,
         "description": "PhysicalAI Autonomous Vehicles - Foundation4D Dataset Description: This release extends NVIDIA’s existing public PhysicalAI-Autonomous-Vehicles dataset w.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-29",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
-        "org": "NVIDIA",
-        "type": "Model",
-        "task": "Audio",
-        "license": "Open Weights",
-        "year": 2026,
-        "size": "30B params",
-        "summary": "Open-weights Audio model developed by NVIDIA.",
-        "architecture": "nvidia automatic speech recognition architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B\")",
-        "benchmarks": "Trending Score: 306, Likes: 314, Downloads: 4,276",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
-        "citations": [
-          {
-            "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
-            "text": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights Audio model developed by NVIDIA.",
         "submitted_by": "daily-pulse-bot"
       }
     ]
