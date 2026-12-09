@@ -1,5 +1,140 @@
 [
   {
+    "date": "2026-12-09",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
+        "name": "Granite 4.0 350M",
+        "type": "Model",
+        "summary": "Frontier NLP model by IBM benchmarked on Artificial Analysis and a verified 33k Context window.",
+        "task": "NLP",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "IBM",
+        "size": "33k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by IBM, featuring native 33k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/granite-4-0-350m",
+        "benchmarks": "Context Window: 33k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/granite-4-0-350m",
+        "citations": [
+          {
+            "text": "Granite 4.0 350M on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/granite-4-0-350m"
+          },
+          {
+            "text": "Granite 4.0 350M Inference Providers",
+            "url": "https://artificialanalysis.ai/models/granite-4-0-350m/providers"
+          }
+        ],
+        "description": "Frontier NLP model by IBM benchmarked on Artificial Analysis and a verified 33k Context window."
+      },
+      {
+        "name": "Amazon Ergo (TEE)",
+        "type": "Model",
+        "summary": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters.",
+        "task": "NLP",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "Amazon Web Services",
+        "size": "1049k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"amazon/ergo-1.0:tee\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
+        "citations": [
+          {
+            "text": "Amazon Ergo (TEE) on OpenRouter",
+            "url": "https://openrouter.ai/amazon/ergo-1.0:tee"
+          }
+        ],
+        "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters."
+      },
+      {
+        "name": "cohere-transcribe-2.0-nano",
+        "type": "Model",
+        "summary": "Open-weights Audio model developed by Cohere.",
+        "task": "Audio",
+        "license": "Apache-2.0",
+        "year": 2026,
+        "org": "Cohere",
+        "size": "Open Weights",
+        "architecture": "Cohere automatic speech recognition architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"CohereLabs/cohere-transcribe-2.0-nano\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"CohereLabs/cohere-transcribe-2.0-nano\")",
+        "benchmarks": "Hugging Face Likes: 281, Downloads: 2,871",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+        "citations": [
+          {
+            "text": "CohereLabs/cohere-transcribe-2.0-nano on Hugging Face",
+            "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+          }
+        ],
+        "description": "Open-weights Audio model developed by Cohere."
+      },
+      {
+        "name": "MiniCPM5-15B-A2.5B-Demo",
+        "type": "Platform",
+        "summary": "Interactive multimodal showcase hosted by OpenBMB on Hugging Face Spaces.",
+        "task": "Multimodal",
+        "license": "Community Hosted",
+        "year": 2026,
+        "org": "OpenBMB",
+        "size": "GRADIO Platform",
+        "architecture": "GRADIO cloud runtime container with interactive browser interface.",
+        "usage": "Launch and explore the platform directly in your browser: https://huggingface.co/spaces/openbmb/MiniCPM5-15B-A2.5B-Demo",
+        "benchmarks": "Hugging Face Space Likes: 52",
+        "limitations": "Cloud container subject to community traffic quotas and queue times.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/spaces/openbmb/MiniCPM5-15B-A2.5B-Demo",
+        "citations": [
+          {
+            "text": "openbmb/MiniCPM5-15B-A2.5B-Demo on Hugging Face Spaces",
+            "url": "https://huggingface.co/spaces/openbmb/MiniCPM5-15B-A2.5B-Demo"
+          }
+        ],
+        "description": "Interactive multimodal showcase hosted by OpenBMB on Hugging Face Spaces."
+      },
+      {
+        "name": "Higgs-Multilingual-Eval",
+        "type": "Dataset",
+        "summary": "Higgs-Multilingual-Eval We created this benchmark to assess the multilingual zero-shot voice-cloning capabilities of TTS models. Most public voice-cloning benchmarks cover only a handful of languages; Higgs-Multilingual-Eval spans 110, and each language provides 100 (reference-audio, target-text) pairs: a reference clip to clone the voice from, its transcript, and a distinct target text to synthesize in that voice. The pairs are built from 13 public speech corpora… See the full description on the dataset page:.",
+        "task": "Audio",
+        "license": "CC-BY-SA-4.0",
+        "year": 2026,
+        "org": "bosonai",
+        "size": "10K<n<100K",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"bosonai/Higgs-Multilingual-Eval\")",
+        "benchmarks": "Hugging Face Likes: 140, Downloads: 1,081",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval",
+        "citations": [
+          {
+            "text": "bosonai/Higgs-Multilingual-Eval on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval"
+          }
+        ],
+        "description": "Higgs-Multilingual-Eval We created this benchmark to assess the multilingual zero-shot voice-cloning capabilities of TTS models. Most public voice-cloning benchmarks cover only a handful of languages; Higgs-Multilingual-Eval spans 110, and each language provides 100 (reference-audio, target-text) pairs: a reference clip to clone the voice from, its transcript, and a distinct target text to synthesize in that voice. The pairs are built from 13 public speech corpora… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "status": "queued_in_review_list",
     "assets": [
@@ -7245,62 +7380,6 @@
         "popular": false,
         "approved": true,
         "description": "Granary-v2: Multilingual Speech Recognition, Translation and Instruction Data Granary-v2 is NVIDIA's second rel.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-29",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "FastH3-Omni",
-        "org": "FastVideo",
-        "type": "Platform",
-        "task": "Multimodal",
-        "license": "Community Hosted",
-        "year": 2026,
-        "size": "GRADIO Platform",
-        "summary": "High-throughput multimodal inference showcase powered by FastVideo's diffusion and sequence acceleration stack.",
-        "architecture": "GRADIO cloud runtime container with interactive browser interface.",
-        "usage": "Launch and explore the platform directly in your browser: https://huggingface.co/spaces/FastVideo/FastH3-Omni",
-        "benchmarks": "Trending Score: 40, Community Likes: 58",
-        "limitations": "Cloud container subject to community traffic quotas and queue times.",
-        "url": "https://huggingface.co/spaces/FastVideo/FastH3-Omni",
-        "citations": [
-          {
-            "url": "https://huggingface.co/spaces/FastVideo/FastH3-Omni",
-            "text": "FastVideo/FastH3-Omni on Hugging Face Spaces"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "High-throughput multimodal inference showcase powered by FastVideo's diffusion and sequence acceleration stack.",
-        "submitted_by": "daily-pulse-bot"
-      },
-      {
-        "name": "PhysicalAI-Autonomous-Vehicles-Foundation4D",
-        "org": "NVIDIA",
-        "type": "Dataset",
-        "task": "NLP",
-        "license": "Open Data",
-        "year": 2026,
-        "size": "Curated Dataset",
-        "summary": "PhysicalAI Autonomous Vehicles - Foundation4D Dataset Description: This release extends NVIDIA’s existing public PhysicalAI-Autonomous-Vehicles dataset w.",
-        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
-        "usage": "from datasets import load_dataset\r\n\r\ndataset = load_dataset(\"nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D\")",
-        "benchmarks": "Trending Score: 22, Likes: 28, Downloads: 1,496",
-        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
-        "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
-        "citations": [
-          {
-            "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
-            "text": "nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D on Hugging Face Datasets"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "PhysicalAI Autonomous Vehicles - Foundation4D Dataset Description: This release extends NVIDIA’s existing public PhysicalAI-Autonomous-Vehicles dataset w.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

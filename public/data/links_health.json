@@ -1,12 +1,17 @@
 {
-  "timestamp": "2026-12-08T21:40:27.129Z",
+  "timestamp": "2026-12-09T06:19:10.912Z",
   "checked": 25,
-  "healthy": 24,
-  "broken": 1,
+  "healthy": 23,
+  "broken": 2,
   "issues": [
     {
-      "name": "Poe",
-      "url": "https://poe.com",
+      "name": "Quizlet AI",
+      "url": "https://quizlet.com/features/quizlet-ai",
+      "status": 403
+    },
+    {
+      "name": "Pi",
+      "url": "https://pi.ai",
       "status": 403
     }
   ]

@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "tool": {
-    "name": "CrewAI",
-    "org": "CrewAI",
-    "type": "Framework",
-    "task": "Productivity",
-    "license": "MIT",
-    "year": 2024,
+    "name": "Cursor",
+    "org": "Cursor (Anysphere)",
+    "type": "AI",
+    "task": "AI Coding",
+    "license": "Proprietary",
+    "year": 2023,
     "size": "N/A",
-    "summary": "Production-ready framework for orchestrating role-playing autonomous AI agents that collaborate seamlessly to solve complex tasks.",
-    "architecture": "Role-based agent abstraction with task delegation and hierarchical memory.",
-    "usage": "from crewai import Agent, Task, Crew\r\nresearcher = Agent(role='Researcher', goal='Investigate tech trends', memory=True)\r\ntask = Task(description='Summarize 2025 AI models', expected_output='Bullet summary', agent=researcher)\r\ncrew = Crew(agents=[researcher], tasks=[task])\r\ncrew.kickoff()",
-    "benchmarks": "Over 25,000 GitHub stars; widely used in enterprise workflow automation.",
-    "limitations": "Iterative agent loops can quickly trigger API rate limits without rate limiting.",
-    "url": "https://github.com/crewAIInc/crewAI",
+    "summary": "An AI-first code editor forked from VS Code, deeply integrating LLMs for inline code generation, multi-file edits, and natural language codebase chat.",
+    "architecture": "IDE Application (VS Code fork integrating GPT-4, Claude, and custom models)",
+    "usage": "Download and install from cursor.com; works as a drop-in VS Code replacement.",
+    "benchmarks": "N/A",
+    "limitations": "Paid subscription for full AI features; privacy concerns around sending code to external APIs.",
+    "url": "https://cursor.com",
     "citations": [
       {
-        "url": "https://docs.crewai.com",
-        "text": "CrewAI Documentation"
+        "url": "https://cursor.com",
+        "text": "Cursor"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "Production-ready framework for orchestrating role-playing autonomous AI agents that collaborate seamlessly to solve complex tasks."
+    "description": "An AI-first code editor forked from VS Code, deeply integrating LLMs for inline code generation, multi-file edits, and natural language codebase chat."
   }
 }

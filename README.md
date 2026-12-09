@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-08)
+### ⚡ AiVerse AI Radar (2026-12-09)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **K2 Horizon MoVA 36B A4B** (`Model`), **Nano Banana 3** (`Model`), **cohere-transcribe-2.0** (`Model`), **verticalexploit** (`Dataset`) |
-| 🌟 **Tool of the Day** | **CrewAI** (CrewAI) — [Explore](https://github.com/crewAIInc/crewAI) |
+| 📥 **Queued for Review** | **Granite 4.0 350M** (`Model`), **Amazon Ergo (TEE)** (`Model`), **cohere-transcribe-2.0-nano** (`Model`), **MiniCPM5-15B-A2.5B-Demo** (`Platform`), **Higgs-Multilingual-Eval** (`Dataset`) |
+| 🌟 **Tool of the Day** | **Cursor** (Cursor (Anysphere)) — [Explore](https://cursor.com) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Wav2Nano: A 157 KB Distilled Speech Model for On-D...](https://huggingface.co/papers/2612.00324) |
-| 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Tue, 08 Dec 2026 21:41:20 GMT` |
+| 📜 **Top Daily Paper** | [Seeing Is Not Using: Revisiting Visually Grounded ...](https://huggingface.co/papers/2612.11792) |
+| 🛡️ **Catalog Links Checked** | **23/25** operational |
+| 🕒 **Last Synchronized** | `Wed, 09 Dec 2026 06:20:06 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

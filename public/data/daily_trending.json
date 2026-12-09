@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T21:40:26.842Z",
+  "timestamp": "2026-12-09T06:19:10.687Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 6909,
+      "likes": 7121,
       "downloads": 155467,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -67,7 +67,7 @@
     {
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
-      "likes": 2702,
+      "likes": 2778,
       "downloads": 31798,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
@@ -76,62 +76,62 @@
     {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 2792,
+      "likes": 2874,
       "downloads": 30993,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "source": "Hugging Face"
     },
     {
-      "id": "thinkingmachines/Inkling-2-Mini",
-      "author": "Thinking Machines",
-      "likes": 4091,
-      "downloads": 382728,
-      "pipeline_tag": "image-text-to-text",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "id": "CohereLabs/cohere-transcribe-2.0",
+      "author": "Cohere",
+      "likes": 534,
+      "downloads": 3334,
+      "pipeline_tag": "automatic-speech-recognition",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation",
-      "summary": "A 157 KB distilled speech model estimates vocal affect on mobile devices with far fewer operations and faster inference than WavLM/Wav2Small, while revised training targets and loss weights improve happy-versus-angry ranking at no extra inference cost.",
+      "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+      "summary": "Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to expli...",
       "upvotes": 1,
-      "arxiv_id": "2612.00324",
-      "url": "https://huggingface.co/papers/2612.00324",
-      "githubRepo": null
+      "arxiv_id": "2612.11792",
+      "url": "https://huggingface.co/papers/2612.11792",
+      "githubRepo": "https://github.com/jinsong8/RVGR"
     },
     {
-      "title": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control",
-      "summary": "Input prompts to text-to-image models leave many visual choices unspecified, with few ways to explore them. We introduce wizmos (word gizmos): reusable, paramet...",
-      "upvotes": 0,
-      "arxiv_id": "2611.35512",
-      "url": "https://huggingface.co/papers/2611.35512",
-      "githubRepo": null
+      "title": "What Memory Do World Models Need?",
+      "summary": "AptMem adaptively assigns each attention head long-range summaries, detailed exemplars, or both to reduce memory and latency while maintaining video quality in interactive video world models.",
+      "upvotes": 5,
+      "arxiv_id": "2612.13504",
+      "url": "https://huggingface.co/papers/2612.13504",
+      "githubRepo": "https://github.com/Aswhalefall/AptMem"
     },
     {
-      "title": "Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
-      "summary": "A non-tensor decision framework uses Mandelbrot boundary seeds to generate nonlinear boundaries with formal verification in Lean 4 and efficient CPU execution without VRAM.",
+      "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
+      "summary": "LLMs are highly capable, yet they may still be imperfect with respect to a variety of success criteria, such as safety, contextual faithfulness, or reasoning. G...",
       "upvotes": 1,
-      "arxiv_id": "2609.33066",
-      "url": "https://huggingface.co/papers/2609.33066",
-      "githubRepo": "https://github.com/pCwOrM/werr"
+      "arxiv_id": "2612.11172",
+      "url": "https://huggingface.co/papers/2612.11172",
+      "githubRepo": "https://github.com/HenDav/qfd"
     },
     {
-      "title": "Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4",
-      "summary": "Since Minsky and Papert (1969), the exclusive-OR (XOR) parity task has stood as the canonical mathematical obstruction demonstrating that a single affine linear...",
+      "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+      "summary": "Video Hybrid Attention and Discrete Layer Selection adapt pretrained autoregressive video generators by jointly updating multi-frame memory and selecting replacement layers under a budget, preserving quality while improving speed and memory.",
+      "upvotes": 2,
+      "arxiv_id": "2612.13428",
+      "url": "https://huggingface.co/papers/2612.13428",
+      "githubRepo": "https://github.com/2en1th2/video-hybrid-attention"
+    },
+    {
+      "title": "AmodalMate: Amodal 3D Completion for Assembly via Mating-Guided Interface Repair",
+      "summary": "An agentic framework uses a given mating part to repair hidden interfaces in amodal 3D completion, improving reconstruction and assembly fit for partially occluded mechanical parts.",
       "upvotes": 0,
-      "arxiv_id": "2612.10752",
-      "url": "https://huggingface.co/papers/2612.10752",
-      "githubRepo": null
-    },
-    {
-      "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
-      "summary": "Chain-of-Multimodal-Thought interleaves text with continuous visual latents, using frozen vision experts and reinforcement learning to improve perceptual reasoning while preserving textual analytical reasoning.",
-      "upvotes": 3,
-      "arxiv_id": "2612.04778",
-      "url": "https://huggingface.co/papers/2612.04778",
-      "githubRepo": "https://github.com/David-BominWei/CoMT"
+      "arxiv_id": "2612.10420",
+      "url": "https://huggingface.co/papers/2612.10420",
+      "githubRepo": "https://github.com/huanngzhe/AmodalMate"
     }
   ],
   "sources": [
