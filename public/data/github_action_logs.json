@@ -1,5 +1,53 @@
 [
   {
+    "id": "action_1796853473974_zh4kv",
+    "created_at": "2026-12-09T21:57:53.974Z",
+    "timestamp": "2026-12-09T21:57:53.974Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 4 new asset(s) queued",
+    "details": "Ingested 4 asset(s): Astra for Law 6.2, Claude Mythos 5.1, Qwen4-35B-A3B-Basalt, air-ds-2026-001-artex-mizan-chain. Checked health for 25 links (5 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 58079ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 4,
+      "newlyIngested": [
+        {
+          "name": "Astra for Law 6.2",
+          "type": "Model",
+          "org": "OpenAI"
+        },
+        {
+          "name": "Claude Mythos 5.1",
+          "type": "Model",
+          "org": "Anthropic"
+        },
+        {
+          "name": "Qwen4-35B-A3B-Basalt",
+          "type": "Model",
+          "org": "jesdga"
+        },
+        {
+          "name": "air-ds-2026-001-artex-mizan-chain",
+          "type": "Dataset",
+          "org": "r3nzsec"
+        }
+      ],
+      "brokenLinks": 5,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 58079,
+      "runId": "48414775983",
+      "runNumber": "183",
+      "sha": "5b5110d",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1796837354597_w18o6",
     "created_at": "2026-12-09T17:29:14.597Z",
     "timestamp": "2026-12-09T17:29:14.597Z",

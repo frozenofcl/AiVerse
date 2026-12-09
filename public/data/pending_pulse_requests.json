@@ -1,5 +1,113 @@
 [
   {
+    "name": "air-ds-2026-001-artex-mizan-chain",
+    "type": "Dataset",
+    "summary": "AIR-DS-2026-001: ARTEX vs Mizan Chain Evidence from one night in which an autonomous AI agent, ARTEX, attacked Mizan Chain, a fictional fintech built in Azure for the purpose. The agent started from the internet with one prompt and no credentials, and ended as Global Administrator of the company's tenant. This dataset is for defenders, students and researchers who want to work an AI-driven intrusion as a real case: hunt through the logs, practise forensics on the memory, disks… See the full description on the dataset page:.",
+    "task": "NLP",
+    "license": "CC-BY-NC-4.0",
+    "year": 2026,
+    "org": "r3nzsec",
+    "size": "Curated Dataset",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"r3nzsec/air-ds-2026-001-artex-mizan-chain\")",
+    "benchmarks": "Hugging Face Likes: 230, Downloads: 1,566",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain",
+    "citations": [
+      {
+        "text": "r3nzsec/air-ds-2026-001-artex-mizan-chain on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain"
+      }
+    ],
+    "description": "AIR-DS-2026-001: ARTEX vs Mizan Chain Evidence from one night in which an autonomous AI agent, ARTEX, attacked Mizan Chain, a fictional fintech built in Azure for the purpose. The agent started from the internet with one prompt and no credentials, and ended as Global Administrator of the company's tenant. This dataset is for defenders, students and researchers who want to work an AI-driven intrusion as a real case: hunt through the logs, practise forensics on the memory, disks… See the full description on the dataset page:.",
+    "created_at": "2026-12-09T21:56:57.311Z"
+  },
+  {
+    "name": "Qwen4-35B-A3B-Basalt",
+    "type": "Model",
+    "summary": "Open-weights NLP model developed by jesdga (35B params).",
+    "task": "NLP",
+    "license": "Apache-2.0",
+    "year": 2026,
+    "org": "jesdga",
+    "size": "35B params",
+    "architecture": "jesdga transformer architecture with open weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"jesdga/Qwen4-35B-A3B-Basalt\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"jesdga/Qwen4-35B-A3B-Basalt\")",
+    "benchmarks": "Hugging Face Likes: 476, Downloads: 2,638,902",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+    "citations": [
+      {
+        "text": "jesdga/Qwen4-35B-A3B-Basalt on Hugging Face",
+        "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt"
+      }
+    ],
+    "description": "Open-weights NLP model developed by jesdga (35B params).",
+    "created_at": "2026-12-09T21:56:57.311Z"
+  },
+  {
+    "name": "Claude Mythos 5.1",
+    "type": "Model",
+    "summary": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity.",
+    "task": "NLP",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Anthropic",
+    "size": "1000k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1000k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"anthropic/claude-mythos-5.1\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1000k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/anthropic/claude-mythos-5.1",
+    "citations": [
+      {
+        "text": "Claude Mythos 5.1 on OpenRouter",
+        "url": "https://openrouter.ai/anthropic/claude-mythos-5.1"
+      }
+    ],
+    "description": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity.",
+    "created_at": "2026-12-09T21:56:57.311Z"
+  },
+  {
+    "name": "Astra for Law 6.2",
+    "type": "Model",
+    "summary": "Frontier Research model by OpenAI benchmarked on Artificial Analysis and a verified 1000k Context window.",
+    "task": "Research",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "OpenAI",
+    "size": "1000k Context · Proprietary Model",
+    "architecture": "Proprietary frontier neural architecture developed by OpenAI, featuring native 1000k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/astra-for-law-6-2",
+    "benchmarks": "Context Window: 1000k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/astra-for-law-6-2",
+    "citations": [
+      {
+        "text": "Astra for Law 6.2 on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/astra-for-law-6-2"
+      },
+      {
+        "text": "Astra for Law 6.2 Inference Providers",
+        "url": "https://artificialanalysis.ai/models/astra-for-law-6-2/providers"
+      }
+    ],
+    "description": "Frontier Research model by OpenAI benchmarked on Artificial Analysis and a verified 1000k Context window.",
+    "created_at": "2026-12-09T21:56:57.311Z"
+  },
+  {
     "name": "Higgs-Multilingual-Eval",
     "type": "Dataset",
     "summary": "Higgs-Multilingual-Eval We created this benchmark to assess the multilingual zero-shot voice-cloning capabilities of TTS models. Most public voice-cloning benchmarks cover only a handful of languages; Higgs-Multilingual-Eval spans 110, and each language provides 100 (reference-audio, target-text) pairs: a reference clip to clone the voice from, its transcript, and a distinct target text to synthesize in that voice. The pairs are built from 13 public speech corpora… See the full description on the dataset page:.",

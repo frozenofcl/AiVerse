@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-09)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Granite 4.0 350M** (`Model`), **Amazon Ergo (TEE)** (`Model`), **cohere-transcribe-2.0-nano** (`Model`), **MiniCPM5-15B-A2.5B-Demo** (`Platform`), **Higgs-Multilingual-Eval** (`Dataset`) |
+| 📥 **Queued for Review** | **Astra for Law 6.2** (`Model`), **Claude Mythos 5.1** (`Model`), **Qwen4-35B-A3B-Basalt** (`Model`), **air-ds-2026-001-artex-mizan-chain** (`Dataset`) |
 | 🌟 **Tool of the Day** | **Cursor** (Cursor (Anysphere)) — [Explore](https://cursor.com) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Seeing Is Not Using: Revisiting Visually Grounded ...](https://huggingface.co/papers/2612.11792) |
-| 🛡️ **Catalog Links Checked** | **23/25** operational |
-| 🕒 **Last Synchronized** | `Wed, 09 Dec 2026 06:20:06 GMT` |
+| 📜 **Top Daily Paper** | [Quantization Scientist: Agent-Driven Discovery of ...](https://huggingface.co/papers/2612.12957) |
+| 🛡️ **Catalog Links Checked** | **20/25** operational |
+| 🕒 **Last Synchronized** | `Wed, 09 Dec 2026 21:57:53 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

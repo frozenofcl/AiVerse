@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T06:19:10.687Z",
+  "timestamp": "2026-12-09T21:56:57.340Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,80 +58,80 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 7121,
-      "downloads": 155467,
+      "likes": 7466,
+      "downloads": 185717,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
     },
     {
-      "id": "Amazon-FMR/Ergo",
-      "author": "Amazon-FMR",
-      "likes": 2778,
-      "downloads": 31798,
-      "pipeline_tag": "text-generation",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "source": "Hugging Face"
-    },
-    {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 2874,
-      "downloads": 30993,
+      "likes": 2967,
+      "downloads": 33180,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "source": "Hugging Face"
     },
     {
-      "id": "CohereLabs/cohere-transcribe-2.0",
-      "author": "Cohere",
-      "likes": 534,
-      "downloads": 3334,
-      "pipeline_tag": "automatic-speech-recognition",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "id": "Amazon-FMR/Ergo",
+      "author": "Amazon-FMR",
+      "likes": 2863,
+      "downloads": 35188,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "source": "Hugging Face"
+    },
+    {
+      "id": "openbmb/MiniCPM5-15B-A2.5B",
+      "author": "OpenBMB",
+      "likes": 1156,
+      "downloads": 28078,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
-      "summary": "Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to expli...",
-      "upvotes": 1,
-      "arxiv_id": "2612.11792",
-      "url": "https://huggingface.co/papers/2612.11792",
-      "githubRepo": "https://github.com/jinsong8/RVGR"
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "summary": "QScientist automatically discovers deployment-specific quantization schemes and co-designs GPU kernels, outperforming state-of-the-art methods across diverse GPU-model pairs.",
+      "upvotes": 3,
+      "arxiv_id": "2612.12957",
+      "url": "https://huggingface.co/papers/2612.12957",
+      "githubRepo": null
     },
     {
-      "title": "What Memory Do World Models Need?",
-      "summary": "AptMem adaptively assigns each attention head long-range summaries, detailed exemplars, or both to reduce memory and latency while maintaining video quality in interactive video world models.",
-      "upvotes": 5,
-      "arxiv_id": "2612.13504",
-      "url": "https://huggingface.co/papers/2612.13504",
-      "githubRepo": "https://github.com/Aswhalefall/AptMem"
-    },
-    {
-      "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
-      "summary": "LLMs are highly capable, yet they may still be imperfect with respect to a variety of success criteria, such as safety, contextual faithfulness, or reasoning. G...",
-      "upvotes": 1,
-      "arxiv_id": "2612.11172",
-      "url": "https://huggingface.co/papers/2612.11172",
-      "githubRepo": "https://github.com/HenDav/qfd"
-    },
-    {
-      "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
-      "summary": "Video Hybrid Attention and Discrete Layer Selection adapt pretrained autoregressive video generators by jointly updating multi-frame memory and selecting replacement layers under a budget, preserving quality while improving speed and memory.",
-      "upvotes": 2,
-      "arxiv_id": "2612.13428",
-      "url": "https://huggingface.co/papers/2612.13428",
-      "githubRepo": "https://github.com/2en1th2/video-hybrid-attention"
-    },
-    {
-      "title": "AmodalMate: Amodal 3D Completion for Assembly via Mating-Guided Interface Repair",
-      "summary": "An agentic framework uses a given mating part to repair hidden interfaces in amodal 3D completion, improving reconstruction and assembly fit for partially occluded mechanical parts.",
+      "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
+      "summary": "Visual-inertial odometry requires the camera intrinsics and the extrinsics to an inertial measurement unit (IMU), which are often unknown or outdated. Learned o...",
       "upvotes": 0,
-      "arxiv_id": "2612.10420",
-      "url": "https://huggingface.co/papers/2612.10420",
-      "githubRepo": "https://github.com/huanngzhe/AmodalMate"
+      "arxiv_id": "2612.12068",
+      "url": "https://huggingface.co/papers/2612.12068",
+      "githubRepo": "https://github.com/rvp-group/one-vio"
+    },
+    {
+      "title": "A Simple World Action Model",
+      "summary": "A simple feature-to-action regression method regresses action chunks directly from frozen pretrained visual features with an L1 loss, achieving competitive robot manipulation success and low latency without future imagination or iterative denoising.",
+      "upvotes": 11,
+      "arxiv_id": "2612.07966",
+      "url": "https://huggingface.co/papers/2612.07966",
+      "githubRepo": "https://github.com/adobe-research/ASimpleWAM"
+    },
+    {
+      "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+      "summary": "Task vector reuse transfers post-training capabilities across pre-training checkpoints at lower cost than separate supervised fine-tuning, and PCA-guided correction or continued SFT can improve accuracy and ranking consistency.",
+      "upvotes": 10,
+      "arxiv_id": "2612.11879",
+      "url": "https://huggingface.co/papers/2612.11879",
+      "githubRepo": null
+    },
+    {
+      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "summary": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface e...",
+      "upvotes": 10,
+      "arxiv_id": "2612.11416",
+      "url": "https://huggingface.co/papers/2612.11416",
+      "githubRepo": "https://github.com/om-ai-lab/VLX-Decide"
     }
   ],
   "sources": [
