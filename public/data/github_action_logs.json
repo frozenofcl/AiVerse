@@ -1,5 +1,48 @@
 [
   {
+    "id": "action_1796897395017_q5agn",
+    "created_at": "2026-12-10T10:09:55.017Z",
+    "timestamp": "2026-12-10T10:09:55.017Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 3 new asset(s) queued",
+    "details": "Ingested 3 asset(s): Muse Glimmer, MoonshotAI: Kimi K3.1 Pro, theta-embeddings. Checked health for 25 links (2 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 35747ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 3,
+      "newlyIngested": [
+        {
+          "name": "Muse Glimmer",
+          "type": "Model",
+          "org": "Meta AI"
+        },
+        {
+          "name": "MoonshotAI: Kimi K3.1 Pro",
+          "type": "Model",
+          "org": "Moonshot AI"
+        },
+        {
+          "name": "theta-embeddings",
+          "type": "Dataset",
+          "org": "weightspacelabs"
+        }
+      ],
+      "brokenLinks": 2,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 35747,
+      "runId": "48521982987",
+      "runNumber": "184",
+      "sha": "a9137b4",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1796853473974_zh4kv",
     "created_at": "2026-12-09T21:57:53.974Z",
     "timestamp": "2026-12-09T21:57:53.974Z",

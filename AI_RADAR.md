@@ -1,53 +1,46 @@
-# ⚡ AiVerse AI Radar (2026-12-09)
+# ⚡ AiVerse AI Radar (2026-12-10)
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Wed, 09 Dec 2026 21:57:53 GMT`*
+*Last Synchronized: `Thu, 10 Dec 2026 10:09:55 GMT`*
 
 ---
 
-## 📥 Newly Queued Assets for Review (4)
+## 📥 Newly Queued Assets for Review (3)
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Astra for Law 6.2** (`Model` • *OpenAI*)
-> Frontier Research model by OpenAI benchmarked on Artificial Analysis and a verified 1000k Context window.
+### **Muse Glimmer** (`Model` • *Meta AI*)
+> Frontier Research model by Meta AI benchmarked on Artificial Analysis with an Intelligence Index of 6.3 and a verified 131k Context window.
 
-- 🏷️ **Domain & License**: `Research` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1000k Context, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/astra-for-law-6-2](https://artificialanalysis.ai/models/astra-for-law-6-2)
+- 🏷️ **Domain & License**: `Research` • `Open Weights` (2026)
+- ⚡ **Metrics**: `Context Window: 131k Context, Intelligence Index: 6.3, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/muse-glimmer](https://artificialanalysis.ai/models/muse-glimmer)
 
-### **Claude Mythos 5.1** (`Model` • *Anthropic*)
-> Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity.
+### **MoonshotAI: Kimi K3.1 Pro** (`Model` • *Moonshot AI*)
+> Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window.
 
-- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1000k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/anthropic/claude-mythos-5.1](https://openrouter.ai/anthropic/claude-mythos-5.1)
+- 🏷️ **Domain & License**: `AI Coding` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/moonshotai/kimi-k3.1-pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro)
 
-### **Qwen4-35B-A3B-Basalt** (`Model` • *jesdga*)
-> Open-weights NLP model developed by jesdga (35B params).
+### **theta-embeddings** (`Dataset` • *weightspacelabs*)
+> Blog · Code · Quickstart Theta embeddings of the 50k population One table per Theta backbone with the embedding of 50,000 models, each as the 128-d latent, with the coarse categories used to colour the maps. folder backbone rows theta-200M/population.parquet Theta-200M 50,000 theta-1B/population.parquet Theta-1B 50,000 theta-3B/population.parquet Theta-3B 50,000 column type meaning model_idx int row id, the same model in every table latent 128 ×… See the full description on the dataset page:.
 
-- 🏷️ **Domain & License**: `NLP` • `Apache-2.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 476, Downloads: 2,638,902`
-- 🔗 **Resource Link**: [https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt](https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt)
-
-### **air-ds-2026-001-artex-mizan-chain** (`Dataset` • *r3nzsec*)
-> AIR-DS-2026-001: ARTEX vs Mizan Chain Evidence from one night in which an autonomous AI agent, ARTEX, attacked Mizan Chain, a fictional fintech built in Azure for the purpose. The agent started from the internet with one prompt and no credentials, and ended as Global Administrator of the company's tenant. This dataset is for defenders, students and researchers who want to work an AI-driven intrusion as a real case: hunt through the logs, practise forensics on the memory, disks… See the full description on the dataset page:.
-
-- 🏷️ **Domain & License**: `NLP` • `CC-BY-NC-4.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 230, Downloads: 1,566`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain)
+- 🏷️ **Domain & License**: `NLP` • `MIT` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 157, Downloads: 262`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/weightspacelabs/theta-embeddings](https://huggingface.co/datasets/weightspacelabs/theta-embeddings)
 
 ---
 
 ## 🌟 Featured AI Tool of the Day
-### **Cursor** (`AI` • *Cursor (Anysphere)*)
-> An AI-first code editor forked from VS Code, deeply integrating LLMs for inline code generation, multi-file edits, and natural language codebase chat.
+### **DALL-E 3** (`Model` • *OpenAI*)
+> OpenAI's third-generation text-to-image model with dramatically improved prompt adherence, integrated directly into ChatGPT.
 
-- 🏛️ **Architecture**: IDE Application (VS Code fork integrating GPT-4, Claude, and custom models)
-- ⚡ **Benchmarks**: `N/A`
-- 🏷️ **Domain & License**: `AI Coding` • `Proprietary` (Released: 2023)
-- 🔗 **Resource Link**: [https://cursor.com](https://cursor.com)
+- 🏛️ **Architecture**: Diffusion model with improved text conditioning via a recaptioning technique.
+- ⚡ **Benchmarks**: `Human preference significantly higher than DALL-E 2, SD, and Midjourney v5`
+- 🏷️ **Domain & License**: `Image Generation` • `Proprietary` (Released: 2023)
+- 🔗 **Resource Link**: [https://openai.com/dall-e-3](https://openai.com/dall-e-3)
 
 ---
 ## 🔥 Multi-Platform AI Model Radar
@@ -61,10 +54,10 @@
 | **Nano Banana 3** | `OpenRouter` | Google DeepMind (Cloud Model API) | ❤️ 120 · 📥 131,072 | [View](https://openrouter.ai/google/gemini-nano-banana-3) |
 | **Qwen4 35B A3B** | `OpenRouter` | Alibaba (Qwen) (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/qwen/qwen4-35b-a3b) |
 | **Qwen4 35B A3B (TEE)** | `OpenRouter` | Alibaba (Qwen) (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/qwen/qwen4-35b-a3b:tee) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 7,466 · 📥 185,717 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 2,967 · 📥 33,180 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
-| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 2,863 · 📥 35,188 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
-| **openbmb/MiniCPM5-15B-A2.5B** | `Hugging Face` | OpenBMB (text-generation) | ❤️ 1,156 · 📥 28,078 | [View](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 7,675 · 📥 185,717 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 3,018 · 📥 33,180 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
+| **Amazon-FMR/Ergo** | `Hugging Face` | Amazon-FMR (text-generation) | ❤️ 2,908 · 📥 35,188 | [View](https://huggingface.co/Amazon-FMR/Ergo) |
+| **openbmb/MiniCPM5-15B-A2.5B** | `Hugging Face` | OpenBMB (text-generation) | ❤️ 1,193 · 📥 28,078 | [View](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) |
 
 
 ---
@@ -74,11 +67,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving** | 👍 3 | QScientist automatically discovers deployment-specific quantization schemes and co-designs GPU kernels, outperforming state-of-the-art methods across diverse GPU-model pairs. | [Read](https://huggingface.co/papers/2612.12957) |
-| **One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens** | 👍 0 | Visual-inertial odometry requires the camera intrinsics and the extrinsics to an inertial measurement unit (IMU), which are often unknown or outdated. Learned o... | [Read](https://huggingface.co/papers/2612.12068) |
-| **A Simple World Action Model** | 👍 11 | A simple feature-to-action regression method regresses action chunks directly from frozen pretrained visual features with an L1 loss, achieving competitive robot manipulation success and low latency without future imagination or iterative denoising. | [Read](https://huggingface.co/papers/2612.07966) |
-| **Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation** | 👍 10 | Task vector reuse transfers post-training capabilities across pre-training checkpoints at lower cost than separate supervised fine-tuning, and PCA-guided correction or continued SFT can improve accuracy and ranking consistency. | [Read](https://huggingface.co/papers/2612.11879) |
-| **VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments** | 👍 10 | Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface e... | [Read](https://huggingface.co/papers/2612.11416) |
+| **Code2LiveDeck: Agentic Generation of Dynamic Presentations** | 👍 4 | Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-... | [Read](https://huggingface.co/papers/2612.11425) |
+| **MiniMax Code: Harness Engineering for Agent Efficiency** | 👍 2 | Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks sh... | [Read](https://huggingface.co/papers/2612.13801) |
+| **MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving** | 👍 1 | Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasonin... | [Read](https://huggingface.co/papers/2612.09588) |
+| **The Erasure Index: Your Model Still Remembers What It Unlearned** | 👍 7 | The Erasure Index distinguishes truly removed facts from merely hidden ones by measuring how quickly models relearn forgotten facts relative to learning invented facts, revealing that most apparent unlearning is hiding rather than removal. | [Read](https://huggingface.co/papers/2612.05870) |
+| **A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning** | 👍 1 | A reinforcement-learning prompt rewriter enables text-to-image models to generate anti-aesthetic images without negative prompts, improving anti-aesthetic strength and generalizing across styles and generators. | [Read](https://huggingface.co/papers/2612.14375) |
 
 
 ---
@@ -91,7 +84,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `20/25` healthy verified (`5` flagged / timed out)
+- **Sample Link Health Check**: `23/25` healthy verified (`2` flagged / timed out)
 - **Dependency Security**: `43` advisories flagged across `578` dependencies (`2` critical, `27` high)
 
 ---

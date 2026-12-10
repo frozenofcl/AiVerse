@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T21:56:57.330Z",
+  "timestamp": "2026-12-10T10:09:20.876Z",
   "totalEntries": 569,
   "popularEntries": 300,
   "totalUsers": 10,
@@ -85,27 +85,27 @@
     "Sustainable Use License": 1
   },
   "toolOfTheDay": {
-    "name": "Cursor",
-    "org": "Cursor (Anysphere)",
-    "type": "AI",
-    "task": "AI Coding",
+    "name": "DALL-E 3",
+    "org": "OpenAI",
+    "type": "Model",
+    "task": "Image Generation",
     "license": "Proprietary",
     "year": 2023,
     "size": "N/A",
-    "summary": "An AI-first code editor forked from VS Code, deeply integrating LLMs for inline code generation, multi-file edits, and natural language codebase chat.",
-    "architecture": "IDE Application (VS Code fork integrating GPT-4, Claude, and custom models)",
-    "usage": "Download and install from cursor.com; works as a drop-in VS Code replacement.",
-    "benchmarks": "N/A",
-    "limitations": "Paid subscription for full AI features; privacy concerns around sending code to external APIs.",
-    "url": "https://cursor.com",
+    "summary": "OpenAI's third-generation text-to-image model with dramatically improved prompt adherence, integrated directly into ChatGPT.",
+    "architecture": "Diffusion model with improved text conditioning via a recaptioning technique.",
+    "usage": "from openai import OpenAI\r\nclient = OpenAI()\r\nresponse = client.images.generate(\r\n  model=\"dall-e-3\",\r\n  prompt=\"A cozy cabin in a snowy forest at night, cinematic lighting\",\r\n  size=\"1024x1024\",\r\n  quality=\"hd\"\r\n)",
+    "benchmarks": "Human preference significantly higher than DALL-E 2, SD, and Midjourney v5",
+    "limitations": "Proprietary, no local inference, usage policy restrictions.",
+    "url": "https://openai.com/dall-e-3",
     "citations": [
       {
-        "url": "https://cursor.com",
-        "text": "Cursor"
+        "url": "https://openai.com/research/dall-e-3",
+        "text": "DALL-E 3 Technical Report"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "An AI-first code editor forked from VS Code, deeply integrating LLMs for inline code generation, multi-file edits, and natural language codebase chat."
+    "description": "OpenAI's third-generation text-to-image model with dramatically improved prompt adherence, integrated directly into ChatGPT."
   }
 }

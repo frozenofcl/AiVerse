@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T21:56:57.340Z",
+  "timestamp": "2026-12-10T10:09:20.882Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 7466,
+      "likes": 7675,
       "downloads": 185717,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -67,7 +67,7 @@
     {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 2967,
+      "likes": 3018,
       "downloads": 33180,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
@@ -76,7 +76,7 @@
     {
       "id": "Amazon-FMR/Ergo",
       "author": "Amazon-FMR",
-      "likes": 2863,
+      "likes": 2908,
       "downloads": 35188,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
@@ -85,7 +85,7 @@
     {
       "id": "openbmb/MiniCPM5-15B-A2.5B",
       "author": "OpenBMB",
-      "likes": 1156,
+      "likes": 1193,
       "downloads": 28078,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
-      "summary": "QScientist automatically discovers deployment-specific quantization schemes and co-designs GPU kernels, outperforming state-of-the-art methods across diverse GPU-model pairs.",
-      "upvotes": 3,
-      "arxiv_id": "2612.12957",
-      "url": "https://huggingface.co/papers/2612.12957",
+      "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+      "summary": "Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-...",
+      "upvotes": 4,
+      "arxiv_id": "2612.11425",
+      "url": "https://huggingface.co/papers/2612.11425",
+      "githubRepo": "https://github.com/Ruize-Ma/Code2LiveDeck"
+    },
+    {
+      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "summary": "Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks sh...",
+      "upvotes": 2,
+      "arxiv_id": "2612.13801",
+      "url": "https://huggingface.co/papers/2612.13801",
       "githubRepo": null
     },
     {
-      "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
-      "summary": "Visual-inertial odometry requires the camera intrinsics and the extrinsics to an inertial measurement unit (IMU), which are often unknown or outdated. Learned o...",
-      "upvotes": 0,
-      "arxiv_id": "2612.12068",
-      "url": "https://huggingface.co/papers/2612.12068",
-      "githubRepo": "https://github.com/rvp-group/one-vio"
-    },
-    {
-      "title": "A Simple World Action Model",
-      "summary": "A simple feature-to-action regression method regresses action chunks directly from frozen pretrained visual features with an L1 loss, achieving competitive robot manipulation success and low latency without future imagination or iterative denoising.",
-      "upvotes": 11,
-      "arxiv_id": "2612.07966",
-      "url": "https://huggingface.co/papers/2612.07966",
-      "githubRepo": "https://github.com/adobe-research/ASimpleWAM"
-    },
-    {
-      "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
-      "summary": "Task vector reuse transfers post-training capabilities across pre-training checkpoints at lower cost than separate supervised fine-tuning, and PCA-guided correction or continued SFT can improve accuracy and ranking consistency.",
-      "upvotes": 10,
-      "arxiv_id": "2612.11879",
-      "url": "https://huggingface.co/papers/2612.11879",
+      "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+      "summary": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasonin...",
+      "upvotes": 1,
+      "arxiv_id": "2612.09588",
+      "url": "https://huggingface.co/papers/2612.09588",
       "githubRepo": null
     },
     {
-      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
-      "summary": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface e...",
-      "upvotes": 10,
-      "arxiv_id": "2612.11416",
-      "url": "https://huggingface.co/papers/2612.11416",
-      "githubRepo": "https://github.com/om-ai-lab/VLX-Decide"
+      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "summary": "The Erasure Index distinguishes truly removed facts from merely hidden ones by measuring how quickly models relearn forgotten facts relative to learning invented facts, revealing that most apparent unlearning is hiding rather than removal.",
+      "upvotes": 7,
+      "arxiv_id": "2612.05870",
+      "url": "https://huggingface.co/papers/2612.05870",
+      "githubRepo": null
+    },
+    {
+      "title": "A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",
+      "summary": "A reinforcement-learning prompt rewriter enables text-to-image models to generate anti-aesthetic images without negative prompts, improving anti-aesthetic strength and generalizing across styles and generators.",
+      "upvotes": 1,
+      "arxiv_id": "2612.14375",
+      "url": "https://huggingface.co/papers/2612.14375",
+      "githubRepo": null
     }
   ],
   "sources": [
