@@ -1,5 +1,53 @@
 [
   {
+    "id": "action_1796965651582_sgtcw",
+    "created_at": "2026-12-11T05:07:31.582Z",
+    "timestamp": "2026-12-11T05:07:31.582Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 4 new asset(s) queued",
+    "details": "Ingested 4 asset(s): MAI Code 2, MiniMax: MiniMax M3.1 Flash, Ideogram-4.6-dev, EmiliaDuplex. Checked health for 25 links (1 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 34134ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 4,
+      "newlyIngested": [
+        {
+          "name": "MAI Code 2",
+          "type": "Model",
+          "org": "Microsoft"
+        },
+        {
+          "name": "MiniMax: MiniMax M3.1 Flash",
+          "type": "Model",
+          "org": "MiniMax"
+        },
+        {
+          "name": "Ideogram-4.6-dev",
+          "type": "Model",
+          "org": "ideogram-ai"
+        },
+        {
+          "name": "EmiliaDuplex",
+          "type": "Dataset",
+          "org": "AmphionLive"
+        }
+      ],
+      "brokenLinks": 1,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 34134,
+      "runId": "48718207703",
+      "runNumber": "185",
+      "sha": "c6030a3",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1796929253389_8ok1f",
     "created_at": "2026-12-10T19:00:53.389Z",
     "timestamp": "2026-12-10T19:00:53.389Z",

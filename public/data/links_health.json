@@ -1,17 +1,12 @@
 {
-  "timestamp": "2026-12-10T10:09:21.137Z",
+  "timestamp": "2026-12-11T05:06:59.205Z",
   "checked": 25,
-  "healthy": 23,
-  "broken": 2,
+  "healthy": 24,
+  "broken": 1,
   "issues": [
     {
-      "name": "Pi",
-      "url": "https://pi.ai",
-      "status": 403
-    },
-    {
-      "name": "Poe",
-      "url": "https://poe.com",
+      "name": "DeepSeek Chat",
+      "url": "https://chat.deepseek.com",
       "status": 403
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T10:09:20.882Z",
+  "timestamp": "2026-12-11T05:06:58.974Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,8 +58,8 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 7675,
-      "downloads": 185717,
+      "likes": 8100,
+      "downloads": 214555,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
@@ -67,70 +67,70 @@
     {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 3018,
-      "downloads": 33180,
+      "likes": 3099,
+      "downloads": 35075,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "source": "Hugging Face"
     },
     {
-      "id": "Amazon-FMR/Ergo",
-      "author": "Amazon-FMR",
-      "likes": 2908,
-      "downloads": 35188,
-      "pipeline_tag": "text-generation",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "id": "CohereLabs/cohere-transcribe-2.0",
+      "author": "Cohere",
+      "likes": 793,
+      "downloads": 15019,
+      "pipeline_tag": "automatic-speech-recognition",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "source": "Hugging Face"
     },
     {
-      "id": "openbmb/MiniCPM5-15B-A2.5B",
-      "author": "OpenBMB",
-      "likes": 1193,
-      "downloads": 28078,
-      "pipeline_tag": "text-generation",
-      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "author": "ideogram-ai",
+      "likes": 679,
+      "downloads": 1481,
+      "pipeline_tag": "image-to-image",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
-      "summary": "Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-...",
+      "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+      "summary": "A framework generates egocentric video from a single monocular exocentric recording by combining scene geometry, human motion, and camera cues to guide a pretrained video generator, improving fidelity and quality on benchmarks.",
+      "upvotes": 0,
+      "arxiv_id": "2612.16424",
+      "url": "https://huggingface.co/papers/2612.16424",
+      "githubRepo": "https://github.com/ShihMengLi/casual_exo2ego"
+    },
+    {
+      "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+      "summary": "CAFE reduces token consumption in automated sparse autoencoder feature explanation by terminating unproductive refinement and using output-side evidence while maintaining competitive explanation quality.",
+      "upvotes": 1,
+      "arxiv_id": "2612.17119",
+      "url": "https://huggingface.co/papers/2612.17119",
+      "githubRepo": "https://github.com/jiujiubuhejiu/CAFE"
+    },
+    {
+      "title": "Can Coding Agents Build Search Engines?",
+      "summary": "A benchmark of 47 realistic tasks evaluates coding agents on building and optimizing search engines, revealing limitations in task adaptation, quality-latency trade-offs, validation feedback use, and generalization to unseen queries.",
       "upvotes": 4,
-      "arxiv_id": "2612.11425",
-      "url": "https://huggingface.co/papers/2612.11425",
-      "githubRepo": "https://github.com/Ruize-Ma/Code2LiveDeck"
+      "arxiv_id": "2612.16984",
+      "url": "https://huggingface.co/papers/2612.16984",
+      "githubRepo": "https://github.com/VectorSpaceLab/Search-Engine-Bench"
     },
     {
-      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
-      "summary": "Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks sh...",
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "summary": "JoyAI-Retail-VL is a family of retail-focused multimodal language models in 27B dense, 35B-A3B mixture-of-experts, and 4B dense sizes that combines e-commerce domain data, progressive training, and efficient infrastructure to deliver strong general and retail performance under latency and cost constraints.",
       "upvotes": 2,
-      "arxiv_id": "2612.13801",
-      "url": "https://huggingface.co/papers/2612.13801",
+      "arxiv_id": "2612.16321",
+      "url": "https://huggingface.co/papers/2612.16321",
       "githubRepo": null
     },
     {
-      "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
-      "summary": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasonin...",
+      "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+      "summary": "Visual supervision gradients in gated language models are governed by gate type and block location, with sigmoid gates preventing the extreme amplification seen in SiLU or linear gates when visual inputs shrink.",
       "upvotes": 1,
-      "arxiv_id": "2612.09588",
-      "url": "https://huggingface.co/papers/2612.09588",
-      "githubRepo": null
-    },
-    {
-      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
-      "summary": "The Erasure Index distinguishes truly removed facts from merely hidden ones by measuring how quickly models relearn forgotten facts relative to learning invented facts, revealing that most apparent unlearning is hiding rather than removal.",
-      "upvotes": 7,
-      "arxiv_id": "2612.05870",
-      "url": "https://huggingface.co/papers/2612.05870",
-      "githubRepo": null
-    },
-    {
-      "title": "A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",
-      "summary": "A reinforcement-learning prompt rewriter enables text-to-image models to generate anti-aesthetic images without negative prompts, improving anti-aesthetic strength and generalizing across styles and generators.",
-      "upvotes": 1,
-      "arxiv_id": "2612.14375",
-      "url": "https://huggingface.co/papers/2612.14375",
+      "arxiv_id": "2612.15170",
+      "url": "https://huggingface.co/papers/2612.15170",
       "githubRepo": null
     }
   ],

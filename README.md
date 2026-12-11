@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-10)
+### ⚡ AiVerse AI Radar (2026-12-11)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Muse Glimmer** (`Model`), **MoonshotAI: Kimi K3.1 Pro** (`Model`), **theta-embeddings** (`Dataset`) |
-| 🌟 **Tool of the Day** | **DALL-E 3** (OpenAI) — [Explore](https://openai.com/dall-e-3) |
+| 📥 **Queued for Review** | **MAI Code 2** (`Model`), **MiniMax: MiniMax M3.1 Flash** (`Model`), **Ideogram-4.6-dev** (`Model`), **EmiliaDuplex** (`Dataset`) |
+| 🌟 **Tool of the Day** | **DCLM-Baseline** (DataComp-LM Consortium) — [Explore](https://datacomp.ai/dclm) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Code2LiveDeck: Agentic Generation of Dynamic Prese...](https://huggingface.co/papers/2612.11425) |
-| 🛡️ **Catalog Links Checked** | **23/25** operational |
-| 🕒 **Last Synchronized** | `Thu, 10 Dec 2026 10:09:55 GMT` |
+| 📜 **Top Daily Paper** | [Casual Exo2Ego: From Third-Person Recordings to Fi...](https://huggingface.co/papers/2612.16424) |
+| 🛡️ **Catalog Links Checked** | **24/25** operational |
+| 🕒 **Last Synchronized** | `Fri, 11 Dec 2026 05:07:31 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

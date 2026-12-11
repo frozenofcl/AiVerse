@@ -1,27 +1,31 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "tool": {
-    "name": "DALL-E 3",
-    "org": "OpenAI",
-    "type": "Model",
-    "task": "Image Generation",
-    "license": "Proprietary",
-    "year": 2023,
-    "size": "N/A",
-    "summary": "OpenAI's third-generation text-to-image model with dramatically improved prompt adherence, integrated directly into ChatGPT.",
-    "architecture": "Diffusion model with improved text conditioning via a recaptioning technique.",
-    "usage": "from openai import OpenAI\r\nclient = OpenAI()\r\nresponse = client.images.generate(\r\n  model=\"dall-e-3\",\r\n  prompt=\"A cozy cabin in a snowy forest at night, cinematic lighting\",\r\n  size=\"1024x1024\",\r\n  quality=\"hd\"\r\n)",
-    "benchmarks": "Human preference significantly higher than DALL-E 2, SD, and Midjourney v5",
-    "limitations": "Proprietary, no local inference, usage policy restrictions.",
-    "url": "https://openai.com/dall-e-3",
+    "name": "DCLM-Baseline",
+    "org": "DataComp-LM Consortium",
+    "type": "Dataset",
+    "task": "NLP",
+    "license": "ODC-By 1.0",
+    "year": 2024,
+    "size": "3.8 Trillion Tokens · 240B Web Documents",
+    "summary": "3.8-trillion token open pretraining dataset produced by the DataComp for Language Models (DCLM) benchmark, demonstrating that systematic model-based data curation outperforms legacy web datasets like RefinedWeb.",
+    "architecture": "Common Crawl raw web extraction filtered through resampled fastText quality classifiers and page-level deduplication pipelines.",
+    "usage": "from datasets import load_dataset\r\nds = load_dataset(\"apple/DCLM-baseline\", streaming=True)\r\nsample = next(iter(ds[\"train\"]))\r\nprint(sample[\"text\"][:200])",
+    "benchmarks": "Models trained on DCLM-Baseline achieve 64.2% 5-shot MMLU at the 7B scale, setting state-of-the-art open pretraining data efficiency standards.",
+    "limitations": "Very large download volume (multi-terabyte compressed); streaming mode or high-bandwidth cluster storage required for consumption.",
+    "url": "https://datacomp.ai/dclm",
     "citations": [
       {
-        "url": "https://openai.com/research/dall-e-3",
-        "text": "DALL-E 3 Technical Report"
+        "url": "https://datacomp.ai/dclm",
+        "text": "DataComp for Language Models Official Website"
+      },
+      {
+        "url": "https://huggingface.co/datasets/apple/DCLM-baseline",
+        "text": "DCLM-Baseline on Hugging Face Datasets"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "OpenAI's third-generation text-to-image model with dramatically improved prompt adherence, integrated directly into ChatGPT."
+    "description": "3.8-trillion token open pretraining dataset produced by the DataComp for Language Models (DCLM) benchmark, demonstrating that systematic model-based data curation outperforms legacy web datasets like RefinedWeb."
   }
 }
