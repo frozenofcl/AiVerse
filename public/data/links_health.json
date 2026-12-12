@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-11T05:06:59.205Z",
+  "timestamp": "2026-12-12T00:04:40.568Z",
   "checked": 25,
   "healthy": 24,
   "broken": 1,
   "issues": [
     {
-      "name": "DeepSeek Chat",
-      "url": "https://chat.deepseek.com",
-      "status": 403
+      "name": "GPT-3.5 Turbo",
+      "url": "https://platform.openai.com/docs/models/gpt-3-5-turbo",
+      "status": 404
     }
   ]
 }

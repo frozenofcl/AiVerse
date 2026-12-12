@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-12",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
+        "name": "GPT-6.3 Astra",
+        "type": "Model",
+        "summary": "Frontier Research model by OpenAI benchmarked on Artificial Analysis with an Intelligence Index of 43.2 and a verified 1000k Context window.",
+        "task": "Research",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "OpenAI",
+        "size": "1000k Context · Proprietary Model",
+        "architecture": "Proprietary frontier neural architecture developed by OpenAI, featuring native 1000k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/gpt-6-3-astra",
+        "benchmarks": "Context Window: 1000k Context, Intelligence Index: 43.2, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+        "citations": [
+          {
+            "text": "GPT-6.3 Astra on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
+          },
+          {
+            "text": "GPT-6.3 Astra Inference Providers",
+            "url": "https://artificialanalysis.ai/models/gpt-6-3-astra/providers"
+          }
+        ],
+        "description": "Frontier Research model by OpenAI benchmarked on Artificial Analysis with an Intelligence Index of 43.2 and a verified 1000k Context window."
+      },
+      {
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+        "type": "Model",
+        "summary": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the deepseek-flash API model name.",
+        "task": "NLP",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "DeepSeek AI",
+        "size": "1049k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"deepseek/deepseek-v4.1-flash-1017\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        "citations": [
+          {
+            "text": "DeepSeek: DeepSeek V4.1 Flash 1017 on OpenRouter",
+            "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
+          }
+        ],
+        "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the deepseek-flash API model name."
+      },
+      {
+        "name": "Nanbeige4.3-3B",
+        "type": "Model",
+        "summary": "Open-weights NLP model developed by Nanbeige (3B params).",
+        "task": "NLP",
+        "license": "Apache-2.0",
+        "year": 2026,
+        "org": "Nanbeige",
+        "size": "3B params",
+        "architecture": "Nanbeige text generation architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"Nanbeige/Nanbeige4.3-3B\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"Nanbeige/Nanbeige4.3-3B\")",
+        "benchmarks": "Hugging Face Likes: 1,000, Downloads: 5,992",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "citations": [
+          {
+            "text": "Nanbeige/Nanbeige4.3-3B on Hugging Face",
+            "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+          }
+        ],
+        "description": "Open-weights NLP model developed by Nanbeige (3B params)."
+      },
+      {
+        "name": "DCLM-X",
+        "type": "Dataset",
+        "summary": "DCLM-X English web text filtered from DCLM baseline, exact-deduplicated. 41.3M documents, about 67.7B tokens. Results Proxy runs: a 5M-parameter model trained on 1.5B tokens, with this set as the 73% language share (the rest is a fixed 25% maths and 2% code mix). Each row is the mean of 2 seeds. II is an intelligence index built from HellaSwag, ARC, PIQA and arithmetic (higher is better). Benchmark columns are final accuracies (%). Dataset Final II… See the full description on the dataset page:.",
+        "task": "NLP",
+        "license": "Open Data",
+        "year": 2026,
+        "org": "AxiomicLabs",
+        "size": "10M<n<100M",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"AxiomicLabs/DCLM-X\")",
+        "benchmarks": "Hugging Face Likes: 121, Downloads: 1,245",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/AxiomicLabs/DCLM-X",
+        "citations": [
+          {
+            "text": "AxiomicLabs/DCLM-X on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/AxiomicLabs/DCLM-X"
+          }
+        ],
+        "description": "DCLM-X English web text filtered from DCLM baseline, exact-deduplicated. 41.3M documents, about 67.7B tokens. Results Proxy runs: a 5M-parameter model trained on 1.5B tokens, with this set as the 73% language share (the rest is a fixed 25% maths and 2% code mix). Each row is the mean of 2 seeds. II is an intelligence index built from HellaSwag, ARC, PIQA and arithmetic (higher is better). Benchmark columns are final accuracies (%). Dataset Final II… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "status": "queued_in_review_list",
     "assets": [
@@ -7511,37 +7621,6 @@
         "popular": false,
         "approved": true,
         "description": "Open-weights Video Generation model developed by Pika Labs.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-30",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "MiniCPM-OCR-1.0",
-        "org": "OpenBMB",
-        "type": "Model",
-        "task": "Multimodal",
-        "license": "Apache-2.0",
-        "year": 2026,
-        "size": "Open Weights",
-        "summary": "Open-weights Multimodal model developed by OpenBMB.",
-        "architecture": "openbmb image text to text architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"openbmb/MiniCPM-OCR-1.0\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"openbmb/MiniCPM-OCR-1.0\")",
-        "benchmarks": "Trending Score: 200, Likes: 363, Downloads: 2,413",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/openbmb/MiniCPM-OCR-1.0",
-        "citations": [
-          {
-            "url": "https://huggingface.co/openbmb/MiniCPM-OCR-1.0",
-            "text": "openbmb/MiniCPM-OCR-1.0 on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights Multimodal model developed by OpenBMB.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

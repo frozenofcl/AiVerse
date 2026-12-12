@@ -1,5 +1,53 @@
 [
   {
+    "id": "action_1797033924576_b4od8",
+    "created_at": "2026-12-12T00:05:24.576Z",
+    "timestamp": "2026-12-12T00:05:24.576Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 4 new asset(s) queued",
+    "details": "Ingested 4 asset(s): GPT-6.3 Astra, DeepSeek: DeepSeek V4.1 Flash 1017, Nanbeige4.3-3B, DCLM-X. Checked health for 25 links (1 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 45604ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 4,
+      "newlyIngested": [
+        {
+          "name": "GPT-6.3 Astra",
+          "type": "Model",
+          "org": "OpenAI"
+        },
+        {
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+          "type": "Model",
+          "org": "DeepSeek AI"
+        },
+        {
+          "name": "Nanbeige4.3-3B",
+          "type": "Model",
+          "org": "Nanbeige"
+        },
+        {
+          "name": "DCLM-X",
+          "type": "Dataset",
+          "org": "AxiomicLabs"
+        }
+      ],
+      "brokenLinks": 1,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 45604,
+      "runId": "48902974618",
+      "runNumber": "186",
+      "sha": "733465e",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1797020209052_m2rtw",
     "created_at": "2026-12-11T20:16:49.052Z",
     "timestamp": "2026-12-11T20:16:49.052Z",

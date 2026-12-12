@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-11)
+### ⚡ AiVerse AI Radar (2026-12-12)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **MAI Code 2** (`Model`), **MiniMax: MiniMax M3.1 Flash** (`Model`), **Ideogram-4.6-dev** (`Model`), **EmiliaDuplex** (`Dataset`) |
-| 🌟 **Tool of the Day** | **DCLM-Baseline** (DataComp-LM Consortium) — [Explore](https://datacomp.ai/dclm) |
+| 📥 **Queued for Review** | **GPT-6.3 Astra** (`Model`), **DeepSeek: DeepSeek V4.1 Flash 1017** (`Model`), **Nanbeige4.3-3B** (`Model`), **DCLM-X** (`Dataset`) |
+| 🌟 **Tool of the Day** | **DeepSeek Chat** (DeepSeek AI) — [Explore](https://chat.deepseek.com) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Casual Exo2Ego: From Third-Person Recordings to Fi...](https://huggingface.co/papers/2612.16424) |
+| 📜 **Top Daily Paper** | [OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any ...](https://huggingface.co/papers/2612.09231) |
 | 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Fri, 11 Dec 2026 05:07:31 GMT` |
+| 🕒 **Last Synchronized** | `Sat, 12 Dec 2026 00:05:24 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T05:06:58.974Z",
+  "timestamp": "2026-12-12T00:04:40.343Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -29,6 +29,15 @@
       "source": "Artificial Analysis"
     },
     {
+      "id": "GPT-6.3 Astra",
+      "author": "OpenAI",
+      "likes": 120,
+      "downloads": 1050000,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/openai/gpt-6.3-astra",
+      "source": "OpenRouter"
+    },
+    {
       "id": "Nano Banana 3",
       "author": "Google DeepMind",
       "likes": 120,
@@ -47,28 +56,28 @@
       "source": "OpenRouter"
     },
     {
-      "id": "Qwen4 35B A3B (TEE)",
-      "author": "Alibaba (Qwen)",
-      "likes": 120,
-      "downloads": 1048576,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
-      "source": "OpenRouter"
-    },
-    {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 8100,
-      "downloads": 214555,
+      "likes": 8540,
+      "downloads": 244580,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
     },
     {
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "author": "ideogram-ai",
+      "likes": 824,
+      "downloads": 3749,
+      "pipeline_tag": "image-to-image",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "source": "Hugging Face"
+    },
+    {
       "id": "baidu/Unlimited-SVG",
       "author": "Baidu",
-      "likes": 3099,
-      "downloads": 35075,
+      "likes": 3162,
+      "downloads": 36815,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "source": "Hugging Face"
@@ -76,61 +85,52 @@
     {
       "id": "CohereLabs/cohere-transcribe-2.0",
       "author": "Cohere",
-      "likes": 793,
-      "downloads": 15019,
+      "likes": 861,
+      "downloads": 18559,
       "pipeline_tag": "automatic-speech-recognition",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "source": "Hugging Face"
-    },
-    {
-      "id": "ideogram-ai/Ideogram-4.6-dev",
-      "author": "ideogram-ai",
-      "likes": 679,
-      "downloads": 1481,
-      "pipeline_tag": "image-to-image",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
-      "summary": "A framework generates egocentric video from a single monocular exocentric recording by combining scene geometry, human motion, and camera cues to guide a pretrained video generator, improving fidelity and quality on benchmarks.",
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move ...",
       "upvotes": 0,
-      "arxiv_id": "2612.16424",
-      "url": "https://huggingface.co/papers/2612.16424",
-      "githubRepo": "https://github.com/ShihMengLi/casual_exo2ego"
+      "arxiv_id": "2612.09231",
+      "url": "https://huggingface.co/papers/2612.09231",
+      "githubRepo": "https://github.com/EPFL-VILAB/omnidimm"
     },
     {
-      "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
-      "summary": "CAFE reduces token consumption in automated sparse autoencoder feature explanation by terminating unproductive refinement and using output-side evidence while maintaining competitive explanation quality.",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "summary": "EffiMem reduces the cost of long-horizon multimodal agents by jointly optimizing compressed visual memory fidelity and cache-aware execution while preserving task performance.",
       "upvotes": 1,
-      "arxiv_id": "2612.17119",
-      "url": "https://huggingface.co/papers/2612.17119",
-      "githubRepo": "https://github.com/jiujiubuhejiu/CAFE"
+      "arxiv_id": "2612.08451",
+      "url": "https://huggingface.co/papers/2612.08451",
+      "githubRepo": "https://github.com/HolaYan/EffiMem_Code"
     },
     {
-      "title": "Can Coding Agents Build Search Engines?",
-      "summary": "A benchmark of 47 realistic tasks evaluates coding agents on building and optimizing search engines, revealing limitations in task adaptation, quality-latency trade-offs, validation feedback use, and generalization to unseen queries.",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "summary": "Retention-Guided Self-Play improves language models' task performance and adherence to reasoning principles by generating and validating tasks while constraining updates with retained references.",
+      "upvotes": 1,
+      "arxiv_id": "2612.14114",
+      "url": "https://huggingface.co/papers/2612.14114",
+      "githubRepo": "https://github.com/yurunsheng1/RGSP"
+    },
+    {
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "summary": "Arrow of Time evaluation in video and world models is sensitive to asymmetric video codec artifacts, indicating that apparent temporal understanding can stem from codec shortcuts.",
       "upvotes": 4,
-      "arxiv_id": "2612.16984",
-      "url": "https://huggingface.co/papers/2612.16984",
-      "githubRepo": "https://github.com/VectorSpaceLab/Search-Engine-Bench"
+      "arxiv_id": "2612.17284",
+      "url": "https://huggingface.co/papers/2612.17284",
+      "githubRepo": "https://github.com/gmum/aot-cheat"
     },
     {
-      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
-      "summary": "JoyAI-Retail-VL is a family of retail-focused multimodal language models in 27B dense, 35B-A3B mixture-of-experts, and 4B dense sizes that combines e-commerce domain data, progressive training, and efficient infrastructure to deliver strong general and retail performance under latency and cost constraints.",
+      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "summary": "Causal Self Forcing trains few-step autoregressive video world models by having a Diffusion-Forcing teacher score on-policy student rollouts under noised history, improving long video generation over matched distillation baselines and larger models.",
       "upvotes": 2,
-      "arxiv_id": "2612.16321",
-      "url": "https://huggingface.co/papers/2612.16321",
-      "githubRepo": null
-    },
-    {
-      "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
-      "summary": "Visual supervision gradients in gated language models are governed by gate type and block location, with sigmoid gates preventing the extreme amplification seen in SiLU or linear gates when visual inputs shrink.",
-      "upvotes": 1,
-      "arxiv_id": "2612.15170",
-      "url": "https://huggingface.co/papers/2612.15170",
+      "arxiv_id": "2611.38678",
+      "url": "https://huggingface.co/papers/2611.38678",
       "githubRepo": null
     }
   ],

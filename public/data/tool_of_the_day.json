@@ -1,31 +1,27 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "tool": {
-    "name": "DCLM-Baseline",
-    "org": "DataComp-LM Consortium",
-    "type": "Dataset",
+    "name": "DeepSeek Chat",
+    "org": "DeepSeek AI",
+    "type": "AI",
     "task": "NLP",
-    "license": "ODC-By 1.0",
-    "year": 2024,
-    "size": "3.8 Trillion Tokens · 240B Web Documents",
-    "summary": "3.8-trillion token open pretraining dataset produced by the DataComp for Language Models (DCLM) benchmark, demonstrating that systematic model-based data curation outperforms legacy web datasets like RefinedWeb.",
-    "architecture": "Common Crawl raw web extraction filtered through resampled fastText quality classifiers and page-level deduplication pipelines.",
-    "usage": "from datasets import load_dataset\r\nds = load_dataset(\"apple/DCLM-baseline\", streaming=True)\r\nsample = next(iter(ds[\"train\"]))\r\nprint(sample[\"text\"][:200])",
-    "benchmarks": "Models trained on DCLM-Baseline achieve 64.2% 5-shot MMLU at the 7B scale, setting state-of-the-art open pretraining data efficiency standards.",
-    "limitations": "Very large download volume (multi-terabyte compressed); streaming mode or high-bandwidth cluster storage required for consumption.",
-    "url": "https://datacomp.ai/dclm",
+    "license": "Proprietary / DeepSeek License",
+    "year": 2023,
+    "size": "N/A",
+    "summary": "An intelligent AI assistant by DeepSeek, highly capable in coding, math, and logical reasoning, powered by efficient open-weight models.",
+    "architecture": "Web Application / Conversational Agent (Powered by DeepSeek-V2 / DeepSeek Coder)",
+    "usage": "Visit chat.deepseek.com to interact.",
+    "benchmarks": "N/A",
+    "limitations": "May struggle with some niche topics compared to ChatGPT or Claude.",
+    "url": "https://chat.deepseek.com",
     "citations": [
       {
-        "url": "https://datacomp.ai/dclm",
-        "text": "DataComp for Language Models Official Website"
-      },
-      {
-        "url": "https://huggingface.co/datasets/apple/DCLM-baseline",
-        "text": "DCLM-Baseline on Hugging Face Datasets"
+        "url": "https://chat.deepseek.com",
+        "text": "DeepSeek Chat"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "3.8-trillion token open pretraining dataset produced by the DataComp for Language Models (DCLM) benchmark, demonstrating that systematic model-based data curation outperforms legacy web datasets like RefinedWeb."
+    "description": "An intelligent AI assistant by DeepSeek, highly capable in coding, math, and logical reasoning, powered by efficient open-weight models."
   }
 }
