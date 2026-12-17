@@ -1,1 +1,1 @@
-Granite 4.0 H Small
+Llama 3.2 Instruct 11B (Vision)

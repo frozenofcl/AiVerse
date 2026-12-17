@@ -1,12 +1,22 @@
 {
-  "timestamp": "2026-12-17T11:24:16.725Z",
+  "timestamp": "2026-12-17T17:31:08.499Z",
   "checked": 25,
-  "healthy": 24,
-  "broken": 1,
+  "healthy": 22,
+  "broken": 3,
   "issues": [
     {
-      "name": "Google Antigravity",
-      "url": "https://deepmind.google/technologies/antigravity",
+      "name": "Phind",
+      "url": "https://www.phind.com",
+      "status": 403
+    },
+    {
+      "name": "Mistral Le Chat",
+      "url": "https://chat.mistral.ai",
+      "status": 403
+    },
+    {
+      "name": "ERNIE Bot",
+      "url": "https://yiyan.baidu.com",
       "status": 404
     }
   ]
