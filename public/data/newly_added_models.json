@@ -4,6 +4,66 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "Mistral 5 Nano",
+        "type": "Model",
+        "summary": "Frontier Research model by Mistral AI benchmarked on Artificial Analysis with an Intelligence Index of 35.6 and a verified 1000k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Mistral AI",
+        "size": "1000k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Mistral AI, featuring native 1000k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/mistral-5-0-nano",
+        "benchmarks": "Context Window: 1000k Context, Intelligence Index: 35.6, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/mistral-5-0-nano",
+        "citations": [
+          {
+            "text": "Mistral 5 Nano on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/mistral-5-0-nano"
+          },
+          {
+            "text": "Mistral 5 Nano Inference Providers",
+            "url": "https://artificialanalysis.ai/models/mistral-5-0-nano/providers"
+          }
+        ],
+        "description": "Frontier Research model by Mistral AI benchmarked on Artificial Analysis with an Intelligence Index of 35.6 and a verified 1000k Context window."
+      },
+      {
+        "name": "ScaleDown: Summarize",
+        "type": "Model",
+        "summary": "Summarize is an abstractive summarization model from ScaleDown.",
+        "task": "NLP",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "scaledown",
+        "size": "1000k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1000k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"scaledown/summarize\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1000k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/scaledown/summarize",
+        "citations": [
+          {
+            "text": "ScaleDown: Summarize on OpenRouter",
+            "url": "https://openrouter.ai/scaledown/summarize"
+          }
+        ],
+        "description": "Summarize is an abstractive summarization model from ScaleDown."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "Llama 3.2 Instruct 11B (Vision)",
         "type": "Model",
         "summary": "Frontier Multimodal model by Meta AI benchmarked on Artificial Analysis and a verified 128k Context window.",
@@ -8405,41 +8465,6 @@
         "popular": false,
         "approved": true,
         "description": "Open-weights Multimodal model developed by Microsoft.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-04",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "Kimi K3.1 Pro",
-        "org": "Moonshot AI",
-        "type": "Model",
-        "task": "NLP",
-        "license": "Open Weights",
-        "year": 2026,
-        "size": "1M Context · Proprietary Model",
-        "summary": "Moonshot AI's frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 46, Briefcase Elo of 1676, and a massive 1M context window.",
-        "architecture": "Proprietary frontier neural architecture developed by Moonshot AI, featuring native 1M token window support, optimized reasoning chains, and low-latency inference throughput (31 tok/s).",
-        "usage": "import requests\r\n\r\nresponse = requests.post(\r\n  \"https://api.moonshotai.com/v1/chat/completions\",\r\n  json={\"model\": \"kimi-k3-1-pro\", \"messages\": [{\"role\": \"user\", \"content\": \"Benchmark query\"}]}\r\n)",
-        "benchmarks": "Intelligence Index: 46, Briefcase Elo: 1676, Accuracy: 49%, Non-Hallucination: 63%, FrontierCode: 25%, AutomationBench: 73%, TerminalBench 4: 67%, HLE Diamond: 37%, Speed: 31 tok/s, Context Window: 1M",
-        "limitations": "Proprietary cloud API access via Moonshot AI developer platform; subject to API rate limits and token pricing ($2/M in, $10/M out).",
-        "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
-        "citations": [
-          {
-            "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
-            "text": "Kimi K3.1 Pro on Artificial Analysis Benchmark"
-          },
-          {
-            "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro/providers",
-            "text": "Kimi K3.1 Pro Inference Providers"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Moonshot AI's frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 46, Briefcase Elo of 1676, and a massive 1M context window.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

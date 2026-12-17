@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T17:31:08.341Z",
+  "timestamp": "2026-12-17T22:38:03.719Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 3494,
+      "likes": 3567,
       "downloads": 66827,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -67,7 +67,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 10332,
+      "likes": 10402,
       "downloads": 378565,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -76,62 +76,62 @@
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "author": "ACE-Music",
-      "likes": 1047,
+      "likes": 1075,
       "downloads": 9008,
       "pipeline_tag": "text-to-audio",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "source": "Hugging Face"
     },
     {
-      "id": "ideogram-ai/Ideogram-4.6-dev",
-      "author": "ideogram-ai",
-      "likes": 1331,
-      "downloads": 9175,
-      "pipeline_tag": "image-to-image",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "author": "Mistral AI",
+      "likes": 682,
+      "downloads": 0,
+      "pipeline_tag": "open-weights",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "Fast Weight External Memory",
-      "summary": "A method augments pretrained language models with an external neural memory via fast weight programming, enabling fixed-window models to recall evicted long-context information without test-time gradients and with constant-memory inference.",
-      "upvotes": 1,
-      "arxiv_id": "2612.27029",
-      "url": "https://huggingface.co/papers/2612.27029",
-      "githubRepo": "https://github.com/sdkyuanpanda/FWEM"
-    },
-    {
-      "title": "Online Context Distillation: Learning from a Single Forward Pass",
-      "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. ...",
-      "upvotes": 0,
-      "arxiv_id": "2612.26372",
-      "url": "https://huggingface.co/papers/2612.26372",
-      "githubRepo": "https://github.com/MidbrainAI/online-context-distillation"
-    },
-    {
-      "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
-      "summary": "LLM agents can perform federated search across website-specific search engines discovered via schema.org SearchAction markup, and a benchmark shows an LLM reranker substantially outperforms BM25 for selecting the right site.",
-      "upvotes": 0,
-      "arxiv_id": "2612.26861",
-      "url": "https://huggingface.co/papers/2612.26861",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "summary": "A rolling-verified workflow enables AI agents to improve continually from noisy interaction feedback by proposing changes and validating them on later tasks, achieving better held-out performance than baselines.",
+      "upvotes": 9,
+      "arxiv_id": "2612.25282",
+      "url": "https://huggingface.co/papers/2612.25282",
       "githubRepo": null
     },
     {
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
-      "upvotes": 12,
-      "arxiv_id": "2612.27220",
-      "url": "https://huggingface.co/papers/2612.27220",
-      "githubRepo": "https://github.com/facebookresearch/DeFormer"
+      "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
+      "summary": "A benchmark infrastructure and suite for computer architecture design tasks shows that current AI coding agents outperform published baselines but not improved baselines, while AI assistance makes rigorous benchmark construction feasible for small teams.",
+      "upvotes": 2,
+      "arxiv_id": "2612.21142",
+      "url": "https://huggingface.co/papers/2612.21142",
+      "githubRepo": "https://github.com/billwang485/ArchEval-Bench"
     },
     {
-      "title": "Implicit Neural Tokenizers",
-      "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model h...",
+      "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
+      "summary": "Redesigning R3GAN's discriminator to prevent activation magnitude growth improves FID and parameter efficiency for GAN-based image generation.",
+      "upvotes": 7,
+      "arxiv_id": "2612.25388",
+      "url": "https://huggingface.co/papers/2612.25388",
+      "githubRepo": "https://github.com/brownvc/R3GAN2"
+    },
+    {
+      "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+      "summary": "Distilled Memory Evolution enables fixed language-model agents to continually improve from scientific experience by distilling unlabeled attempts into human-readable principles, yielding benchmark gains and transferable biomedical analysis improvements.",
+      "upvotes": 2,
+      "arxiv_id": "2612.24873",
+      "url": "https://huggingface.co/papers/2612.24873",
+      "githubRepo": null
+    },
+    {
+      "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+      "summary": "PLAR distills privileged solver plans into latent multi-step lookahead and memory for vision-language agents, improving puzzle success with few latents and reinforcement learning.",
       "upvotes": 3,
-      "arxiv_id": "2612.26601",
-      "url": "https://huggingface.co/papers/2612.26601",
-      "githubRepo": "https://github.com/bminixhofer/implicit-neural-tokenizers"
+      "arxiv_id": "2612.15943",
+      "url": "https://huggingface.co/papers/2612.15943",
+      "githubRepo": "https://github.com/AmirAbaskohi/PLAR"
     }
   ],
   "sources": [

@@ -1,23 +1,7 @@
 {
-  "timestamp": "2026-12-17T17:31:08.499Z",
+  "timestamp": "2026-12-17T22:38:04.033Z",
   "checked": 25,
-  "healthy": 22,
-  "broken": 3,
-  "issues": [
-    {
-      "name": "Phind",
-      "url": "https://www.phind.com",
-      "status": 403
-    },
-    {
-      "name": "Mistral Le Chat",
-      "url": "https://chat.mistral.ai",
-      "status": 403
-    },
-    {
-      "name": "ERNIE Bot",
-      "url": "https://yiyan.baidu.com",
-      "status": 404
-    }
-  ]
+  "healthy": 25,
+  "broken": 0,
+  "issues": []
 }
