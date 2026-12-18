@@ -1,7 +1,18 @@
 {
-  "timestamp": "2026-12-18T03:36:49.648Z",
+  "timestamp": "2026-12-18T10:54:19.321Z",
   "checked": 25,
-  "healthy": 25,
-  "broken": 0,
-  "issues": []
+  "healthy": 23,
+  "broken": 2,
+  "issues": [
+    {
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai",
+      "status": 403
+    },
+    {
+      "name": "ImageNet",
+      "url": "https://image-net.org",
+      "status": "Timeout"
+    }
+  ]
 }

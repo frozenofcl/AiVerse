@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-18)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **LongCat Flash Lite** (`Model`), **DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)** (`Model`), **Nemotron-Personas-Malaysia** (`Dataset`) |
+| 📥 **Queued for Review** | **Nemotron 3.5 Bolt E4B 4GB** (`Model`), **ScaleDown: Extract** (`Model`), **WebExploitBench-v1.2** (`Dataset`) |
 | 🌟 **Tool of the Day** | **DeepSeek-R1-Distill-Qwen-32B** (DeepSeek AI) — [Explore](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [COOK-E: Beyond Solo Tasks, Towards Human-Robot Col...](https://huggingface.co/papers/2612.27404) |
-| 🛡️ **Catalog Links Checked** | **25/25** operational |
-| 🕒 **Last Synchronized** | `Fri, 18 Dec 2026 03:37:28 GMT` |
+| 📜 **Top Daily Paper** | [PhyState: From RGB to Physics-Grounded 4D Latent W...](https://huggingface.co/papers/2612.28870) |
+| 🛡️ **Catalog Links Checked** | **23/25** operational |
+| 🕒 **Last Synchronized** | `Fri, 18 Dec 2026 10:54:58 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

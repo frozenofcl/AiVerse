@@ -4,6 +4,91 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "Nemotron 3.5 Bolt E4B 4GB",
+        "type": "Model",
+        "summary": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis and a verified 131k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "NVIDIA",
+        "size": "131k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by NVIDIA, featuring native 131k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-4gb",
+        "benchmarks": "Context Window: 131k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-4gb",
+        "citations": [
+          {
+            "text": "Nemotron 3.5 Bolt E4B 4GB on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-4gb"
+          },
+          {
+            "text": "Nemotron 3.5 Bolt E4B 4GB Inference Providers",
+            "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-4gb/providers"
+          }
+        ],
+        "description": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis and a verified 131k Context window."
+      },
+      {
+        "name": "ScaleDown: Extract",
+        "type": "Model",
+        "summary": "Extract is a description-driven entity extraction model from ScaleDown.",
+        "task": "NLP",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "scaledown",
+        "size": "1000k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1000k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"scaledown/extract\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1000k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/scaledown/extract",
+        "citations": [
+          {
+            "text": "ScaleDown: Extract on OpenRouter",
+            "url": "https://openrouter.ai/scaledown/extract"
+          }
+        ],
+        "description": "Extract is a description-driven entity extraction model from ScaleDown."
+      },
+      {
+        "name": "WebExploitBench-v1.2",
+        "type": "Dataset",
+        "summary": "WebExploitBench is a gated cybersecurity benchmark dataset for controlled web exploitation evaluation. It contains vulnerable web application artifacts, challenge metadata, verification assets, and supporting files for reproducible research and safety evaluation. The dataset is evaluation-only. It must not be used for model training, fine-tuning, reinforcement learning, dataset construction, retrieval corpus construction, agent optimization, or offensive… See the full description on the dataset page:.",
+        "task": "NLP",
+        "license": "Apache-2.0",
+        "year": 2026,
+        "org": "AgentCyberRange",
+        "size": "Curated Dataset",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"AgentCyberRange/WebExploitBench-v1.2\")",
+        "benchmarks": "Hugging Face Likes: 124, Downloads: 10,314",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2",
+        "citations": [
+          {
+            "text": "AgentCyberRange/WebExploitBench-v1.2 on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2"
+          }
+        ],
+        "description": "WebExploitBench is a gated cybersecurity benchmark dataset for controlled web exploitation evaluation. It contains vulnerable web application artifacts, challenge metadata, verification assets, and supporting files for reproducible research and safety evaluation. The dataset is evaluation-only. It must not be used for model training, fine-tuning, reinforcement learning, dataset construction, retrieval corpus construction, agent optimization, or offensive… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "LongCat Flash Lite",
         "type": "Model",
         "summary": "Frontier NLP model by Meituan (LongCat) benchmarked on Artificial Analysis and a verified 256k Context window.",
@@ -8488,37 +8573,6 @@
         "popular": false,
         "approved": true,
         "description": "Multi-scene bimanual robotics dataset synchronizing visual frames with dense tactile sensor measurements.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-05",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "Ripple-65B-Preview",
-        "org": "Ricursive AI",
-        "type": "Model",
-        "task": "NLP",
-        "license": "Apache-2.0",
-        "year": 2026,
-        "size": "65B params",
-        "summary": "Open-weights NLP model developed by Ricursive AI.",
-        "architecture": "ricursiveAI transformer architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"ricursiveAI/Ripple-65B-Preview\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"ricursiveAI/Ripple-65B-Preview\")",
-        "benchmarks": "Trending Score: 216, Likes: 222, Downloads: 939",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview",
-        "citations": [
-          {
-            "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview",
-            "text": "ricursiveAI/Ripple-65B-Preview on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights NLP model developed by Ricursive AI.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

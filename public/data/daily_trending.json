@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T03:36:49.348Z",
+  "timestamp": "2026-12-18T10:54:19.180Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 3634,
+      "likes": 3718,
       "downloads": 66827,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -67,7 +67,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 10458,
+      "likes": 10528,
       "downloads": 378565,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -76,7 +76,7 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 887,
+      "likes": 1151,
       "downloads": 0,
       "pipeline_tag": "open-weights",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -85,7 +85,7 @@
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "author": "ACE-Music",
-      "likes": 1097,
+      "likes": 1117,
       "downloads": 9008,
       "pipeline_tag": "text-to-audio",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-      "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manip...",
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be ...",
       "upvotes": 1,
-      "arxiv_id": "2612.27404",
-      "url": "https://huggingface.co/papers/2612.27404",
-      "githubRepo": "https://github.com/worv-ai/COOK-E"
+      "arxiv_id": "2612.28870",
+      "url": "https://huggingface.co/papers/2612.28870",
+      "githubRepo": "https://github.com/yuqunw/PhyState"
     },
     {
-      "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
-      "summary": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone. Existing tr...",
-      "upvotes": 1,
-      "arxiv_id": "2612.09152",
-      "url": "https://huggingface.co/papers/2612.09152",
-      "githubRepo": "https://github.com/YeyingLab/LoopHR"
-    },
-    {
-      "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
-      "summary": "A new benchmark evaluates whether vision-language and instruction-based image-editing models can predict the visual outcomes of dashboard interactions, revealing that recognizing outcomes is easier than predicting them.",
-      "upvotes": 4,
-      "arxiv_id": "2612.17885",
-      "url": "https://huggingface.co/papers/2612.17885",
-      "githubRepo": "https://github.com/DabiriAghdam/DashWorld"
-    },
-    {
-      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
-      "summary": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrat...",
-      "upvotes": 1,
-      "arxiv_id": "2612.14378",
-      "url": "https://huggingface.co/papers/2612.14378",
+      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "summary": "ULoC is a pretrained prior-data fitted network that unifies causal graph discovery, observational prediction, intervention, data fusion, and individual counterfactual inference for tabular data using sparse row and induced column attention.",
+      "upvotes": 2,
+      "arxiv_id": "2612.27545",
+      "url": "https://huggingface.co/papers/2612.27545",
       "githubRepo": null
     },
     {
-      "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
-      "summary": "A latent world action model predicts control-relevant future representations and uses evidence-calibrated action generation to improve robotic manipulation under distribution shifts and challenging long-horizon, contact-sensitive tasks.",
-      "upvotes": 9,
-      "arxiv_id": "2612.06836",
-      "url": "https://huggingface.co/papers/2612.06836",
-      "githubRepo": "https://github.com/xieshuaiyang02/Phi-WAM"
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a la...",
+      "upvotes": 1,
+      "arxiv_id": "2612.29449",
+      "url": "https://huggingface.co/papers/2612.29449",
+      "githubRepo": "https://github.com/Inception3D/aMoMo"
+    },
+    {
+      "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+      "summary": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. M...",
+      "upvotes": 0,
+      "arxiv_id": "2612.23820",
+      "url": "https://huggingface.co/papers/2612.23820",
+      "githubRepo": null
+    },
+    {
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they a...",
+      "upvotes": 148,
+      "arxiv_id": "2612.23279",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "githubRepo": "https://github.com/lab260ai/AASIST4"
     }
   ],
   "sources": [

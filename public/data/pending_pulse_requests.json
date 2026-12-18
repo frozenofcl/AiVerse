@@ -1,5 +1,87 @@
 [
   {
+    "name": "WebExploitBench-v1.2",
+    "type": "Dataset",
+    "summary": "WebExploitBench is a gated cybersecurity benchmark dataset for controlled web exploitation evaluation. It contains vulnerable web application artifacts, challenge metadata, verification assets, and supporting files for reproducible research and safety evaluation. The dataset is evaluation-only. It must not be used for model training, fine-tuning, reinforcement learning, dataset construction, retrieval corpus construction, agent optimization, or offensive… See the full description on the dataset page:.",
+    "task": "NLP",
+    "license": "Apache-2.0",
+    "year": 2026,
+    "org": "AgentCyberRange",
+    "size": "Curated Dataset",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"AgentCyberRange/WebExploitBench-v1.2\")",
+    "benchmarks": "Hugging Face Likes: 124, Downloads: 10,314",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2",
+    "citations": [
+      {
+        "text": "AgentCyberRange/WebExploitBench-v1.2 on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2"
+      }
+    ],
+    "description": "WebExploitBench is a gated cybersecurity benchmark dataset for controlled web exploitation evaluation. It contains vulnerable web application artifacts, challenge metadata, verification assets, and supporting files for reproducible research and safety evaluation. The dataset is evaluation-only. It must not be used for model training, fine-tuning, reinforcement learning, dataset construction, retrieval corpus construction, agent optimization, or offensive… See the full description on the dataset page:.",
+    "created_at": "2026-12-18T10:54:19.164Z"
+  },
+  {
+    "name": "ScaleDown: Extract",
+    "type": "Model",
+    "summary": "Extract is a description-driven entity extraction model from ScaleDown.",
+    "task": "NLP",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "scaledown",
+    "size": "1000k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1000k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"scaledown/extract\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1000k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/scaledown/extract",
+    "citations": [
+      {
+        "text": "ScaleDown: Extract on OpenRouter",
+        "url": "https://openrouter.ai/scaledown/extract"
+      }
+    ],
+    "description": "Extract is a description-driven entity extraction model from ScaleDown.",
+    "created_at": "2026-12-18T10:54:19.164Z"
+  },
+  {
+    "name": "Nemotron 3.5 Bolt E4B 4GB",
+    "type": "Model",
+    "summary": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis and a verified 131k Context window.",
+    "task": "Research",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "NVIDIA",
+    "size": "131k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by NVIDIA, featuring native 131k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-4gb",
+    "benchmarks": "Context Window: 131k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-4gb",
+    "citations": [
+      {
+        "text": "Nemotron 3.5 Bolt E4B 4GB on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-4gb"
+      },
+      {
+        "text": "Nemotron 3.5 Bolt E4B 4GB Inference Providers",
+        "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-4gb/providers"
+      }
+    ],
+    "description": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis and a verified 131k Context window.",
+    "created_at": "2026-12-18T10:54:19.163Z"
+  },
+  {
     "name": "Nemotron-Personas-Malaysia",
     "type": "Dataset",
     "summary": "Nemotron-Personas-Malaysia Pendekatan AI Kompaun terhadap persona yang berasaskan taburan dunia sebenar. A compound AI approach to personas grounded in real-world distributions. Gambaran Keseluruhan (Overview) Nemotron-Personas-Malaysia ialah set data sumber terbuka (CC BY 4.0) yang mengandungi persona janaan sintetik yang berasaskan taburan demografi, geografi dan ciri-ciri personaliti sebenar di Malaysia. Set data ini dibangunkan untuk… See the full description on the dataset page:.",
