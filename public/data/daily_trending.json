@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T17:15:09.574Z",
+  "timestamp": "2026-12-18T22:34:57.171Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -29,6 +29,15 @@
       "source": "Artificial Analysis"
     },
     {
+      "id": "Gemini Helium Latest",
+      "author": "~google",
+      "likes": 120,
+      "downloads": 1048576,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/~google/gemini-helium-latest",
+      "source": "OpenRouter"
+    },
+    {
       "id": "Gemini Helium",
       "author": "Google DeepMind",
       "likes": 120,
@@ -47,45 +56,36 @@
       "source": "OpenRouter"
     },
     {
-      "id": "Mistral 5 Nano",
-      "author": "Mistral AI",
-      "likes": 120,
-      "downloads": 1048576,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/mistralai/mistral-5-nano",
-      "source": "OpenRouter"
-    },
-    {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 3730,
+      "likes": 3789,
       "downloads": 90338,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face"
     },
     {
-      "id": "Qwen/Qwen4-35B-A3B",
-      "author": "Alibaba (Qwen)",
-      "likes": 10493,
-      "downloads": 403520,
-      "pipeline_tag": "image-text-to-text",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "source": "Hugging Face"
-    },
-    {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 1314,
+      "likes": 1426,
       "downloads": 6081,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face"
     },
     {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "author": "Alibaba (Qwen)",
+      "likes": 10557,
+      "downloads": 403520,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hugging Face"
+    },
+    {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "author": "ACE-Music",
-      "likes": 1103,
+      "likes": 1130,
       "downloads": 9944,
       "pipeline_tag": "text-to-audio",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
-      "summary": "A controllable safety-critical world model generates safe and unsafe driving futures from visual history, ego meta-action, and safety labels, enabling safety benchmarking and policy fine-tuning that reduces unsafe behaviors.",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "summary": "Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator.",
       "upvotes": 1,
-      "arxiv_id": "2612.29367",
-      "url": "https://huggingface.co/papers/2612.29367",
-      "githubRepo": null
+      "arxiv_id": "2612.22924",
+      "url": "https://huggingface.co/papers/2612.22924",
+      "githubRepo": "https://github.com/facebookresearch/surround"
     },
     {
-      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
-      "summary": "A$^2$-JEPA combines action excitation and action inference to improve goal-conditioned planning in JEPA world models on goals beyond expert demonstrations.",
-      "upvotes": 3,
-      "arxiv_id": "2612.28528",
-      "url": "https://huggingface.co/papers/2612.28528",
-      "githubRepo": null
-    },
-    {
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-      "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They ar...",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "summary": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.or...",
       "upvotes": 1,
-      "arxiv_id": "2612.28106",
-      "url": "https://huggingface.co/papers/2612.28106",
-      "githubRepo": "https://github.com/tazolabs/DECIDE"
+      "arxiv_id": "2612.27739",
+      "url": "https://huggingface.co/papers/2612.27739",
+      "githubRepo": "https://github.com/bastoscostadavi/bsm-atlas"
     },
     {
-      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-      "summary": "A framework called OctoPhys improves the physical plausibility of generated videos with multiple simultaneous events by separating independent events and aligning each with plausible dynamics.",
-      "upvotes": 4,
-      "arxiv_id": "2612.29445",
-      "url": "https://huggingface.co/papers/2612.29445",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
+      "upvotes": 6,
+      "arxiv_id": "2612.28290",
+      "url": "https://huggingface.co/papers/2612.28290",
+      "githubRepo": "https://github.com/cirrus-agents/cirrus-search"
+    },
+    {
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person pers...",
+      "upvotes": 6,
+      "arxiv_id": "2612.29393",
+      "url": "https://huggingface.co/papers/2612.29393",
+      "githubRepo": "https://github.com/apple-aiml-research/ml-flint"
+    },
+    {
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now...",
+      "upvotes": 12,
+      "arxiv_id": "2612.25628",
+      "url": "https://huggingface.co/papers/2612.25628",
       "githubRepo": null
-    },
-    {
-      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
-      "summary": "FaithProfile-Bench evaluates whether natural-language user profiles in LLM-based recommender systems are faithful to user histories, distinguishing static descriptive from dynamic temporal faithfulness and introducing a counterfactual temporal evaluator that detects temporal errors by comparing profiles under reversed histories.",
-      "upvotes": 1,
-      "arxiv_id": "2612.28814",
-      "url": "https://huggingface.co/papers/2612.28814",
-      "githubRepo": "https://github.com/ShawnChenn/FaithProfileBench"
     }
   ],
   "sources": [

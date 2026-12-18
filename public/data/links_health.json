@@ -1,18 +1,7 @@
 {
-  "timestamp": "2026-12-18T17:15:09.901Z",
+  "timestamp": "2026-12-18T22:34:57.310Z",
   "checked": 25,
-  "healthy": 23,
-  "broken": 2,
-  "issues": [
-    {
-      "name": "Character.ai",
-      "url": "https://character.ai",
-      "status": 403
-    },
-    {
-      "name": "Perplexity",
-      "url": "https://www.perplexity.ai",
-      "status": 403
-    }
-  ]
+  "healthy": 25,
+  "broken": 0,
+  "issues": []
 }

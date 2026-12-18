@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-18)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Gemini Helium** (`Model`), **Gemini Helium Latest** (`Model`), **NemoChonk-Nano-95B-A7B-Preview** (`Model`), **SWE-chat** (`Dataset`) |
+| 📥 **Queued for Review** | **Nova 2.0 Lite** (`Model`), **Nex-IC** (`Model`), **NemoChonk-Flash-422B-A24B-Preview** (`Model`) |
 | 🌟 **Tool of the Day** | **DeepSeek-R1-Distill-Qwen-32B** (DeepSeek AI) — [Explore](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [DangerWorld for Safer Policy: Learning Safety-crit...](https://huggingface.co/papers/2612.29367) |
-| 🛡️ **Catalog Links Checked** | **23/25** operational |
-| 🕒 **Last Synchronized** | `Fri, 18 Dec 2026 17:16:04 GMT` |
+| 📜 **Top Daily Paper** | [Surround: Camera-Controllable 360° Video Generatio...](https://huggingface.co/papers/2612.22924) |
+| 🛡️ **Catalog Links Checked** | **25/25** operational |
+| 🕒 **Last Synchronized** | `Fri, 18 Dec 2026 22:35:51 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

@@ -2,41 +2,34 @@
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Fri, 18 Dec 2026 17:16:04 GMT`*
+*Last Synchronized: `Fri, 18 Dec 2026 22:35:51 GMT`*
 
 ---
 
-## 📥 Newly Queued Assets for Review (4)
+## 📥 Newly Queued Assets for Review (3)
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Gemini Helium** (`Model` • *Google DeepMind*)
-> Frontier Research model by Google DeepMind benchmarked on Artificial Analysis with an Intelligence Index of 49.8 and a verified 1000k Context window.
+### **Nova 2.0 Lite** (`Model` • *Amazon Web Services*)
+> Frontier Research model by Amazon Web Services benchmarked on Artificial Analysis and a verified 1000k Context window.
 
 - 🏷️ **Domain & License**: `Research` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1000k Context, Intelligence Index: 49.8, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/gemini-helium](https://artificialanalysis.ai/models/gemini-helium)
+- ⚡ **Metrics**: `Context Window: 1000k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/nova-2-0-lite](https://artificialanalysis.ai/models/nova-2-0-lite)
 
-### **Gemini Helium Latest** (`Model` • *~google*)
-> This model always redirects to the latest model in the Gemini Helium family.
+### **Nex-IC** (`Model` • *Nex AGI*)
+> Nex-IC is a multimodal agentic model from Nex-AGI, built on DeepSeek-V4.1-Flash-1017 for the semiconductor industry.
 
-- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/~google/gemini-helium-latest](https://openrouter.ai/~google/gemini-helium-latest)
+- 🏷️ **Domain & License**: `Multimodal` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 262k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/nex-agi/nex-ic](https://openrouter.ai/nex-agi/nex-ic)
 
-### **NemoChonk-Nano-95B-A7B-Preview** (`Model` • *Mistral AI*)
-> Open-weights Multimodal model developed by Mistral AI (95B params).
+### **NemoChonk-Flash-422B-A24B-Preview** (`Model` • *Mistral AI*)
+> Open-weights Multimodal model developed by Mistral AI (422B params).
 
 - 🏷️ **Domain & License**: `Multimodal` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 1,314, Downloads: 6,081`
-- 🔗 **Resource Link**: [https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
-
-### **SWE-chat** (`Dataset` • *SALT-NLP*)
-> SWE-chat: Coding Agent Interactions From Real Users in the Wild COLM 2026 Paper: arxiv.org/abs/2604.2 Website: swe-chat.com Dataset Summary SWE-chat captures real-world AI coding sessions from developers using AI coding assistants (Claude Code, Codex, Gemini CLI, and others via the Entire.io CLI). Each session includes the full conversation transcript, tool calls, thinking traces, code changes, and attribution of human vs. agent-authored code.… See the full description on the dataset page:.
-
-- 🏷️ **Domain & License**: `AI Coding` • `ODC-By 1.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 571, Downloads: 21,102`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/SALT-NLP/SWE-chat](https://huggingface.co/datasets/SALT-NLP/SWE-chat)
+- ⚡ **Metrics**: `Hugging Face Likes: 522, Downloads: 1,840`
+- 🔗 **Resource Link**: [https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)
 
 ---
 
@@ -58,13 +51,13 @@
 | **JT-35B-Flash** | `Artificial Analysis` | China Mobile (Frontier Leaderboard) | ❤️ 95 · 📥 256,000 | [View](https://artificialanalysis.ai/models/jt-35b-flash) |
 | **MiniMax-M4** | `Artificial Analysis` | MiniMax (Reasoning Frontier) | ❤️ 427 · 📥 1,000,000 | [View](https://artificialanalysis.ai/models/minimax-m4) |
 | **Qwen3.5 Omni Plus** | `Artificial Analysis` | Alibaba (Qwen) (Frontier Leaderboard) | ❤️ 95 · 📥 256,000 | [View](https://artificialanalysis.ai/models/qwen3-5-omni-plus) |
+| **Gemini Helium Latest** | `OpenRouter` | ~google (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/~google/gemini-helium-latest) |
 | **Gemini Helium** | `OpenRouter` | Google DeepMind (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/google/gemini-helium) |
 | **Mistral 5 Flash** | `OpenRouter` | Mistral AI (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/mistralai/mistral-5-flash) |
-| **Mistral 5 Nano** | `OpenRouter` | Mistral AI (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/mistralai/mistral-5-nano) |
-| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 3,730 · 📥 90,338 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 10,493 · 📥 403,520 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 1,314 · 📥 6,081 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| **ACE-Music/ACE-Music-V1-Flash** | `Hugging Face` | ACE-Music (text-to-audio) | ❤️ 1,103 · 📥 9,944 | [View](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
+| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 3,789 · 📥 90,338 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 1,426 · 📥 6,081 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 10,557 · 📥 403,520 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **ACE-Music/ACE-Music-V1-Flash** | `Hugging Face` | ACE-Music (text-to-audio) | ❤️ 1,130 · 📥 9,944 | [View](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
 
 
 ---
@@ -74,11 +67,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies** | 👍 1 | A controllable safety-critical world model generates safe and unsafe driving futures from visual history, ego meta-action, and safety labels, enabling safety benchmarking and policy fine-tuning that reduces unsafe behaviors. | [Read](https://huggingface.co/papers/2612.29367) |
-| **A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models** | 👍 3 | A$^2$-JEPA combines action excitation and action inference to improve goal-conditioned planning in JEPA world models on goals beyond expert demonstrations. | [Read](https://huggingface.co/papers/2612.28528) |
-| **DECIDE Benchmark: Decision Evaluation in Calls** | 👍 1 | Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They ar... | [Read](https://huggingface.co/papers/2612.28106) |
-| **OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation** | 👍 4 | A framework called OctoPhys improves the physical plausibility of generated videos with multiple simultaneous events by separating independent events and aligning each with plausible dynamics. | [Read](https://huggingface.co/papers/2612.29445) |
-| **FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation** | 👍 1 | FaithProfile-Bench evaluates whether natural-language user profiles in LLM-based recommender systems are faithful to user histories, distinguishing static descriptive from dynamic temporal faithfulness and introducing a counterfactual temporal evaluator that detects temporal errors by comparing profiles under reversed histories. | [Read](https://huggingface.co/papers/2612.28814) |
+| **Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning** | 👍 1 | Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator. | [Read](https://huggingface.co/papers/2612.22924) |
+| **BSM Atlas: Forces and Matter Beyond the Standard Model** | 👍 1 | Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.or... | [Read](https://huggingface.co/papers/2612.27739) |
+| **Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis** | 👍 6 | A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results. | [Read](https://huggingface.co/papers/2612.28290) |
+| **Benchmarking Embodied Fluid Intelligence** | 👍 6 | We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person pers... | [Read](https://huggingface.co/papers/2612.29393) |
+| **FEAL: The First Exam for Agentic Laboratories** | 👍 12 | AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now... | [Read](https://huggingface.co/papers/2612.25628) |
 
 
 ---
@@ -91,7 +84,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `23/25` healthy verified (`2` flagged / timed out)
+- **Sample Link Health Check**: `25/25` healthy verified (`0` flagged / timed out)
 - **Dependency Security**: `44` advisories flagged across `578` dependencies (`3` critical, `26` high)
 
 ---
