@@ -4,6 +4,116 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "Gemini Helium",
+        "type": "Model",
+        "summary": "Frontier Research model by Google DeepMind benchmarked on Artificial Analysis with an Intelligence Index of 49.8 and a verified 1000k Context window.",
+        "task": "Research",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "Google DeepMind",
+        "size": "1000k Context · Proprietary Model",
+        "architecture": "Proprietary frontier neural architecture developed by Google DeepMind, featuring native 1000k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/gemini-helium",
+        "benchmarks": "Context Window: 1000k Context, Intelligence Index: 49.8, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/gemini-helium",
+        "citations": [
+          {
+            "text": "Gemini Helium on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/gemini-helium"
+          },
+          {
+            "text": "Gemini Helium Inference Providers",
+            "url": "https://artificialanalysis.ai/models/gemini-helium/providers"
+          }
+        ],
+        "description": "Frontier Research model by Google DeepMind benchmarked on Artificial Analysis with an Intelligence Index of 49.8 and a verified 1000k Context window."
+      },
+      {
+        "name": "Gemini Helium Latest",
+        "type": "Model",
+        "summary": "This model always redirects to the latest model in the Gemini Helium family.",
+        "task": "NLP",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "~google",
+        "size": "1049k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"~google/gemini-helium-latest\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/~google/gemini-helium-latest",
+        "citations": [
+          {
+            "text": "Gemini Helium Latest on OpenRouter",
+            "url": "https://openrouter.ai/~google/gemini-helium-latest"
+          }
+        ],
+        "description": "This model always redirects to the latest model in the Gemini Helium family."
+      },
+      {
+        "name": "NemoChonk-Nano-95B-A7B-Preview",
+        "type": "Model",
+        "summary": "Open-weights Multimodal model developed by Mistral AI (95B params).",
+        "task": "Multimodal",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Mistral AI",
+        "size": "95B params",
+        "architecture": "Mistral AI image text to text architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"mistralai/NemoChonk-Nano-95B-A7B-Preview\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"mistralai/NemoChonk-Nano-95B-A7B-Preview\")",
+        "benchmarks": "Hugging Face Likes: 1,314, Downloads: 6,081",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "citations": [
+          {
+            "text": "mistralai/NemoChonk-Nano-95B-A7B-Preview on Hugging Face",
+            "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+          }
+        ],
+        "description": "Open-weights Multimodal model developed by Mistral AI (95B params)."
+      },
+      {
+        "name": "SWE-chat",
+        "type": "Dataset",
+        "summary": "SWE-chat: Coding Agent Interactions From Real Users in the Wild COLM 2026 Paper: arxiv.org/abs/2604.2 Website: swe-chat.com Dataset Summary SWE-chat captures real-world AI coding sessions from developers using AI coding assistants (Claude Code, Codex, Gemini CLI, and others via the Entire.io CLI). Each session includes the full conversation transcript, tool calls, thinking traces, code changes, and attribution of human vs. agent-authored code.… See the full description on the dataset page:.",
+        "task": "AI Coding",
+        "license": "ODC-By 1.0",
+        "year": 2026,
+        "org": "SALT-NLP",
+        "size": "10M<n<100M",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"SALT-NLP/SWE-chat\")",
+        "benchmarks": "Hugging Face Likes: 571, Downloads: 21,102",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/SALT-NLP/SWE-chat",
+        "citations": [
+          {
+            "text": "SALT-NLP/SWE-chat on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/SALT-NLP/SWE-chat"
+          }
+        ],
+        "description": "SWE-chat: Coding Agent Interactions From Real Users in the Wild COLM 2026 Paper: arxiv.org/abs/2604.2 Website: swe-chat.com Dataset Summary SWE-chat captures real-world AI coding sessions from developers using AI coding assistants (Claude Code, Codex, Gemini CLI, and others via the Entire.io CLI). Each session includes the full conversation transcript, tool calls, thinking traces, code changes, and attribution of human vs. agent-authored code.… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "Nemotron 3.5 Bolt E4B 4GB",
         "type": "Model",
         "summary": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis and a verified 131k Context window.",
@@ -8542,37 +8652,6 @@
         "popular": false,
         "approved": true,
         "description": "Human character rigging dataset containing 39,073 humanoid 3D meshes with skeletons and skinning weights stored across structured anatomical subsets.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-05",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "TacVerse",
-        "org": "TacVerse",
-        "type": "Dataset",
-        "task": "Multimodal",
-        "license": "CC-BY-SA-4.0",
-        "year": 2026,
-        "size": "100M<n<1B",
-        "summary": "Multi-scene bimanual robotics dataset synchronizing visual frames with dense tactile sensor measurements.",
-        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
-        "usage": "from datasets import load_dataset\r\n\r\ndataset = load_dataset(\"TacVerse/TacVerse\")",
-        "benchmarks": "Trending Score: 16, Likes: 21, Downloads: 1,637",
-        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
-        "url": "https://huggingface.co/datasets/TacVerse/TacVerse",
-        "citations": [
-          {
-            "url": "https://huggingface.co/datasets/TacVerse/TacVerse",
-            "text": "TacVerse/TacVerse on Hugging Face Datasets"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Multi-scene bimanual robotics dataset synchronizing visual frames with dense tactile sensor measurements.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

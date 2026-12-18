@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T10:54:19.180Z",
+  "timestamp": "2026-12-18T17:15:09.574Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -13,7 +13,7 @@
     {
       "id": "MiniMax-M4",
       "author": "MiniMax",
-      "likes": 467,
+      "likes": 427,
       "downloads": 1000000,
       "pipeline_tag": "Reasoning Frontier",
       "url": "https://artificialanalysis.ai/models/minimax-m4",
@@ -27,6 +27,15 @@
       "pipeline_tag": "Frontier Leaderboard",
       "url": "https://artificialanalysis.ai/models/qwen3-5-omni-plus",
       "source": "Artificial Analysis"
+    },
+    {
+      "id": "Gemini Helium",
+      "author": "Google DeepMind",
+      "likes": 120,
+      "downloads": 1048576,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/google/gemini-helium",
+      "source": "OpenRouter"
     },
     {
       "id": "Mistral 5 Flash",
@@ -47,19 +56,10 @@
       "source": "OpenRouter"
     },
     {
-      "id": "Lyria 4",
-      "author": "Google DeepMind",
-      "likes": 120,
-      "downloads": 1048576,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/google/lyria-4",
-      "source": "OpenRouter"
-    },
-    {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 3718,
-      "downloads": 66827,
+      "likes": 3730,
+      "downloads": 90338,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face"
@@ -67,8 +67,8 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 10528,
-      "downloads": 378565,
+      "likes": 10493,
+      "downloads": 403520,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
@@ -76,17 +76,17 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 1151,
-      "downloads": 0,
-      "pipeline_tag": "open-weights",
+      "likes": 1314,
+      "downloads": 6081,
+      "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face"
     },
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "author": "ACE-Music",
-      "likes": 1117,
-      "downloads": 9008,
+      "likes": 1103,
+      "downloads": 9944,
       "pipeline_tag": "text-to-audio",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "source": "Hugging Face"
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
-      "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be ...",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "summary": "A controllable safety-critical world model generates safe and unsafe driving futures from visual history, ego meta-action, and safety labels, enabling safety benchmarking and policy fine-tuning that reduces unsafe behaviors.",
       "upvotes": 1,
-      "arxiv_id": "2612.28870",
-      "url": "https://huggingface.co/papers/2612.28870",
-      "githubRepo": "https://github.com/yuqunw/PhyState"
-    },
-    {
-      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
-      "summary": "ULoC is a pretrained prior-data fitted network that unifies causal graph discovery, observational prediction, intervention, data fusion, and individual counterfactual inference for tabular data using sparse row and induced column attention.",
-      "upvotes": 2,
-      "arxiv_id": "2612.27545",
-      "url": "https://huggingface.co/papers/2612.27545",
+      "arxiv_id": "2612.29367",
+      "url": "https://huggingface.co/papers/2612.29367",
       "githubRepo": null
     },
     {
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a la...",
-      "upvotes": 1,
-      "arxiv_id": "2612.29449",
-      "url": "https://huggingface.co/papers/2612.29449",
-      "githubRepo": "https://github.com/Inception3D/aMoMo"
-    },
-    {
-      "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
-      "summary": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. M...",
-      "upvotes": 0,
-      "arxiv_id": "2612.23820",
-      "url": "https://huggingface.co/papers/2612.23820",
+      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "summary": "A$^2$-JEPA combines action excitation and action inference to improve goal-conditioned planning in JEPA world models on goals beyond expert demonstrations.",
+      "upvotes": 3,
+      "arxiv_id": "2612.28528",
+      "url": "https://huggingface.co/papers/2612.28528",
       "githubRepo": null
     },
     {
-      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-      "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they a...",
-      "upvotes": 148,
-      "arxiv_id": "2612.23279",
-      "url": "https://huggingface.co/papers/2612.23279",
-      "githubRepo": "https://github.com/lab260ai/AASIST4"
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They ar...",
+      "upvotes": 1,
+      "arxiv_id": "2612.28106",
+      "url": "https://huggingface.co/papers/2612.28106",
+      "githubRepo": "https://github.com/tazolabs/DECIDE"
+    },
+    {
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "summary": "A framework called OctoPhys improves the physical plausibility of generated videos with multiple simultaneous events by separating independent events and aligning each with plausible dynamics.",
+      "upvotes": 4,
+      "arxiv_id": "2612.29445",
+      "url": "https://huggingface.co/papers/2612.29445",
+      "githubRepo": null
+    },
+    {
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "summary": "FaithProfile-Bench evaluates whether natural-language user profiles in LLM-based recommender systems are faithful to user histories, distinguishing static descriptive from dynamic temporal faithfulness and introducing a counterfactual temporal evaluator that detects temporal errors by comparing profiles under reversed histories.",
+      "upvotes": 1,
+      "arxiv_id": "2612.28814",
+      "url": "https://huggingface.co/papers/2612.28814",
+      "githubRepo": "https://github.com/ShawnChenn/FaithProfileBench"
     }
   ],
   "sources": [
