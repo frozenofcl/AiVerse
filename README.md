@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-17)
+### ⚡ AiVerse AI Radar (2026-12-18)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Mistral 5 Nano** (`Model`), **ScaleDown: Summarize** (`Model`) |
-| 🌟 **Tool of the Day** | **DeepSeek-R1** (DeepSeek AI) — [Explore](https://www.deepseek.com) |
+| 📥 **Queued for Review** | **LongCat Flash Lite** (`Model`), **DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)** (`Model`), **Nemotron-Personas-Malaysia** (`Dataset`) |
+| 🌟 **Tool of the Day** | **DeepSeek-R1-Distill-Qwen-32B** (DeepSeek AI) — [Explore](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [RoVeRSI: Rolling-Verified Recursive Self-Improveme...](https://huggingface.co/papers/2612.25282) |
+| 📜 **Top Daily Paper** | [COOK-E: Beyond Solo Tasks, Towards Human-Robot Col...](https://huggingface.co/papers/2612.27404) |
 | 🛡️ **Catalog Links Checked** | **25/25** operational |
-| 🕒 **Last Synchronized** | `Thu, 17 Dec 2026 22:38:48 GMT` |
+| 🕒 **Last Synchronized** | `Fri, 18 Dec 2026 03:37:28 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

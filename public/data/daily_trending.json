@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T22:38:03.719Z",
+  "timestamp": "2026-12-18T03:36:49.348Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 3567,
+      "likes": 3634,
       "downloads": 66827,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -67,71 +67,71 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 10402,
+      "likes": 10458,
       "downloads": 378565,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
     },
     {
-      "id": "ACE-Music/ACE-Music-V1-Flash",
-      "author": "ACE-Music",
-      "likes": 1075,
-      "downloads": 9008,
-      "pipeline_tag": "text-to-audio",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "source": "Hugging Face"
-    },
-    {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 682,
+      "likes": 887,
       "downloads": 0,
       "pipeline_tag": "open-weights",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "source": "Hugging Face"
+    },
+    {
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "author": "ACE-Music",
+      "likes": 1097,
+      "downloads": 9008,
+      "pipeline_tag": "text-to-audio",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "summary": "A rolling-verified workflow enables AI agents to improve continually from noisy interaction feedback by proposing changes and validating them on later tasks, achieving better held-out performance than baselines.",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manip...",
+      "upvotes": 1,
+      "arxiv_id": "2612.27404",
+      "url": "https://huggingface.co/papers/2612.27404",
+      "githubRepo": "https://github.com/worv-ai/COOK-E"
+    },
+    {
+      "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+      "summary": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone. Existing tr...",
+      "upvotes": 1,
+      "arxiv_id": "2612.09152",
+      "url": "https://huggingface.co/papers/2612.09152",
+      "githubRepo": "https://github.com/YeyingLab/LoopHR"
+    },
+    {
+      "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+      "summary": "A new benchmark evaluates whether vision-language and instruction-based image-editing models can predict the visual outcomes of dashboard interactions, revealing that recognizing outcomes is easier than predicting them.",
+      "upvotes": 4,
+      "arxiv_id": "2612.17885",
+      "url": "https://huggingface.co/papers/2612.17885",
+      "githubRepo": "https://github.com/DabiriAghdam/DashWorld"
+    },
+    {
+      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+      "summary": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrat...",
+      "upvotes": 1,
+      "arxiv_id": "2612.14378",
+      "url": "https://huggingface.co/papers/2612.14378",
+      "githubRepo": null
+    },
+    {
+      "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+      "summary": "A latent world action model predicts control-relevant future representations and uses evidence-calibrated action generation to improve robotic manipulation under distribution shifts and challenging long-horizon, contact-sensitive tasks.",
       "upvotes": 9,
-      "arxiv_id": "2612.25282",
-      "url": "https://huggingface.co/papers/2612.25282",
-      "githubRepo": null
-    },
-    {
-      "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
-      "summary": "A benchmark infrastructure and suite for computer architecture design tasks shows that current AI coding agents outperform published baselines but not improved baselines, while AI assistance makes rigorous benchmark construction feasible for small teams.",
-      "upvotes": 2,
-      "arxiv_id": "2612.21142",
-      "url": "https://huggingface.co/papers/2612.21142",
-      "githubRepo": "https://github.com/billwang485/ArchEval-Bench"
-    },
-    {
-      "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
-      "summary": "Redesigning R3GAN's discriminator to prevent activation magnitude growth improves FID and parameter efficiency for GAN-based image generation.",
-      "upvotes": 7,
-      "arxiv_id": "2612.25388",
-      "url": "https://huggingface.co/papers/2612.25388",
-      "githubRepo": "https://github.com/brownvc/R3GAN2"
-    },
-    {
-      "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-      "summary": "Distilled Memory Evolution enables fixed language-model agents to continually improve from scientific experience by distilling unlabeled attempts into human-readable principles, yielding benchmark gains and transferable biomedical analysis improvements.",
-      "upvotes": 2,
-      "arxiv_id": "2612.24873",
-      "url": "https://huggingface.co/papers/2612.24873",
-      "githubRepo": null
-    },
-    {
-      "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
-      "summary": "PLAR distills privileged solver plans into latent multi-step lookahead and memory for vision-language agents, improving puzzle success with few latents and reinforcement learning.",
-      "upvotes": 3,
-      "arxiv_id": "2612.15943",
-      "url": "https://huggingface.co/papers/2612.15943",
-      "githubRepo": "https://github.com/AmirAbaskohi/PLAR"
+      "arxiv_id": "2612.06836",
+      "url": "https://huggingface.co/papers/2612.06836",
+      "githubRepo": "https://github.com/xieshuaiyang02/Phi-WAM"
     }
   ],
   "sources": [

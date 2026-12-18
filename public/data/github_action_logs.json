@@ -1,5 +1,48 @@
 [
   {
+    "id": "action_1797565048913_krr22",
+    "created_at": "2026-12-18T03:37:28.913Z",
+    "timestamp": "2026-12-18T03:37:28.913Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 3 new asset(s) queued",
+    "details": "Ingested 3 asset(s): LongCat Flash Lite, DeepSeek: DeepSeek V4.1 Flash 1214 (TEE), Nemotron-Personas-Malaysia. Checked health for 25 links (0 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 40796ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 3,
+      "newlyIngested": [
+        {
+          "name": "LongCat Flash Lite",
+          "type": "Model",
+          "org": "Meituan (LongCat)"
+        },
+        {
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+          "type": "Model",
+          "org": "DeepSeek AI"
+        },
+        {
+          "name": "Nemotron-Personas-Malaysia",
+          "type": "Dataset",
+          "org": "NVIDIA"
+        }
+      ],
+      "brokenLinks": 0,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 40796,
+      "runId": "50218407631",
+      "runNumber": "199",
+      "sha": "eec414e",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1797547128736_2nf8s",
     "created_at": "2026-12-17T22:38:48.736Z",
     "timestamp": "2026-12-17T22:38:48.736Z",
@@ -4011,27 +4054,6 @@
       "sha": "c7c21e8",
       "ref": "refs/heads/main",
       "workflow": "AI Radar & Ecosystem Sync"
-    }
-  },
-  {
-    "id": "action_1794918967921_58efn",
-    "created_at": "2026-11-17T12:36:07.921Z",
-    "timestamp": "2026-11-17T12:36:07.921Z",
-    "workflow": "Leaderboard Sync",
-    "action": "LEADERBOARD_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "Leaderboard Sync completed: 277 benchmarked frontier models active",
-    "details": "Ingested live flight data from Artificial Analysis and OpenRouter. Compiled into src/data/leaderboardData.ts in 426ms.",
-    "metadata": {
-      "totalModels": 277,
-      "durationMs": 426,
-      "targetFile": "src/data/leaderboardData.ts",
-      "runId": "44084504522",
-      "runNumber": "4",
-      "sha": "b8dd89f",
-      "ref": "refs/heads/main",
-      "workflow": "Leaderboard Sync"
     }
   }
 ]

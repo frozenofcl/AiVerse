@@ -1,5 +1,90 @@
 [
   {
+    "date": "2026-12-18",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
+        "name": "LongCat Flash Lite",
+        "type": "Model",
+        "summary": "Frontier NLP model by Meituan (LongCat) benchmarked on Artificial Analysis and a verified 256k Context window.",
+        "task": "NLP",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Meituan (LongCat)",
+        "size": "256k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Meituan (LongCat), featuring native 256k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/longcat-flash-lite",
+        "benchmarks": "Context Window: 256k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/longcat-flash-lite",
+        "citations": [
+          {
+            "text": "LongCat Flash Lite on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/longcat-flash-lite"
+          },
+          {
+            "text": "LongCat Flash Lite Inference Providers",
+            "url": "https://artificialanalysis.ai/models/longcat-flash-lite/providers"
+          }
+        ],
+        "description": "Frontier NLP model by Meituan (LongCat) benchmarked on Artificial Analysis and a verified 256k Context window."
+      },
+      {
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+        "type": "Model",
+        "summary": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use.",
+        "task": "AI Coding",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "DeepSeek AI",
+        "size": "1049k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"deepseek/deepseek-v4.1-flash-1214:tee\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
+        "citations": [
+          {
+            "text": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE) on OpenRouter",
+            "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee"
+          }
+        ],
+        "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use."
+      },
+      {
+        "name": "Nemotron-Personas-Malaysia",
+        "type": "Dataset",
+        "summary": "Nemotron-Personas-Malaysia Pendekatan AI Kompaun terhadap persona yang berasaskan taburan dunia sebenar. A compound AI approach to personas grounded in real-world distributions. Gambaran Keseluruhan (Overview) Nemotron-Personas-Malaysia ialah set data sumber terbuka (CC BY 4.0) yang mengandungi persona janaan sintetik yang berasaskan taburan demografi, geografi dan ciri-ciri personaliti sebenar di Malaysia. Set data ini dibangunkan untuk… See the full description on the dataset page:.",
+        "task": "NLP",
+        "license": "CC-BY-4.0",
+        "year": 2026,
+        "org": "NVIDIA",
+        "size": "100K<n<1M",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"nvidia/Nemotron-Personas-Malaysia\")",
+        "benchmarks": "Hugging Face Likes: 42, Downloads: 281",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Malaysia",
+        "citations": [
+          {
+            "text": "nvidia/Nemotron-Personas-Malaysia on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Malaysia"
+          }
+        ],
+        "description": "Nemotron-Personas-Malaysia Pendekatan AI Kompaun terhadap persona yang berasaskan taburan dunia sebenar. A compound AI approach to personas grounded in real-world distributions. Gambaran Keseluruhan (Overview) Nemotron-Personas-Malaysia ialah set data sumber terbuka (CC BY 4.0) yang mengandungi persona janaan sintetik yang berasaskan taburan demografi, geografi dan ciri-ciri personaliti sebenar di Malaysia. Set data ini dibangunkan untuk… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "status": "queued_in_review_list",
     "assets": [
@@ -8434,37 +8519,6 @@
         "popular": false,
         "approved": true,
         "description": "Open-weights NLP model developed by Ricursive AI.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-05",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "Mage-VL-Cowork",
-        "org": "Microsoft",
-        "type": "Model",
-        "task": "Multimodal",
-        "license": "Apache-2.0",
-        "year": 2026,
-        "size": "Open Weights",
-        "summary": "Open-weights Multimodal model developed by Microsoft.",
-        "architecture": "Microsoft image text to text architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"microsoft/Mage-VL-Cowork\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"microsoft/Mage-VL-Cowork\")",
-        "benchmarks": "Trending Score: 166, Likes: 183, Downloads: 1,973",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/microsoft/Mage-VL-Cowork",
-        "citations": [
-          {
-            "url": "https://huggingface.co/microsoft/Mage-VL-Cowork",
-            "text": "microsoft/Mage-VL-Cowork on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights Multimodal model developed by Microsoft.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

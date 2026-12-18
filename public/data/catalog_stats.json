@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T22:38:03.715Z",
+  "timestamp": "2026-12-18T03:36:49.343Z",
   "totalEntries": 569,
   "popularEntries": 300,
   "totalUsers": 10,
@@ -85,27 +85,27 @@
     "Sustainable Use License": 1
   },
   "toolOfTheDay": {
-    "name": "DeepSeek-R1",
+    "name": "DeepSeek-R1-Distill-Qwen-32B",
     "org": "DeepSeek AI",
     "type": "Model",
     "task": "NLP",
     "license": "MIT",
     "year": 2025,
-    "size": "671B (37B active)",
-    "summary": "Breakthrough open-weights reasoning model trained via large-scale reinforcement learning (RL) without supervised fine-tuning, rivaling top proprietary reasoning models.",
-    "architecture": "DeepSeek-V3 Base + Large-scale Multi-Stage RL with self-verification reasoning.",
-    "usage": "from openai import OpenAI\r\nclient = OpenAI(api_key=\"YOUR_KEY\", base_url=\"https://api.deepseek.com\")\r\nresponse = client.chat.completions.create(\r\n  model=\"deepseek-reasoner\",\r\n  messages=[{\"role\": \"user\", \"content\": \"Solve: What is the sum of integers from 1 to 100?\"}]\r\n)",
-    "benchmarks": "AIME 2024: 79.8%, MATH-500: 97.3%, Codeforces: 96.3 percentile",
-    "limitations": "Outputs lengthy reasoning chains which increase token consumption and response latency.",
-    "url": "https://www.deepseek.com",
+    "size": "32B params",
+    "summary": "Dense 32B reasoning model distilled from DeepSeek-R1 onto Qwen2.5-32B, delivering top-tier mathematical and coding logic on consumer hardware.",
+    "architecture": "Qwen2.5-32B backbone fine-tuned on 800k DeepSeek-R1 reasoning trajectories.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/DeepSeek-R1-Distill-Qwen-32B\", device_map=\"auto\")",
+    "benchmarks": "AIME 2024: 72.6%, MATH-500: 94.3%, LiveCodeBench: 57.2%",
+    "limitations": "Higher resource consumption than 8B models; requires ~20GB VRAM with 4-bit quantization.",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
     "citations": [
       {
-        "url": "https://arxiv.org/abs/2501.12948",
-        "text": "DeepSeek-R1 Technical Report"
+        "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+        "text": "DeepSeek-R1 Distillation"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "Breakthrough open-weights reasoning model trained via large-scale reinforcement learning (RL) without supervised fine-tuning, rivaling top proprietary reasoning models."
+    "description": "Dense 32B reasoning model distilled from DeepSeek-R1 onto Qwen2.5-32B, delivering top-tier mathematical and coding logic on consumer hardware."
   }
 }
