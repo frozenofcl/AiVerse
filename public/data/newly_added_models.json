@@ -4,6 +4,66 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "Ministral 3 3B",
+        "type": "Model",
+        "summary": "Frontier NLP model by Mistral AI benchmarked on Artificial Analysis and a verified 256k Context window.",
+        "task": "NLP",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Mistral AI",
+        "size": "256k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Mistral AI, featuring native 256k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/ministral-3-3b",
+        "benchmarks": "Context Window: 256k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/ministral-3-3b",
+        "citations": [
+          {
+            "text": "Ministral 3 3B on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/ministral-3-3b"
+          },
+          {
+            "text": "Ministral 3 3B Inference Providers",
+            "url": "https://artificialanalysis.ai/models/ministral-3-3b/providers"
+          }
+        ],
+        "description": "Frontier NLP model by Mistral AI benchmarked on Artificial Analysis and a verified 256k Context window."
+      },
+      {
+        "name": "Prime Intellect: INTELLECT-4",
+        "type": "Model",
+        "summary": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work.",
+        "task": "NLP",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "prime-intellect",
+        "size": "1049k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"prime-intellect/intellect-4\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/prime-intellect/intellect-4",
+        "citations": [
+          {
+            "text": "Prime Intellect: INTELLECT-4 on OpenRouter",
+            "url": "https://openrouter.ai/prime-intellect/intellect-4"
+          }
+        ],
+        "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "Motif-2-12.7B-Reasoning",
         "type": "Model",
         "summary": "Frontier Research model by Motif Technologies benchmarked on Artificial Analysis and a verified 128k Context window.",
@@ -8754,37 +8814,6 @@
         "popular": false,
         "approved": true,
         "description": "Open dataset of millions of chess board positions annotated with deep Stockfish engine evaluations by Lichess.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "TwIL-8B",
-        "org": "webAI",
-        "type": "Model",
-        "task": "NLP",
-        "license": "Open Weights",
-        "year": 2026,
-        "size": "8B params",
-        "summary": "Open-weights NLP model developed by webAI.",
-        "architecture": "webAI-Official text generation architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"webAI-Official/TwIL-8B\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"webAI-Official/TwIL-8B\")",
-        "benchmarks": "Trending Score: 168, Likes: 170, Downloads: 8,209",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/webAI-Official/TwIL-8B",
-        "citations": [
-          {
-            "url": "https://huggingface.co/webAI-Official/TwIL-8B",
-            "text": "webAI-Official/TwIL-8B on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights NLP model developed by webAI.",
         "submitted_by": "daily-pulse-bot"
       }
     ]
