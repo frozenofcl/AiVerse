@@ -1,46 +1,53 @@
-# ⚡ AiVerse AI Radar (2026-12-18)
+# ⚡ AiVerse AI Radar (2026-12-19)
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Fri, 18 Dec 2026 22:35:51 GMT`*
+*Last Synchronized: `Sat, 19 Dec 2026 03:31:24 GMT`*
 
 ---
 
-## 📥 Newly Queued Assets for Review (3)
+## 📥 Newly Queued Assets for Review (4)
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Nova 2.0 Lite** (`Model` • *Amazon Web Services*)
-> Frontier Research model by Amazon Web Services benchmarked on Artificial Analysis and a verified 1000k Context window.
+### **Motif-2-12.7B-Reasoning** (`Model` • *Motif Technologies*)
+> Frontier Research model by Motif Technologies benchmarked on Artificial Analysis and a verified 128k Context window.
 
 - 🏷️ **Domain & License**: `Research` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1000k Context, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/nova-2-0-lite](https://artificialanalysis.ai/models/nova-2-0-lite)
+- ⚡ **Metrics**: `Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/motif-2-12-7b-reasoning](https://artificialanalysis.ai/models/motif-2-12-7b-reasoning)
 
-### **Nex-IC** (`Model` • *Nex AGI*)
-> Nex-IC is a multimodal agentic model from Nex-AGI, built on DeepSeek-V4.1-Flash-1017 for the semiconductor industry.
+### **Ling 3.1 Flash** (`Model` • *InclusionAI*)
+> Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.
 
-- 🏷️ **Domain & License**: `Multimodal` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 262k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/nex-agi/nex-ic](https://openrouter.ai/nex-agi/nex-ic)
+- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/inclusionai/ling-3.1-flash](https://openrouter.ai/inclusionai/ling-3.1-flash)
 
-### **NemoChonk-Flash-422B-A24B-Preview** (`Model` • *Mistral AI*)
-> Open-weights Multimodal model developed by Mistral AI (422B params).
+### **caramel-2** (`Model` • *naklecha*)
+> Open-weights Audio model developed by naklecha.
 
-- 🏷️ **Domain & License**: `Multimodal` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 522, Downloads: 1,840`
-- 🔗 **Resource Link**: [https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)
+- 🏷️ **Domain & License**: `Audio` • `Apache-2.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 278, Downloads: 3,690`
+- 🔗 **Resource Link**: [https://huggingface.co/naklecha/caramel-2](https://huggingface.co/naklecha/caramel-2)
+
+### **cybersec-master-dataset** (`Dataset` • *Voidreaper2026*)
+> Cybersecurity Master Instruction Dataset Overview A large-scale cybersecurity instruction-tuning dataset in ShareGPT conversational format, assembled from multiple authoritative open sources and deduplicated. At 1,807,941 deduplicated records, this appears to be one of the larger cybersecurity LLM fine-tuning / instruction-style datasets on Hugging Face, and likely among the larger broad vulnerability-intelligence corpora in conversational/instruction format. It… See the full description on the dataset page:.
+
+- 🏷️ **Domain & License**: `NLP` • `Apache-2.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 291, Downloads: 1,035`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/Voidreaper2026/cybersec-master-dataset](https://huggingface.co/datasets/Voidreaper2026/cybersec-master-dataset)
 
 ---
 
 ## 🌟 Featured AI Tool of the Day
-### **DeepSeek-R1-Distill-Qwen-32B** (`Model` • *DeepSeek AI*)
-> Dense 32B reasoning model distilled from DeepSeek-R1 onto Qwen2.5-32B, delivering top-tier mathematical and coding logic on consumer hardware.
+### **DeepSeek-V2** (`Model` • *DeepSeek AI*)
+> DeepSeek's efficient MoE model with 236B total parameters but only 21B active, offering GPT-4 class performance at dramatically lower inference cost.
 
-- 🏛️ **Architecture**: Qwen2.5-32B backbone fine-tuned on 800k DeepSeek-R1 reasoning trajectories.
-- ⚡ **Benchmarks**: `AIME 2024: 72.6%, MATH-500: 94.3%, LiveCodeBench: 57.2%`
-- 🏷️ **Domain & License**: `NLP` • `MIT` (Released: 2025)
-- 🔗 **Resource Link**: [https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B)
+- 🏛️ **Architecture**: Multi-head Latent Attention (MLA) + DeepSeekMoE architecture.
+- ⚡ **Benchmarks**: `MMLU: 78.5%, strong on math and code`
+- 🏷️ **Domain & License**: `NLP` • `DeepSeek License` (Released: 2024)
+- 🔗 **Resource Link**: [https://www.deepseek.com/](https://www.deepseek.com/)
 
 ---
 ## 🔥 Multi-Platform AI Model Radar
@@ -54,10 +61,10 @@
 | **Gemini Helium Latest** | `OpenRouter` | ~google (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/~google/gemini-helium-latest) |
 | **Gemini Helium** | `OpenRouter` | Google DeepMind (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/google/gemini-helium) |
 | **Mistral 5 Flash** | `OpenRouter` | Mistral AI (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/mistralai/mistral-5-flash) |
-| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 3,789 · 📥 90,338 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 1,426 · 📥 6,081 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 10,557 · 📥 403,520 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| **ACE-Music/ACE-Music-V1-Flash** | `Hugging Face` | ACE-Music (text-to-audio) | ❤️ 1,130 · 📥 9,944 | [View](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
+| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 3,855 · 📥 90,338 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 1,497 · 📥 6,081 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 10,604 · 📥 403,520 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **ACE-Music/ACE-Music-V1-Flash** | `Hugging Face` | ACE-Music (text-to-audio) | ❤️ 1,154 · 📥 9,944 | [View](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
 
 
 ---
@@ -67,11 +74,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning** | 👍 1 | Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator. | [Read](https://huggingface.co/papers/2612.22924) |
+| **Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety** | 👍 0 | Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts ... | [Read](https://huggingface.co/papers/2612.23707) |
+| **Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning** | 👍 2 | Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator. | [Read](https://huggingface.co/papers/2612.22924) |
 | **BSM Atlas: Forces and Matter Beyond the Standard Model** | 👍 1 | Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.or... | [Read](https://huggingface.co/papers/2612.27739) |
-| **Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis** | 👍 6 | A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results. | [Read](https://huggingface.co/papers/2612.28290) |
-| **Benchmarking Embodied Fluid Intelligence** | 👍 6 | We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person pers... | [Read](https://huggingface.co/papers/2612.29393) |
-| **FEAL: The First Exam for Agentic Laboratories** | 👍 12 | AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now... | [Read](https://huggingface.co/papers/2612.25628) |
+| **Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis** | 👍 8 | A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results. | [Read](https://huggingface.co/papers/2612.28290) |
+| **Benchmarking Embodied Fluid Intelligence** | 👍 7 | We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person pers... | [Read](https://huggingface.co/papers/2612.29393) |
 
 
 ---
@@ -84,7 +91,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `25/25` healthy verified (`0` flagged / timed out)
+- **Sample Link Health Check**: `21/25` healthy verified (`4` flagged / timed out)
 - **Dependency Security**: `44` advisories flagged across `578` dependencies (`3` critical, `26` high)
 
 ---

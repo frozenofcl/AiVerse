@@ -1,7 +1,28 @@
 {
-  "timestamp": "2026-12-18T22:34:57.310Z",
+  "timestamp": "2026-12-19T03:30:44.534Z",
   "checked": 25,
-  "healthy": 25,
-  "broken": 0,
-  "issues": []
+  "healthy": 21,
+  "broken": 4,
+  "issues": [
+    {
+      "name": "Midjourney v6",
+      "url": "https://www.midjourney.com/",
+      "status": 403
+    },
+    {
+      "name": "Leonardo.ai",
+      "url": "https://leonardo.ai",
+      "status": 403
+    },
+    {
+      "name": "GPT-3.5 Turbo",
+      "url": "https://platform.openai.com/docs/models/gpt-3-5-turbo",
+      "status": 404
+    },
+    {
+      "name": "Google Antigravity",
+      "url": "https://deepmind.google/technologies/antigravity",
+      "status": 404
+    }
+  ]
 }

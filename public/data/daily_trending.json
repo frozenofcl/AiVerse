@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T22:34:57.171Z",
+  "timestamp": "2026-12-19T03:30:44.232Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 3789,
+      "likes": 3855,
       "downloads": 90338,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -67,7 +67,7 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 1426,
+      "likes": 1497,
       "downloads": 6081,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -76,7 +76,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 10557,
+      "likes": 10604,
       "downloads": 403520,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -85,7 +85,7 @@
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "author": "ACE-Music",
-      "likes": 1130,
+      "likes": 1154,
       "downloads": 9944,
       "pipeline_tag": "text-to-audio",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
@@ -94,9 +94,17 @@
   ],
   "papers": [
     {
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts ...",
+      "upvotes": 0,
+      "arxiv_id": "2612.23707",
+      "url": "https://huggingface.co/papers/2612.23707",
+      "githubRepo": "https://github.com/facebookresearch/parry"
+    },
+    {
       "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
       "summary": "Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator.",
-      "upvotes": 1,
+      "upvotes": 2,
       "arxiv_id": "2612.22924",
       "url": "https://huggingface.co/papers/2612.22924",
       "githubRepo": "https://github.com/facebookresearch/surround"
@@ -112,7 +120,7 @@
     {
       "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
       "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
-      "upvotes": 6,
+      "upvotes": 8,
       "arxiv_id": "2612.28290",
       "url": "https://huggingface.co/papers/2612.28290",
       "githubRepo": "https://github.com/cirrus-agents/cirrus-search"
@@ -120,18 +128,10 @@
     {
       "title": "Benchmarking Embodied Fluid Intelligence",
       "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person pers...",
-      "upvotes": 6,
+      "upvotes": 7,
       "arxiv_id": "2612.29393",
       "url": "https://huggingface.co/papers/2612.29393",
       "githubRepo": "https://github.com/apple-aiml-research/ml-flint"
-    },
-    {
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now...",
-      "upvotes": 12,
-      "arxiv_id": "2612.25628",
-      "url": "https://huggingface.co/papers/2612.25628",
-      "githubRepo": null
     }
   ],
   "sources": [

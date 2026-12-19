@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-18)
+### ⚡ AiVerse AI Radar (2026-12-19)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Nova 2.0 Lite** (`Model`), **Nex-IC** (`Model`), **NemoChonk-Flash-422B-A24B-Preview** (`Model`) |
-| 🌟 **Tool of the Day** | **DeepSeek-R1-Distill-Qwen-32B** (DeepSeek AI) — [Explore](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) |
+| 📥 **Queued for Review** | **Motif-2-12.7B-Reasoning** (`Model`), **Ling 3.1 Flash** (`Model`), **caramel-2** (`Model`), **cybersec-master-dataset** (`Dataset`) |
+| 🌟 **Tool of the Day** | **DeepSeek-V2** (DeepSeek AI) — [Explore](https://www.deepseek.com/) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Surround: Camera-Controllable 360° Video Generatio...](https://huggingface.co/papers/2612.22924) |
-| 🛡️ **Catalog Links Checked** | **25/25** operational |
-| 🕒 **Last Synchronized** | `Fri, 18 Dec 2026 22:35:51 GMT` |
+| 📜 **Top Daily Paper** | [Playing the Long Game: Adversarial Self-Play for M...](https://huggingface.co/papers/2612.23707) |
+| 🛡️ **Catalog Links Checked** | **21/25** operational |
+| 🕒 **Last Synchronized** | `Sat, 19 Dec 2026 03:31:24 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

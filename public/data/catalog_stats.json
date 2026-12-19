@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T22:34:57.165Z",
+  "timestamp": "2026-12-19T03:30:44.228Z",
   "totalEntries": 569,
   "popularEntries": 300,
   "totalUsers": 10,
@@ -85,27 +85,27 @@
     "Sustainable Use License": 1
   },
   "toolOfTheDay": {
-    "name": "DeepSeek-R1-Distill-Qwen-32B",
+    "name": "DeepSeek-V2",
     "org": "DeepSeek AI",
     "type": "Model",
     "task": "NLP",
-    "license": "MIT",
-    "year": 2025,
-    "size": "32B params",
-    "summary": "Dense 32B reasoning model distilled from DeepSeek-R1 onto Qwen2.5-32B, delivering top-tier mathematical and coding logic on consumer hardware.",
-    "architecture": "Qwen2.5-32B backbone fine-tuned on 800k DeepSeek-R1 reasoning trajectories.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/DeepSeek-R1-Distill-Qwen-32B\", device_map=\"auto\")",
-    "benchmarks": "AIME 2024: 72.6%, MATH-500: 94.3%, LiveCodeBench: 57.2%",
-    "limitations": "Higher resource consumption than 8B models; requires ~20GB VRAM with 4-bit quantization.",
-    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+    "license": "DeepSeek License",
+    "year": 2024,
+    "size": "236B total (21B active)",
+    "summary": "DeepSeek's efficient MoE model with 236B total parameters but only 21B active, offering GPT-4 class performance at dramatically lower inference cost.",
+    "architecture": "Multi-head Latent Attention (MLA) + DeepSeekMoE architecture.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\ntokenizer = AutoTokenizer.from_pretrained(\"deepseek-ai/DeepSeek-V2\")\r\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/DeepSeek-V2\", trust_remote_code=True)",
+    "benchmarks": "MMLU: 78.5%, strong on math and code",
+    "limitations": "Complex MoE deployment, license restricts certain commercial uses.",
+    "url": "https://www.deepseek.com/",
     "citations": [
       {
-        "url": "https://github.com/deepseek-ai/DeepSeek-R1",
-        "text": "DeepSeek-R1 Distillation"
+        "url": "https://arxiv.org/abs/2405.04434",
+        "text": "DeepSeek-V2 Paper"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "Dense 32B reasoning model distilled from DeepSeek-R1 onto Qwen2.5-32B, delivering top-tier mathematical and coding logic on consumer hardware."
+    "description": "DeepSeek's efficient MoE model with 236B total parameters but only 21B active, offering GPT-4 class performance at dramatically lower inference cost."
   }
 }
