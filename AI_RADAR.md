@@ -2,27 +2,41 @@
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Sat, 19 Dec 2026 10:26:43 GMT`*
+*Last Synchronized: `Sat, 19 Dec 2026 16:24:49 GMT`*
 
 ---
 
-## 📥 Newly Queued Assets for Review (2)
+## 📥 Newly Queued Assets for Review (4)
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Ministral 3 3B** (`Model` • *Mistral AI*)
-> Frontier NLP model by Mistral AI benchmarked on Artificial Analysis and a verified 256k Context window.
+### **Beam 1.0** (`Model` • *Reflection AI*)
+> Frontier Research model by Reflection AI benchmarked on Artificial Analysis with an Intelligence Index of 15.4 and a verified 1049k Context window.
 
-- 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Context Window: 256k Context, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/ministral-3-3b](https://artificialanalysis.ai/models/ministral-3-3b)
+- 🏷️ **Domain & License**: `Research` • `Open Weights` (2026)
+- ⚡ **Metrics**: `Context Window: 1049k Context, Intelligence Index: 15.4, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/reflection-beam](https://artificialanalysis.ai/models/reflection-beam)
 
-### **Prime Intellect: INTELLECT-4** (`Model` • *prime-intellect*)
-> INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work.
+### **Muse Glimmer 1.5** (`Model` • *Meta AI*)
+> Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU.
 
-- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
+- 🏷️ **Domain & License**: `AI Coding` • `Proprietary` (2026)
 - ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/prime-intellect/intellect-4](https://openrouter.ai/prime-intellect/intellect-4)
+- 🔗 **Resource Link**: [https://openrouter.ai/meta/muse-glimmer-1.5](https://openrouter.ai/meta/muse-glimmer-1.5)
+
+### **Muse-Glimmer-1.5-30B** (`Model` • *Meta AI*)
+> Open-weights Multimodal model developed by Meta AI (30B params).
+
+- 🏷️ **Domain & License**: `Multimodal` • `Apache-2.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 623, Downloads: 4,645`
+- 🔗 **Resource Link**: [https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)
+
+### **cyberplayground** (`Dataset` • *cyberplayground-bench*)
+> CyberPlayground A controllable benchmark for repository-level agentic vulnerability discovery Code and documentation (GitHub) · Paper (arXiv) · Website CyberPlayground places 501 validated vulnerabilities in 90 real open-source projects and asks an agent to audit each one blind: it is not told whether a vulnerability exists, how many, of what type, or where. This repository holds the task data. The table in the viewer above is the task list (tasks.jsonl… See the full description on the dataset page:.
+
+- 🏷️ **Domain & License**: `AI Coding` • `Open Data` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 39, Downloads: 969`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/cyberplayground-bench/cyberplayground](https://huggingface.co/datasets/cyberplayground-bench/cyberplayground)
 
 ---
 
@@ -47,10 +61,10 @@
 | **Prime Intellect: INTELLECT-4** | `OpenRouter` | prime-intellect (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/prime-intellect/intellect-4) |
 | **Muse Glimmer 1.5** | `OpenRouter` | Meta AI (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/meta/muse-glimmer-1.5) |
 | **Gemini Helium Latest** | `OpenRouter` | ~google (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/~google/gemini-helium-latest) |
-| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 3,915 · 📥 90,338 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 1,561 · 📥 6,081 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 10,638 · 📥 403,520 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| **ACE-Music/ACE-Music-V1-Flash** | `Hugging Face` | ACE-Music (text-to-audio) | ❤️ 1,170 · 📥 9,944 | [View](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
+| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 3,976 · 📥 110,420 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 1,646 · 📥 15,516 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 10,680 · 📥 423,983 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **meta-models/Muse-Glimmer-1.5-30B** | `Hugging Face` | Meta AI (image-text-to-text) | ❤️ 623 · 📥 4,645 | [View](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
 
 
 ---
@@ -61,10 +75,10 @@
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
 | **Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety** | 👍 0 | Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts ... | [Read](https://huggingface.co/papers/2612.23707) |
-| **Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning** | 👍 2 | Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator. | [Read](https://huggingface.co/papers/2612.22924) |
+| **Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning** | 👍 3 | Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator. | [Read](https://huggingface.co/papers/2612.22924) |
 | **BSM Atlas: Forces and Matter Beyond the Standard Model** | 👍 1 | Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.or... | [Read](https://huggingface.co/papers/2612.27739) |
-| **Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis** | 👍 9 | A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results. | [Read](https://huggingface.co/papers/2612.28290) |
-| **Benchmarking Embodied Fluid Intelligence** | 👍 7 | We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person pers... | [Read](https://huggingface.co/papers/2612.29393) |
+| **Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis** | 👍 11 | A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results. | [Read](https://huggingface.co/papers/2612.28290) |
+| **Benchmarking Embodied Fluid Intelligence** | 👍 8 | We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person pers... | [Read](https://huggingface.co/papers/2612.29393) |
 
 
 ---

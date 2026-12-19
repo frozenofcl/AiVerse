@@ -1,5 +1,113 @@
 [
   {
+    "name": "cyberplayground",
+    "type": "Dataset",
+    "summary": "CyberPlayground A controllable benchmark for repository-level agentic vulnerability discovery Code and documentation (GitHub) · Paper (arXiv) · Website CyberPlayground places 501 validated vulnerabilities in 90 real open-source projects and asks an agent to audit each one blind: it is not told whether a vulnerability exists, how many, of what type, or where. This repository holds the task data. The table in the viewer above is the task list (tasks.jsonl… See the full description on the dataset page:.",
+    "task": "AI Coding",
+    "license": "Open Data",
+    "year": 2026,
+    "org": "cyberplayground-bench",
+    "size": "n<1K",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"cyberplayground-bench/cyberplayground\")",
+    "benchmarks": "Hugging Face Likes: 39, Downloads: 969",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/cyberplayground-bench/cyberplayground",
+    "citations": [
+      {
+        "text": "cyberplayground-bench/cyberplayground on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/cyberplayground-bench/cyberplayground"
+      }
+    ],
+    "description": "CyberPlayground A controllable benchmark for repository-level agentic vulnerability discovery Code and documentation (GitHub) · Paper (arXiv) · Website CyberPlayground places 501 validated vulnerabilities in 90 real open-source projects and asks an agent to audit each one blind: it is not told whether a vulnerability exists, how many, of what type, or where. This repository holds the task data. The table in the viewer above is the task list (tasks.jsonl… See the full description on the dataset page:.",
+    "created_at": "2026-12-19T16:24:01.121Z"
+  },
+  {
+    "name": "Muse-Glimmer-1.5-30B",
+    "type": "Model",
+    "summary": "Open-weights Multimodal model developed by Meta AI (30B params).",
+    "task": "Multimodal",
+    "license": "Apache-2.0",
+    "year": 2026,
+    "org": "Meta AI",
+    "size": "30B params",
+    "architecture": "Meta AI image text to text architecture with open weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"meta-models/Muse-Glimmer-1.5-30B\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"meta-models/Muse-Glimmer-1.5-30B\")",
+    "benchmarks": "Hugging Face Likes: 623, Downloads: 4,645",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "citations": [
+      {
+        "text": "meta-models/Muse-Glimmer-1.5-30B on Hugging Face",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+      }
+    ],
+    "description": "Open-weights Multimodal model developed by Meta AI (30B params).",
+    "created_at": "2026-12-19T16:24:01.121Z"
+  },
+  {
+    "name": "Muse Glimmer 1.5",
+    "type": "Model",
+    "summary": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU.",
+    "task": "AI Coding",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Meta AI",
+    "size": "1049k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"meta/muse-glimmer-1.5\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+    "citations": [
+      {
+        "text": "Muse Glimmer 1.5 on OpenRouter",
+        "url": "https://openrouter.ai/meta/muse-glimmer-1.5"
+      }
+    ],
+    "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU.",
+    "created_at": "2026-12-19T16:24:01.121Z"
+  },
+  {
+    "name": "Beam 1.0",
+    "type": "Model",
+    "summary": "Frontier Research model by Reflection AI benchmarked on Artificial Analysis with an Intelligence Index of 15.4 and a verified 1049k Context window.",
+    "task": "Research",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "Reflection AI",
+    "size": "1049k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by Reflection AI, featuring native 1049k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/reflection-beam",
+    "benchmarks": "Context Window: 1049k Context, Intelligence Index: 15.4, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/reflection-beam",
+    "citations": [
+      {
+        "text": "Beam 1.0 on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/reflection-beam"
+      },
+      {
+        "text": "Beam 1.0 Inference Providers",
+        "url": "https://artificialanalysis.ai/models/reflection-beam/providers"
+      }
+    ],
+    "description": "Frontier Research model by Reflection AI benchmarked on Artificial Analysis with an Intelligence Index of 15.4 and a verified 1049k Context window.",
+    "created_at": "2026-12-19T16:24:01.121Z"
+  },
+  {
     "name": "Prime Intellect: INTELLECT-4",
     "type": "Model",
     "summary": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work.",

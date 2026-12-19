@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T10:25:47.725Z",
+  "timestamp": "2026-12-19T16:24:01.143Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,8 +58,8 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 3915,
-      "downloads": 90338,
+      "likes": 3976,
+      "downloads": 110420,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face"
@@ -67,8 +67,8 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 1561,
-      "downloads": 6081,
+      "likes": 1646,
+      "downloads": 15516,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face"
@@ -76,19 +76,19 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 10638,
-      "downloads": 403520,
+      "likes": 10680,
+      "downloads": 423983,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
     },
     {
-      "id": "ACE-Music/ACE-Music-V1-Flash",
-      "author": "ACE-Music",
-      "likes": 1170,
-      "downloads": 9944,
-      "pipeline_tag": "text-to-audio",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "author": "Meta AI",
+      "likes": 623,
+      "downloads": 4645,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "source": "Hugging Face"
     }
   ],
@@ -104,7 +104,7 @@
     {
       "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
       "summary": "Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator.",
-      "upvotes": 2,
+      "upvotes": 3,
       "arxiv_id": "2612.22924",
       "url": "https://huggingface.co/papers/2612.22924",
       "githubRepo": "https://github.com/facebookresearch/surround"
@@ -120,7 +120,7 @@
     {
       "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
       "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
-      "upvotes": 9,
+      "upvotes": 11,
       "arxiv_id": "2612.28290",
       "url": "https://huggingface.co/papers/2612.28290",
       "githubRepo": "https://github.com/cirrus-agents/cirrus-search"
@@ -128,7 +128,7 @@
     {
       "title": "Benchmarking Embodied Fluid Intelligence",
       "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person pers...",
-      "upvotes": 7,
+      "upvotes": 8,
       "arxiv_id": "2612.29393",
       "url": "https://huggingface.co/papers/2612.29393",
       "githubRepo": "https://github.com/apple-aiml-research/ml-flint"
