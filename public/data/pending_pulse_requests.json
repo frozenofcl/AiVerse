@@ -1,5 +1,61 @@
 [
   {
+    "name": "Z.ai: GLM 5.3 Prime",
+    "type": "Model",
+    "summary": "GLM-5.3-Prime is the high-speed variant of Z.ai's GLM-5.3, inheriting its full capabilities while delivering 1.5–2× the output throughput through inference acceleration.",
+    "task": "NLP",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "z-ai",
+    "size": "1000k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1000k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"z-ai/glm-5.3-prime\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1000k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/z-ai/glm-5.3-prime",
+    "citations": [
+      {
+        "text": "Z.ai: GLM 5.3 Prime on OpenRouter",
+        "url": "https://openrouter.ai/z-ai/glm-5.3-prime"
+      }
+    ],
+    "description": "GLM-5.3-Prime is the high-speed variant of Z.ai's GLM-5.3, inheriting its full capabilities while delivering 1.5–2× the output throughput through inference acceleration.",
+    "created_at": "2026-12-20T07:29:10.190Z"
+  },
+  {
+    "name": "NVIDIA Nemotron Nano 12B v2 VL",
+    "type": "Model",
+    "summary": "Frontier Multimodal model by NVIDIA benchmarked on Artificial Analysis and a verified 128k Context window.",
+    "task": "Multimodal",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "NVIDIA",
+    "size": "128k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by NVIDIA, featuring native 128k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/nvidia-nemotron-nano-12b-v2-vl",
+    "benchmarks": "Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/nvidia-nemotron-nano-12b-v2-vl",
+    "citations": [
+      {
+        "text": "NVIDIA Nemotron Nano 12B v2 VL on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/nvidia-nemotron-nano-12b-v2-vl"
+      },
+      {
+        "text": "NVIDIA Nemotron Nano 12B v2 VL Inference Providers",
+        "url": "https://artificialanalysis.ai/models/nvidia-nemotron-nano-12b-v2-vl/providers"
+      }
+    ],
+    "description": "Frontier Multimodal model by NVIDIA benchmarked on Artificial Analysis and a verified 128k Context window.",
+    "created_at": "2026-12-20T07:29:10.190Z"
+  },
+  {
     "name": "nexustrade-aurora-executor-v1",
     "type": "Dataset",
     "summary": "Aurora-R1 Multi-Role Trading Agent & Offline GRPO Dataset Complete open training, rollout, and out-of-sample evaluation bundle behind Aurora-R1 — including redistributable CC-BY-4.0 market data and the MIT nexustrade Python SDK so anyone can reproduce every benchmark on a laptop. Contents What is in this dataset? Dataset structure Reproduce every benchmark using this dataset Leakage audit, disclosures & privacy gates Market data provenance &… See the full description on the dataset page:.",

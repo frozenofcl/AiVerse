@@ -1,1 +1,1 @@
-Gemma 4 26B A4B
+NVIDIA Nemotron Nano 12B v2 VL

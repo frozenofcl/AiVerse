@@ -1,18 +1,7 @@
 {
-  "timestamp": "2026-12-20T00:21:23.951Z",
+  "timestamp": "2026-12-20T07:29:10.488Z",
   "checked": 25,
-  "healthy": 23,
-  "broken": 2,
-  "issues": [
-    {
-      "name": "Lovable.dev",
-      "url": "https://lovable.dev",
-      "status": 403
-    },
-    {
-      "name": "GPT-4o",
-      "url": "https://openai.com/chatgpt",
-      "status": 404
-    }
-  ]
+  "healthy": 25,
+  "broken": 0,
+  "issues": []
 }
