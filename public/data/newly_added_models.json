@@ -4,6 +4,116 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "Magistral Small 1.2",
+        "type": "Model",
+        "summary": "Frontier Research model by Mistral AI benchmarked on Artificial Analysis and a verified 128k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Mistral AI",
+        "size": "128k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Mistral AI, featuring native 128k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/magistral-small-2509",
+        "benchmarks": "Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/magistral-small-2509",
+        "citations": [
+          {
+            "text": "Magistral Small 1.2 on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/magistral-small-2509"
+          },
+          {
+            "text": "Magistral Small 1.2 Inference Providers",
+            "url": "https://artificialanalysis.ai/models/magistral-small-2509/providers"
+          }
+        ],
+        "description": "Frontier Research model by Mistral AI benchmarked on Artificial Analysis and a verified 128k Context window."
+      },
+      {
+        "name": "AionLabs: Aion 3.5 Mini",
+        "type": "Model",
+        "summary": "Aion 3.5 Mini is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models.",
+        "task": "NLP",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "aion-labs",
+        "size": "262k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 262k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"aion-labs/aion-3.5-mini\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 262k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/aion-labs/aion-3.5-mini",
+        "citations": [
+          {
+            "text": "AionLabs: Aion 3.5 Mini on OpenRouter",
+            "url": "https://openrouter.ai/aion-labs/aion-3.5-mini"
+          }
+        ],
+        "description": "Aion 3.5 Mini is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models."
+      },
+      {
+        "name": "Mistral-5-Nano-Basalt",
+        "type": "Model",
+        "summary": "Open-weights NLP model developed by jesdga.",
+        "task": "NLP",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "jesdga",
+        "size": "Open Weights",
+        "architecture": "jesdga transformer architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"jesdga/Mistral-5-Nano-Basalt\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"jesdga/Mistral-5-Nano-Basalt\")",
+        "benchmarks": "Hugging Face Likes: 245, Downloads: 437,163",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
+        "citations": [
+          {
+            "text": "jesdga/Mistral-5-Nano-Basalt on Hugging Face",
+            "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt"
+          }
+        ],
+        "description": "Open-weights NLP model developed by jesdga."
+      },
+      {
+        "name": "MALiBU3D",
+        "type": "Dataset",
+        "summary": "MALiBU3D A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding. Paper (arXiv): Project page: Training code (GitHub): MALiBU3D is a large-scale multitask ALS benchmark: 59 billion LiDAR points over 2,213 km² of metropolitan France. It combines and processes existing open-access data released by public authorities: the point clouds come from the French… See the full description on the dataset page:.",
+        "task": "NLP",
+        "license": "etalab-2.0",
+        "year": 2026,
+        "org": "LouisGeist",
+        "size": "100K<n<1M",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"LouisGeist/MALiBU3D\")",
+        "benchmarks": "Hugging Face Likes: 165, Downloads: 6,776",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/LouisGeist/MALiBU3D",
+        "citations": [
+          {
+            "text": "LouisGeist/MALiBU3D on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/LouisGeist/MALiBU3D"
+          }
+        ],
+        "description": "MALiBU3D A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding. Paper (arXiv): Project page: Training code (GitHub): MALiBU3D is a large-scale multitask ALS benchmark: 59 billion LiDAR points over 2,213 km² of metropolitan France. It combines and processes existing open-access data released by public authorities: the point clouds come from the French… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "Qwen3.5 Omni Flash",
         "type": "Model",
         "summary": "Frontier Multimodal model by Alibaba (Qwen) benchmarked on Artificial Analysis and a verified 256k Context window.",
@@ -9003,37 +9113,6 @@
         "popular": false,
         "approved": true,
         "description": "Open-weights Image Generation model developed by MiniMax.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "smol-training-playbook",
-        "org": "Hugging Face",
-        "type": "Platform",
-        "task": "Research",
-        "license": "Community Hosted",
-        "year": 2026,
-        "size": "DOCKER Platform",
-        "summary": "Interactive open-science playbook from Hugging Face detailing pretraining, scaling laws, and architecture recipes for small language models.",
-        "architecture": "DOCKER cloud runtime container with interactive browser interface.",
-        "usage": "Launch and explore the platform directly in your browser: https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
-        "benchmarks": "Trending Score: 26, Community Likes: 3,372",
-        "limitations": "Cloud container subject to community traffic quotas and queue times.",
-        "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
-        "citations": [
-          {
-            "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
-            "text": "HuggingFaceTB/smol-training-playbook on Hugging Face Spaces"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Interactive open-science playbook from Hugging Face detailing pretraining, scaling laws, and architecture recipes for small language models.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

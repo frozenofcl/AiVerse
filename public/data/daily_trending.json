@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T15:30:10.292Z",
+  "timestamp": "2026-12-20T20:23:41.083Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 4223,
+      "likes": 4258,
       "downloads": 121760,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -67,7 +67,7 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 1883,
+      "likes": 1930,
       "downloads": 20465,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -76,7 +76,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 10854,
+      "likes": 10889,
       "downloads": 439362,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -85,7 +85,7 @@
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "author": "Meta AI",
-      "likes": 954,
+      "likes": 1011,
       "downloads": 14907,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
@@ -96,7 +96,7 @@
     {
       "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
       "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts ...",
-      "upvotes": 1,
+      "upvotes": 2,
       "arxiv_id": "2612.23707",
       "url": "https://huggingface.co/papers/2612.23707",
       "githubRepo": "https://github.com/facebookresearch/parry"
@@ -120,7 +120,7 @@
     {
       "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
       "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
-      "upvotes": 12,
+      "upvotes": 13,
       "arxiv_id": "2612.28290",
       "url": "https://huggingface.co/papers/2612.28290",
       "githubRepo": "https://github.com/cirrus-agents/cirrus-search"
@@ -128,7 +128,7 @@
     {
       "title": "Benchmarking Embodied Fluid Intelligence",
       "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person pers...",
-      "upvotes": 9,
+      "upvotes": 12,
       "arxiv_id": "2612.29393",
       "url": "https://huggingface.co/papers/2612.29393",
       "githubRepo": "https://github.com/apple-aiml-research/ml-flint"

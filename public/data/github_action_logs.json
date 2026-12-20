@@ -1,5 +1,53 @@
 [
   {
+    "id": "action_1797798259831_zokc7",
+    "created_at": "2026-12-20T20:24:19.831Z",
+    "timestamp": "2026-12-20T20:24:19.831Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 4 new asset(s) queued",
+    "details": "Ingested 4 asset(s): Magistral Small 1.2, AionLabs: Aion 3.5 Mini, Mistral-5-Nano-Basalt, MALiBU3D. Checked health for 25 links (2 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 40084ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 4,
+      "newlyIngested": [
+        {
+          "name": "Magistral Small 1.2",
+          "type": "Model",
+          "org": "Mistral AI"
+        },
+        {
+          "name": "AionLabs: Aion 3.5 Mini",
+          "type": "Model",
+          "org": "aion-labs"
+        },
+        {
+          "name": "Mistral-5-Nano-Basalt",
+          "type": "Model",
+          "org": "jesdga"
+        },
+        {
+          "name": "MALiBU3D",
+          "type": "Dataset",
+          "org": "LouisGeist"
+        }
+      ],
+      "brokenLinks": 2,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 40084,
+      "runId": "50675445791",
+      "runNumber": "210",
+      "sha": "d470a5a",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1797780666338_2o6p8",
     "created_at": "2026-12-20T15:31:06.338Z",
     "timestamp": "2026-12-20T15:31:06.338Z",
@@ -3914,59 +3962,6 @@
       "runId": "44869549178",
       "runNumber": "140",
       "sha": "5e8a158",
-      "ref": "refs/heads/main",
-      "workflow": "AI Radar & Ecosystem Sync"
-    }
-  },
-  {
-    "id": "action_1795215357976_t23m3",
-    "created_at": "2026-11-20T22:55:57.976Z",
-    "timestamp": "2026-11-20T22:55:57.976Z",
-    "workflow": "AI Radar & Ecosystem Sync",
-    "action": "AI_RADAR_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "AI Radar pulse executed: 766 entries audited, 5 new asset(s) queued",
-    "details": "Ingested 5 asset(s): Granite 4.2 30B, OpenAI: GPT-6.2 Sol, Inkling-2-Mini, PhysicalAI-Human-1M-Explorer, JML-fon-speech-v1. Checked health for 25 links (3 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 53141ms.",
-    "metadata": {
-      "totalCatalogEntries": 766,
-      "newlyIngestedCount": 5,
-      "newlyIngested": [
-        {
-          "name": "Granite 4.2 30B",
-          "type": "Model",
-          "org": "IBM"
-        },
-        {
-          "name": "OpenAI: GPT-6.2 Sol",
-          "type": "Model",
-          "org": "openai"
-        },
-        {
-          "name": "Inkling-2-Mini",
-          "type": "Model",
-          "org": "thinkingmachines"
-        },
-        {
-          "name": "PhysicalAI-Human-1M-Explorer",
-          "type": "Platform",
-          "org": "nvidia"
-        },
-        {
-          "name": "JML-fon-speech-v1",
-          "type": "Dataset",
-          "org": "JaimeMaLangue"
-        }
-      ],
-      "brokenLinks": 3,
-      "trendingModels": 10,
-      "trendingPapers": 5,
-      "trendingCount": 15,
-      "securityScore": 100,
-      "durationMs": 53141,
-      "runId": "44832779462",
-      "runNumber": "139",
-      "sha": "32a3c83",
       "ref": "refs/heads/main",
       "workflow": "AI Radar & Ecosystem Sync"
     }
