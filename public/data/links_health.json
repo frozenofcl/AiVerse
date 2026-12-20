@@ -1,13 +1,18 @@
 {
-  "timestamp": "2026-12-19T20:00:18.548Z",
+  "timestamp": "2026-12-20T00:21:23.951Z",
   "checked": 25,
-  "healthy": 24,
-  "broken": 1,
+  "healthy": 23,
+  "broken": 2,
   "issues": [
     {
-      "name": "Google Gemini",
-      "url": "https://gemini.google.com",
-      "status": "Network Error"
+      "name": "Lovable.dev",
+      "url": "https://lovable.dev",
+      "status": 403
+    },
+    {
+      "name": "GPT-4o",
+      "url": "https://openai.com/chatgpt",
+      "status": 404
     }
   ]
 }

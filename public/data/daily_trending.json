@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T20:00:18.406Z",
+  "timestamp": "2026-12-20T00:21:23.665Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 4013,
+      "likes": 4069,
       "downloads": 110420,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -67,7 +67,7 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 1694,
+      "likes": 1750,
       "downloads": 15516,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -76,7 +76,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 10689,
+      "likes": 10736,
       "downloads": 423983,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -85,7 +85,7 @@
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "author": "Meta AI",
-      "likes": 699,
+      "likes": 776,
       "downloads": 4645,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
@@ -96,7 +96,7 @@
     {
       "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
       "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts ...",
-      "upvotes": 0,
+      "upvotes": 1,
       "arxiv_id": "2612.23707",
       "url": "https://huggingface.co/papers/2612.23707",
       "githubRepo": "https://github.com/facebookresearch/parry"

@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-19)
+### ⚡ AiVerse AI Radar (2026-12-20)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Ling-3.0-flash-Fin** (`Model`), **Perceptron: Perceptron Mk1.5** (`Model`), **Nemotron-Labs-Cascade-3-30B-A3B** (`Model`) |
-| 🌟 **Tool of the Day** | **DeepSeek-V2** (DeepSeek AI) — [Explore](https://www.deepseek.com/) |
+| 📥 **Queued for Review** | **Gemma 4 26B A4B** (`Model`), **Fireworks: Ember-1** (`Model`), **Relic-Y2K-20B-Chat** (`Model`), **nexustrade-aurora-executor-v1** (`Dataset`) |
+| 🌟 **Tool of the Day** | **DeepSeek-V3** (DeepSeek AI) — [Explore](https://www.deepseek.com) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
 | 📜 **Top Daily Paper** | [Playing the Long Game: Adversarial Self-Play for M...](https://huggingface.co/papers/2612.23707) |
-| 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Sat, 19 Dec 2026 20:01:03 GMT` |
+| 🛡️ **Catalog Links Checked** | **23/25** operational |
+| 🕒 **Last Synchronized** | `Sun, 20 Dec 2026 00:22:04 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

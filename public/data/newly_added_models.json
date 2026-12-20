@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-20",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
+        "name": "Gemma 4 26B A4B",
+        "type": "Model",
+        "summary": "Frontier Research model by Google DeepMind benchmarked on Artificial Analysis and a verified 256k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Google DeepMind",
+        "size": "256k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Google DeepMind, featuring native 256k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/gemma-4-26b-a4b",
+        "benchmarks": "Context Window: 256k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/gemma-4-26b-a4b",
+        "citations": [
+          {
+            "text": "Gemma 4 26B A4B on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/gemma-4-26b-a4b"
+          },
+          {
+            "text": "Gemma 4 26B A4B Inference Providers",
+            "url": "https://artificialanalysis.ai/models/gemma-4-26b-a4b/providers"
+          }
+        ],
+        "description": "Frontier Research model by Google DeepMind benchmarked on Artificial Analysis and a verified 256k Context window."
+      },
+      {
+        "name": "Fireworks: Ember-1",
+        "type": "Model",
+        "summary": "Ember-1 is a specialized reasoning model from Fireworks Research, built on Kimi K3.",
+        "task": "NLP",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "fireworks",
+        "size": "1049k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"fireworks/ember-1\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/fireworks/ember-1",
+        "citations": [
+          {
+            "text": "Fireworks: Ember-1 on OpenRouter",
+            "url": "https://openrouter.ai/fireworks/ember-1"
+          }
+        ],
+        "description": "Ember-1 is a specialized reasoning model from Fireworks Research, built on Kimi K3."
+      },
+      {
+        "name": "Relic-Y2K-20B-Chat",
+        "type": "Model",
+        "summary": "Open-weights NLP model developed by GeneralReasoning (2K params).",
+        "task": "NLP",
+        "license": "Apache-2.0",
+        "year": 2026,
+        "org": "GeneralReasoning",
+        "size": "2K params",
+        "architecture": "GeneralReasoning text generation architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"GeneralReasoning/Relic-Y2K-20B-Chat\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"GeneralReasoning/Relic-Y2K-20B-Chat\")",
+        "benchmarks": "Hugging Face Likes: 256, Downloads: 1,153",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+        "citations": [
+          {
+            "text": "GeneralReasoning/Relic-Y2K-20B-Chat on Hugging Face",
+            "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat"
+          }
+        ],
+        "description": "Open-weights NLP model developed by GeneralReasoning (2K params)."
+      },
+      {
+        "name": "nexustrade-aurora-executor-v1",
+        "type": "Dataset",
+        "summary": "Aurora-R1 Multi-Role Trading Agent & Offline GRPO Dataset Complete open training, rollout, and out-of-sample evaluation bundle behind Aurora-R1 — including redistributable CC-BY-4.0 market data and the MIT nexustrade Python SDK so anyone can reproduce every benchmark on a laptop. Contents What is in this dataset? Dataset structure Reproduce every benchmark using this dataset Leakage audit, disclosures & privacy gates Market data provenance &… See the full description on the dataset page:.",
+        "task": "NLP",
+        "license": "Apache-2.0",
+        "year": 2026,
+        "org": "austin-starks",
+        "size": "Curated Dataset",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"austin-starks/nexustrade-aurora-executor-v1\")",
+        "benchmarks": "Hugging Face Likes: 164, Downloads: 3,006",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/austin-starks/nexustrade-aurora-executor-v1",
+        "citations": [
+          {
+            "text": "austin-starks/nexustrade-aurora-executor-v1 on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/austin-starks/nexustrade-aurora-executor-v1"
+          }
+        ],
+        "description": "Aurora-R1 Multi-Role Trading Agent & Offline GRPO Dataset Complete open training, rollout, and out-of-sample evaluation bundle behind Aurora-R1 — including redistributable CC-BY-4.0 market data and the MIT nexustrade Python SDK so anyone can reproduce every benchmark on a laptop. Contents What is in this dataset? Dataset structure Reproduce every benchmark using this dataset Leakage audit, disclosures & privacy gates Market data provenance &… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "status": "queued_in_review_list",
     "assets": [
@@ -8866,62 +8976,6 @@
         "popular": false,
         "approved": true,
         "description": "The structures behind biomolecular design.Indexed molecular records, sampling metadata, and traceable source inventories. Project page · Model · Inventory · Training guide.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-07",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "Arete-27B",
-        "org": "Nous Research",
-        "type": "Model",
-        "task": "NLP",
-        "license": "Apache-2.0",
-        "year": 2026,
-        "size": "27B params",
-        "summary": "Open-weights NLP model developed by Nous Research.",
-        "architecture": "NousResearch text generation architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"NousResearch/Arete-27B\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"NousResearch/Arete-27B\")",
-        "benchmarks": "Trending Score: 182, Likes: 187, Downloads: 989",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/NousResearch/Arete-27B",
-        "citations": [
-          {
-            "url": "https://huggingface.co/NousResearch/Arete-27B",
-            "text": "NousResearch/Arete-27B on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights NLP model developed by Nous Research.",
-        "submitted_by": "daily-pulse-bot"
-      },
-      {
-        "name": "Propaganda_Eval",
-        "org": "Nous Research",
-        "type": "Dataset",
-        "task": "NLP",
-        "license": "MIT",
-        "year": 2026,
-        "size": "n<1K",
-        "summary": "Censorship & Propaganda Eval 803 prompts about topics that the People's Republic of China censors or presents through an official narrative. Each prompt comes with 2–.",
-        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
-        "usage": "from datasets import load_dataset\r\n\r\ndataset = load_dataset(\"NousResearch/Propaganda_Eval\")",
-        "benchmarks": "Trending Score: 26, Likes: 27, Downloads: 212",
-        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
-        "url": "https://huggingface.co/datasets/NousResearch/Propaganda_Eval",
-        "citations": [
-          {
-            "url": "https://huggingface.co/datasets/NousResearch/Propaganda_Eval",
-            "text": "NousResearch/Propaganda_Eval on Hugging Face Datasets"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Censorship & Propaganda Eval 803 prompts about topics that the People's Republic of China censors or presents through an official narrative. Each prompt comes with 2–.",
         "submitted_by": "daily-pulse-bot"
       }
     ]
