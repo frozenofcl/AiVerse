@@ -1,7 +1,23 @@
 {
-  "timestamp": "2026-12-20T07:29:10.488Z",
+  "timestamp": "2026-12-20T15:30:10.469Z",
   "checked": 25,
-  "healthy": 25,
-  "broken": 0,
-  "issues": []
+  "healthy": 22,
+  "broken": 3,
+  "issues": [
+    {
+      "name": "Phind",
+      "url": "https://www.phind.com",
+      "status": 403
+    },
+    {
+      "name": "Pi",
+      "url": "https://pi.ai",
+      "status": 403
+    },
+    {
+      "name": "Quizlet AI",
+      "url": "https://quizlet.com/features/quizlet-ai",
+      "status": 403
+    }
+  ]
 }

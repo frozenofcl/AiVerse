@@ -4,6 +4,66 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "Qwen3.5 Omni Flash",
+        "type": "Model",
+        "summary": "Frontier Multimodal model by Alibaba (Qwen) benchmarked on Artificial Analysis and a verified 256k Context window.",
+        "task": "Multimodal",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "Alibaba (Qwen)",
+        "size": "256k Context · Proprietary Model",
+        "architecture": "Proprietary frontier neural architecture developed by Alibaba (Qwen), featuring native 256k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/qwen3-5-omni-flash",
+        "benchmarks": "Context Window: 256k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/qwen3-5-omni-flash",
+        "citations": [
+          {
+            "text": "Qwen3.5 Omni Flash on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/qwen3-5-omni-flash"
+          },
+          {
+            "text": "Qwen3.5 Omni Flash Inference Providers",
+            "url": "https://artificialanalysis.ai/models/qwen3-5-omni-flash/providers"
+          }
+        ],
+        "description": "Frontier Multimodal model by Alibaba (Qwen) benchmarked on Artificial Analysis and a verified 256k Context window."
+      },
+      {
+        "name": "Qwen3.8 Max Prime",
+        "type": "Model",
+        "summary": "Qwen3.8 Max Prime is a higher-throughput variant of Qwen3.8 Max from Alibaba's Qwen team, served as a separate SKU at a higher price point.",
+        "task": "Multimodal",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "Alibaba (Qwen)",
+        "size": "1000k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1000k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"qwen/qwen3.8-max-prime\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1000k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/qwen/qwen3.8-max-prime",
+        "citations": [
+          {
+            "text": "Qwen3.8 Max Prime on OpenRouter",
+            "url": "https://openrouter.ai/qwen/qwen3.8-max-prime"
+          }
+        ],
+        "description": "Qwen3.8 Max Prime is a higher-throughput variant of Qwen3.8 Max from Alibaba's Qwen team, served as a separate SKU at a higher price point."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "NVIDIA Nemotron Nano 12B v2 VL",
         "type": "Model",
         "summary": "Frontier Multimodal model by NVIDIA benchmarked on Artificial Analysis and a verified 128k Context window.",
@@ -8974,37 +9034,6 @@
         "popular": false,
         "approved": true,
         "description": "Interactive open-science playbook from Hugging Face detailing pretraining, scaling laws, and architecture recipes for small language models.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "PhysicalAI-Human-1M-100K",
-        "org": "NVIDIA",
-        "type": "Dataset",
-        "task": "Computer Vision",
-        "license": "CC-BY-4.0",
-        "year": 2026,
-        "size": "n<1K",
-        "summary": "Across AI, a common route to scale is distilling human experience into models: what people write, see, and create. The physical AI analogue is sensorized human data—egocentric vid.",
-        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
-        "usage": "from datasets import load_dataset\r\n\r\ndataset = load_dataset(\"nvidia/PhysicalAI-Human-1M-100K\")",
-        "benchmarks": "Trending Score: 18, Likes: 18, Downloads: 162",
-        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
-        "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K",
-        "citations": [
-          {
-            "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K",
-            "text": "nvidia/PhysicalAI-Human-1M-100K on Hugging Face Datasets"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Across AI, a common route to scale is distilling human experience into models: what people write, see, and create. The physical AI analogue is sensorized human data—egocentric vid.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

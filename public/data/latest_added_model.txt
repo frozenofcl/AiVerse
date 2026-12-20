@@ -1,1 +1,1 @@
-NVIDIA Nemotron Nano 12B v2 VL
+Qwen3.5 Omni Flash
