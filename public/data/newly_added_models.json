@@ -4,6 +4,91 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "SubQ Savant 1.5",
+        "type": "Model",
+        "summary": "Frontier Research model by Subquadratic benchmarked on Artificial Analysis with an Intelligence Index of 37.4 and a verified 4194k Context window.",
+        "task": "Research",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "Subquadratic",
+        "size": "4194k Context · Proprietary Model",
+        "architecture": "Proprietary frontier neural architecture developed by Subquadratic, featuring native 4194k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/subq-savant-1-5",
+        "benchmarks": "Context Window: 4194k Context, Intelligence Index: 37.4, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/subq-savant-1-5",
+        "citations": [
+          {
+            "text": "SubQ Savant 1.5 on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/subq-savant-1-5"
+          },
+          {
+            "text": "SubQ Savant 1.5 Inference Providers",
+            "url": "https://artificialanalysis.ai/models/subq-savant-1-5/providers"
+          }
+        ],
+        "description": "Frontier Research model by Subquadratic benchmarked on Artificial Analysis with an Intelligence Index of 37.4 and a verified 4194k Context window."
+      },
+      {
+        "name": "Subquadratic: SubQ Savant 1.5",
+        "type": "Model",
+        "summary": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic.",
+        "task": "NLP",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "subquadratic",
+        "size": "4194k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 4194k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"subquadratic/subq-savant-1.5\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 4194k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/subquadratic/subq-savant-1.5",
+        "citations": [
+          {
+            "text": "Subquadratic: SubQ Savant 1.5 on OpenRouter",
+            "url": "https://openrouter.ai/subquadratic/subq-savant-1.5"
+          }
+        ],
+        "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic."
+      },
+      {
+        "name": "antbench",
+        "type": "Dataset",
+        "summary": "AntBench Real ants (Dreyer et al., PNAS, Movie S3) and eight AI models on the paper Gates level (antbench-ant-paper-gates), all on the same clock: 1 s of animation = 1 min of real time. Each model plays with ten agents, one per ant. Agents carry a heavy load to its goal in an AntBench world that runs in real time and does not wait for them, each ant sensing only what is near it. There are two kinds of task: Team tasks (tasks/<task>/): a team of agents plays one game together… See the full description on the dataset page:.",
+        "task": "NLP",
+        "license": "Apache-2.0",
+        "year": 2026,
+        "org": "Hugging Face",
+        "size": "n<1K",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"HuggingFaceSwarms/antbench\")",
+        "benchmarks": "Hugging Face Likes: 127, Downloads: 2,231",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/HuggingFaceSwarms/antbench",
+        "citations": [
+          {
+            "text": "HuggingFaceSwarms/antbench on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/HuggingFaceSwarms/antbench"
+          }
+        ],
+        "description": "AntBench Real ants (Dreyer et al., PNAS, Movie S3) and eight AI models on the paper Gates level (antbench-ant-paper-gates), all on the same clock: 1 s of animation = 1 min of real time. Each model plays with ten agents, one per ant. Agents carry a heavy load to its goal in an AntBench world that runs in real time and does not wait for them, each ant sensing only what is near it. There are two kinds of task: Team tasks (tasks/<task>/): a team of agents plays one game together… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "Gemma 4 E2B",
         "type": "Model",
         "summary": "Frontier NLP model by Google DeepMind benchmarked on Artificial Analysis and a verified 128k Context window.",
@@ -9140,37 +9225,6 @@
         "popular": false,
         "approved": true,
         "description": "Open-weights Audio model developed by Zyphra.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "mirage",
-        "org": "Cactus Compute",
-        "type": "Model",
-        "task": "Multimodal",
-        "license": "Apache-2.0",
-        "year": 2026,
-        "size": "Open Weights",
-        "summary": "Open-weights Multimodal model developed by Cactus Compute.",
-        "architecture": "Cactus-Compute image text to text architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"Cactus-Compute/mirage\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"Cactus-Compute/mirage\")",
-        "benchmarks": "Trending Score: 151, Likes: 156, Downloads: 14,615",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/Cactus-Compute/mirage",
-        "citations": [
-          {
-            "url": "https://huggingface.co/Cactus-Compute/mirage",
-            "text": "Cactus-Compute/mirage on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights Multimodal model developed by Cactus Compute.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T08:16:58.282Z",
+  "timestamp": "2026-12-21T19:38:19.495Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -29,6 +29,15 @@
       "source": "Artificial Analysis"
     },
     {
+      "id": "Subquadratic: SubQ Savant 1.5",
+      "author": "subquadratic",
+      "likes": 120,
+      "downloads": 4194304,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/subquadratic/subq-savant-1.5",
+      "source": "OpenRouter"
+    },
+    {
       "id": "Prime Intellect: INTELLECT-4",
       "author": "prime-intellect",
       "likes": 120,
@@ -47,19 +56,10 @@
       "source": "OpenRouter"
     },
     {
-      "id": "Gemini Helium Latest",
-      "author": "~google",
-      "likes": 120,
-      "downloads": 1048576,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/~google/gemini-helium-latest",
-      "source": "OpenRouter"
-    },
-    {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 4383,
-      "downloads": 121760,
+      "likes": 4482,
+      "downloads": 134345,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face"
@@ -67,8 +67,8 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 2049,
-      "downloads": 20465,
+      "likes": 2152,
+      "downloads": 24547,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face"
@@ -76,8 +76,8 @@
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "author": "Meta AI",
-      "likes": 1159,
-      "downloads": 14907,
+      "likes": 1269,
+      "downloads": 24309,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "source": "Hugging Face"
@@ -85,8 +85,8 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 10967,
-      "downloads": 439362,
+      "likes": 11048,
+      "downloads": 455790,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-      "summary": "ActionMeshV2 animates a 3D asset by separating its identity from pose and generating compact pose sequences with a video-conditioned motion diffusion model, enabling fast, stable animation for meshes and 3D Gaussians.",
+      "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+      "summary": "A privacy-preserving framework trains an on-device VLM encoder with a Linkability Suppression Loss to produce video embeddings for a frozen cloud VLM decoder, reducing identification and recording linkage while maintaining action and object question accuracy.",
+      "upvotes": 6,
+      "arxiv_id": "2612.08468",
+      "url": "https://huggingface.co/papers/2612.08468",
+      "githubRepo": "https://github.com/carlosh93/ppvlm"
+    },
+    {
+      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+      "summary": "Two omni-modal embedding models for text, image, documents, video, and audio improve multimodal benchmark performance while preserving multilingual text and visual document retrieval and supporting efficient embedding compression.",
       "upvotes": 1,
-      "arxiv_id": "2612.29558",
-      "url": "https://huggingface.co/papers/2612.29558",
+      "arxiv_id": "2612.31221",
+      "url": "https://huggingface.co/papers/2612.31221",
       "githubRepo": null
     },
     {
-      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
-      "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing ag...",
+      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+      "summary": "GenMap combines pretrained video diffusion transformers with direct geometric decoding to predict scene geometry, camera poses, intrinsics, and metric scale from sparse unposed images, showing video diffusion pretraining scales feed-forward 3D reconstruction better than DINO-based encoders.",
       "upvotes": 1,
-      "arxiv_id": "2612.31059",
-      "url": "https://huggingface.co/papers/2612.31059",
-      "githubRepo": "https://github.com/ExecWorld/execworld"
+      "arxiv_id": "2612.22925",
+      "url": "https://huggingface.co/papers/2612.22925",
+      "githubRepo": "https://github.com/szqwu/GenMap"
     },
     {
-      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-      "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed ...",
-      "upvotes": 26,
-      "arxiv_id": "2612.31262",
-      "url": "https://huggingface.co/papers/2612.31262",
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "summary": "A groupwise policy optimization method for video diffusion models learns from relative rankings of samples to avoid stochastic rollouts, preserving deterministic ODE sampling and achieving faster convergence and better video generation than SDE-based GRPO.",
+      "upvotes": 1,
+      "arxiv_id": "2612.29448",
+      "url": "https://huggingface.co/papers/2612.29448",
       "githubRepo": null
     },
     {
-      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
-      "summary": "WorldMirror 3 is a feed-forward reconstruction model that uses layer-wise attention allocation and geometry-aware sparse attention to scale accurately and efficiently to large scenes with thousands of views, enhanced by self-distillation for generalization.",
-      "upvotes": 12,
-      "arxiv_id": "2612.30758",
-      "url": "https://huggingface.co/papers/2612.30758",
-      "githubRepo": null
-    },
-    {
-      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-      "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-act...",
-      "upvotes": 19,
-      "arxiv_id": "2612.28879",
-      "url": "https://huggingface.co/papers/2612.28879",
-      "githubRepo": "https://github.com/WZDTHU/NativeRUA"
+      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+      "summary": "Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions writte...",
+      "upvotes": 1,
+      "arxiv_id": "2612.04365",
+      "url": "https://huggingface.co/papers/2612.04365",
+      "githubRepo": "https://github.com/Thiggel/Spinning-Straw-into-Gold"
     }
   ],
   "sources": [
