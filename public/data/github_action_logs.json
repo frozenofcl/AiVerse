@@ -1,5 +1,43 @@
 [
   {
+    "id": "action_1797841076649_n88xz",
+    "created_at": "2026-12-21T08:17:56.649Z",
+    "timestamp": "2026-12-21T08:17:56.649Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 2 new asset(s) queued",
+    "details": "Ingested 2 asset(s): Gemma 4 E2B, Inkling 2 Small (TEE). Checked health for 25 links (2 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 59957ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 2,
+      "newlyIngested": [
+        {
+          "name": "Gemma 4 E2B",
+          "type": "Model",
+          "org": "Google DeepMind"
+        },
+        {
+          "name": "Inkling 2 Small (TEE)",
+          "type": "Model",
+          "org": "Thinking Machines"
+        }
+      ],
+      "brokenLinks": 2,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 59957,
+      "runId": "50758500456",
+      "runNumber": "212",
+      "sha": "7a163ef",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1797814388404_mzprk",
     "created_at": "2026-12-21T00:53:08.404Z",
     "timestamp": "2026-12-21T00:53:08.404Z",
@@ -3928,27 +3966,6 @@
       "sha": "f121d55",
       "ref": "refs/heads/main",
       "workflow": "AI Radar & Ecosystem Sync"
-    }
-  },
-  {
-    "id": "action_1795262009071_zmzu8",
-    "created_at": "2026-11-21T11:53:29.071Z",
-    "timestamp": "2026-11-21T11:53:29.071Z",
-    "workflow": "Leaderboard Sync",
-    "action": "LEADERBOARD_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "Leaderboard Sync completed: 288 benchmarked frontier models active",
-    "details": "Ingested live flight data from Artificial Analysis and OpenRouter. Compiled into src/data/leaderboardData.ts in 291ms.",
-    "metadata": {
-      "totalModels": 288,
-      "durationMs": 291,
-      "targetFile": "src/data/leaderboardData.ts",
-      "runId": "44901143784",
-      "runNumber": "8",
-      "sha": "4baaf2a",
-      "ref": "refs/heads/main",
-      "workflow": "Leaderboard Sync"
     }
   }
 ]

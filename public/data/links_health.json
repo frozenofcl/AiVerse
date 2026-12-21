@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-21T00:52:22.503Z",
+  "timestamp": "2026-12-21T08:16:58.469Z",
   "checked": 25,
   "healthy": 23,
   "broken": 2,
   "issues": [
     {
-      "name": "Character.ai",
-      "url": "https://character.ai",
+      "name": "Leonardo.ai",
+      "url": "https://leonardo.ai",
       "status": 403
     },
     {
