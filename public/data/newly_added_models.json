@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-21",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
+        "name": "Ministral 3 14B",
+        "type": "Model",
+        "summary": "Frontier NLP model by Mistral AI benchmarked on Artificial Analysis and a verified 256k Context window.",
+        "task": "NLP",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Mistral AI",
+        "size": "256k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Mistral AI, featuring native 256k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/ministral-3-14b",
+        "benchmarks": "Context Window: 256k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/ministral-3-14b",
+        "citations": [
+          {
+            "text": "Ministral 3 14B on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/ministral-3-14b"
+          },
+          {
+            "text": "Ministral 3 14B Inference Providers",
+            "url": "https://artificialanalysis.ai/models/ministral-3-14b/providers"
+          }
+        ],
+        "description": "Frontier NLP model by Mistral AI benchmarked on Artificial Analysis and a verified 256k Context window."
+      },
+      {
+        "name": "AionLabs: Aion 3.5",
+        "type": "Model",
+        "summary": "Aion 3.5 is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models.",
+        "task": "NLP",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "aion-labs",
+        "size": "262k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 262k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"aion-labs/aion-3.5\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 262k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/aion-labs/aion-3.5",
+        "citations": [
+          {
+            "text": "AionLabs: Aion 3.5 on OpenRouter",
+            "url": "https://openrouter.ai/aion-labs/aion-3.5"
+          }
+        ],
+        "description": "Aion 3.5 is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models."
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "status": "queued_in_review_list",
     "assets": [
@@ -9082,37 +9142,6 @@
         "popular": false,
         "approved": true,
         "description": "Open-weights Multimodal model developed by VideoRebirth AI.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "MiniMax-H3-Image",
-        "org": "MiniMax",
-        "type": "Model",
-        "task": "Image Generation",
-        "license": "Open Weights",
-        "year": 2026,
-        "size": "Open Weights",
-        "summary": "Open-weights Image Generation model developed by MiniMax.",
-        "architecture": "MiniMaxAI text to image architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"MiniMaxAI/MiniMax-H3-Image\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"MiniMaxAI/MiniMax-H3-Image\")",
-        "benchmarks": "Trending Score: 307, Likes: 308, Downloads: 667",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
-        "citations": [
-          {
-            "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
-            "text": "MiniMaxAI/MiniMax-H3-Image on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights Image Generation model developed by MiniMax.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

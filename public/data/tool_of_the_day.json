@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "tool": {
-    "name": "DeepSeek-V3",
+    "name": "DeepSeek-V4-Flash-Vision-Exp",
     "org": "DeepSeek AI",
     "type": "Model",
-    "task": "NLP",
+    "task": "Multimodal",
     "license": "MIT",
-    "year": 2024,
-    "size": "671B (37B active)",
-    "summary": "DeepSeek's flagship 671B Mixture-of-Experts (MoE) model with Multi-head Latent Attention (MLA), activating 37B params per token with industry-leading efficiency.",
-    "architecture": "Multi-head Latent Attention (MLA) + DeepSeekMoE + FP8 Mixed Precision Training.",
-    "usage": "from openai import OpenAI\r\nclient = OpenAI(api_key=\"YOUR_KEY\", base_url=\"https://api.deepseek.com\")\r\nresponse = client.chat.completions.create(\r\n  model=\"deepseek-chat\",\r\n  messages=[{\"role\": \"user\", \"content\": \"Explain MLA architecture.\"}]\r\n)",
-    "benchmarks": "MMLU-Redux: 89.1%, HumanEval: 90.2%, MATH-500: 75.7%",
-    "limitations": "Massive parameter footprint requires multi-GPU or cloud API hosting.",
-    "url": "https://www.deepseek.com",
+    "year": 2026,
+    "size": "Open Weights",
+    "summary": "Open-weights Multimodal model developed by DeepSeek AI.",
+    "architecture": "DeepSeek image text to text architecture with community-tuned weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/DeepSeek-V4-Flash-Vision-Exp\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"deepseek-ai/DeepSeek-V4-Flash-Vision-Exp\")",
+    "benchmarks": "Trending Score: 582, Likes: 631, Downloads: 184,542",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
     "citations": [
       {
-        "url": "https://github.com/deepseek-ai/DeepSeek-V3",
-        "text": "DeepSeek-V3 Technical Report"
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+        "text": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp on Hugging Face"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "DeepSeek's flagship 671B Mixture-of-Experts (MoE) model with Multi-head Latent Attention (MLA), activating 37B params per token with industry-leading efficiency."
+    "description": "Open-weights Multimodal model developed by DeepSeek AI."
   }
 }

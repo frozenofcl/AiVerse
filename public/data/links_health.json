@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-20T20:23:41.305Z",
+  "timestamp": "2026-12-21T00:52:22.503Z",
   "checked": 25,
   "healthy": 23,
   "broken": 2,
   "issues": [
     {
-      "name": "Meta AI",
-      "url": "https://www.meta.ai",
+      "name": "Character.ai",
+      "url": "https://character.ai",
       "status": 403
     },
     {
-      "name": "Tabnine",
-      "url": "https://www.tabnine.com",
+      "name": "LMSYS Chatbot Arena Conversations",
+      "url": "https://chat.lmsys.org",
       "status": "Network Error"
     }
   ]

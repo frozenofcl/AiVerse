@@ -1,5 +1,61 @@
 [
   {
+    "name": "AionLabs: Aion 3.5",
+    "type": "Model",
+    "summary": "Aion 3.5 is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models.",
+    "task": "NLP",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "aion-labs",
+    "size": "262k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 262k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"aion-labs/aion-3.5\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 262k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/aion-labs/aion-3.5",
+    "citations": [
+      {
+        "text": "AionLabs: Aion 3.5 on OpenRouter",
+        "url": "https://openrouter.ai/aion-labs/aion-3.5"
+      }
+    ],
+    "description": "Aion 3.5 is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models.",
+    "created_at": "2026-12-21T00:52:22.222Z"
+  },
+  {
+    "name": "Ministral 3 14B",
+    "type": "Model",
+    "summary": "Frontier NLP model by Mistral AI benchmarked on Artificial Analysis and a verified 256k Context window.",
+    "task": "NLP",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "Mistral AI",
+    "size": "256k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by Mistral AI, featuring native 256k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/ministral-3-14b",
+    "benchmarks": "Context Window: 256k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/ministral-3-14b",
+    "citations": [
+      {
+        "text": "Ministral 3 14B on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/ministral-3-14b"
+      },
+      {
+        "text": "Ministral 3 14B Inference Providers",
+        "url": "https://artificialanalysis.ai/models/ministral-3-14b/providers"
+      }
+    ],
+    "description": "Frontier NLP model by Mistral AI benchmarked on Artificial Analysis and a verified 256k Context window.",
+    "created_at": "2026-12-21T00:52:22.222Z"
+  },
+  {
     "name": "MALiBU3D",
     "type": "Dataset",
     "summary": "MALiBU3D A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding. Paper (arXiv): Project page: Training code (GitHub): MALiBU3D is a large-scale multitask ALS benchmark: 59 billion LiDAR points over 2,213 km² of metropolitan France. It combines and processes existing open-access data released by public authorities: the point clouds come from the French… See the full description on the dataset page:.",
