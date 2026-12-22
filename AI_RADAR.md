@@ -2,34 +2,41 @@
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Tue, 22 Dec 2026 12:22:26 GMT`*
+*Last Synchronized: `Tue, 22 Dec 2026 20:08:07 GMT`*
 
 ---
 
-## 📥 Newly Queued Assets for Review (3)
+## 📥 Newly Queued Assets for Review (4)
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Claude Opus 5.6** (`Model` • *Anthropic*)
-> Frontier Research model by Anthropic benchmarked on Artificial Analysis with an Intelligence Index of 58.9 and a verified 1000k Context window.
+### **Sarvam 30B** (`Model` • *Sarvam*)
+> Frontier Research model by Sarvam benchmarked on Artificial Analysis and a verified 66k Context window.
 
-- 🏷️ **Domain & License**: `Research` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1000k Context, Intelligence Index: 58.9, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/claude-opus-5-6](https://artificialanalysis.ai/models/claude-opus-5-6)
+- 🏷️ **Domain & License**: `Research` • `Open Weights` (2026)
+- ⚡ **Metrics**: `Context Window: 66k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/sarvam-30b](https://artificialanalysis.ai/models/sarvam-30b)
 
-### **MoonshotAI: Kimi Pro Latest (TEE)** (`Model` • *~moonshotai*)
-> This model always redirects to the latest model in the Kimi Pro family.
+### **ScaleDown: Toolcall Fast** (`Model` • *scaledown*)
+> Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency.
 
-- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/~moonshotai/kimi-pro-latest:tee](https://openrouter.ai/~moonshotai/kimi-pro-latest:tee)
+- 🏷️ **Domain & License**: `AI Coding` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 100k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/scaledown/toolcall-fast](https://openrouter.ai/scaledown/toolcall-fast)
 
-### **FLiTo** (`Model` • *Apple*)
-> Open-weights NLP model developed by Apple.
+### **Minimax-h3_Singularity_V3** (`Model` • *DataifyResearch*)
+> Open-weights Video Generation model developed by DataifyResearch.
 
-- 🏷️ **Domain & License**: `NLP` • `Apple AMLR` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 804, Downloads: 68,196`
-- 🔗 **Resource Link**: [https://huggingface.co/apple/FLiTo](https://huggingface.co/apple/FLiTo)
+- 🏷️ **Domain & License**: `Video Generation` • `Open Weights` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 271, Downloads: 387,899`
+- 🔗 **Resource Link**: [https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3](https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3)
+
+### **annas_archive_index_2026-02-08_parquet** (`Dataset` • *maurienne-ai*)
+> Anna’s Archive Index — Parquet This is not a eulogy. On 16 December 2026, Anna’s Archive was locked out of its servers. The operators said it appeared to be an enforcement action. No agency or rights-holder has claimed responsibility. Anna's Archive is gone. This dataset is what remains of the index. Anna’s Archive was the largest free catalogue of books and academic papers ever assembled. The same material fed big labs AI training sets. Anthropic settled an… See the full description on the dataset page:.
+
+- 🏷️ **Domain & License**: `Computer Vision` • `Open Data` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 133, Downloads: 5,454`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet](https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet)
 
 ---
 
@@ -54,10 +61,10 @@
 | **GPT-6.2 Cyber** | `OpenRouter` | OpenAI (Cloud Model API) | ❤️ 120 · 📥 1,050,000 | [View](https://openrouter.ai/openai/gpt-6.2-cyber) |
 | **Claude Opus 5.6** | `OpenRouter` | Anthropic (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/anthropic/claude-opus-5.6) |
 | **Claude Sonnet 5.6** | `OpenRouter` | Anthropic (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/anthropic/claude-sonnet-5.6) |
-| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 2,297 · 📥 29,753 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 4,619 · 📥 152,991 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| **meta-models/Muse-Glimmer-1.5-30B** | `Hugging Face` | Meta AI (image-text-to-text) | ❤️ 1,396 · 📥 36,579 | [View](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 11,185 · 📥 475,674 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 2,362 · 📥 29,753 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| **meta-models/Muse-Glimmer-1.5-30B** | `Hugging Face` | Meta AI (image-text-to-text) | ❤️ 1,450 · 📥 36,579 | [View](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 4,667 · 📥 152,991 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 11,255 · 📥 475,674 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 
 
 ---
@@ -67,11 +74,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing** | 👍 4 | A benchmark evaluates how different academic writing tasks and humanizer rewrites affect the detectability of AI-generated text, revealing low detector recall and complementary evasion strategies. | [Read](https://huggingface.co/papers/2612.35160) |
-| **LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework** | 👍 2 | LiveAct is a lightweight agentic full-duplex speech framework that separates floor control from asynchronous tool execution and achieves strong real-time, tool-use, and spoken dialogue results with limited training data. | [Read](https://huggingface.co/papers/2612.32383) |
-| **Measuring progress in embodied AI for autonomous scientific experimentation** | 👍 2 | Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-dr... | [Read](https://huggingface.co/papers/2612.35038) |
-| **Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges** | 👍 5 | The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar o... | [Read](https://huggingface.co/papers/2612.31362) |
-| **UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders** | 👍 1 | A unified architecture co-scales feature interaction and sequence modeling for recommender ranking, improving scalability and online serving efficiency with demonstrated gains in advertising and push notification scenarios. | [Read](https://huggingface.co/papers/2612.34300) |
+| **What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis** | 👍 0 | Frozen encoders show moderate linear alignment between Lean and English theorem representations, but this alignment is mostly driven by non-logical constant names rather than logical structure. | [Read](https://huggingface.co/papers/2612.31683) |
+| **HistoDelta: Forecasting Serial Histology by Learning Only What Changes** | 👍 1 | Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forec... | [Read](https://huggingface.co/papers/2612.31846) |
+| **ITDRBench: An Agent in a China Shop** | 👍 1 | In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change ... | [Read](https://huggingface.co/papers/2612.18871) |
+| **Don't Restart the Loop: Carrying State in Looped Diffusion Language Models** | 👍 1 | Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same bl... | [Read](https://huggingface.co/papers/2612.24815) |
+| **OmegaLoop: Towards Scalable Deep Looping in Language Models** | 👍 2 | A unified training recipe for looped large language models improves accuracy with additional loops while accelerating decoding through cross-loop residual updates, stochastic loop training, and parallel speculative decoding. | [Read](https://huggingface.co/papers/2612.35519) |
 
 
 ---

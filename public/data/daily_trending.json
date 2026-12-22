@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T12:21:39.911Z",
+  "timestamp": "2026-12-22T20:07:31.099Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,34 +58,34 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 2297,
+      "likes": 2362,
       "downloads": 29753,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face"
     },
     {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "author": "DeepSeek AI",
-      "likes": 4619,
-      "downloads": 152991,
-      "pipeline_tag": "image-text-to-text",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "source": "Hugging Face"
-    },
-    {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "author": "Meta AI",
-      "likes": 1396,
+      "likes": 1450,
       "downloads": 36579,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "source": "Hugging Face"
     },
     {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "author": "DeepSeek AI",
+      "likes": 4667,
+      "downloads": 152991,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "Hugging Face"
+    },
+    {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 11185,
+      "likes": 11255,
       "downloads": 475674,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -94,43 +94,43 @@
   ],
   "papers": [
     {
-      "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
-      "summary": "A benchmark evaluates how different academic writing tasks and humanizer rewrites affect the detectability of AI-generated text, revealing low detector recall and complementary evasion strategies.",
-      "upvotes": 4,
-      "arxiv_id": "2612.35160",
-      "url": "https://huggingface.co/papers/2612.35160",
-      "githubRepo": "https://github.com/SpeedAI-Lab/SciDet-Bench"
+      "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
+      "summary": "Frozen encoders show moderate linear alignment between Lean and English theorem representations, but this alignment is mostly driven by non-logical constant names rather than logical structure.",
+      "upvotes": 0,
+      "arxiv_id": "2612.31683",
+      "url": "https://huggingface.co/papers/2612.31683",
+      "githubRepo": "https://github.com/fatihkutlu/lean-english-alignment"
     },
     {
-      "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
-      "summary": "LiveAct is a lightweight agentic full-duplex speech framework that separates floor control from asynchronous tool execution and achieves strong real-time, tool-use, and spoken dialogue results with limited training data.",
-      "upvotes": 2,
-      "arxiv_id": "2612.32383",
-      "url": "https://huggingface.co/papers/2612.32383",
-      "githubRepo": "https://github.com/ictnlp/LiveAct"
-    },
-    {
-      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
-      "summary": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-dr...",
-      "upvotes": 2,
-      "arxiv_id": "2612.35038",
-      "url": "https://huggingface.co/papers/2612.35038",
-      "githubRepo": "https://github.com/CSU-JPG/LabAtlas"
-    },
-    {
-      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-      "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar o...",
-      "upvotes": 5,
-      "arxiv_id": "2612.31362",
-      "url": "https://huggingface.co/papers/2612.31362",
-      "githubRepo": "https://github.com/spatial-agi/awesome-spatial-intelligence"
-    },
-    {
-      "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
-      "summary": "A unified architecture co-scales feature interaction and sequence modeling for recommender ranking, improving scalability and online serving efficiency with demonstrated gains in advertising and push notification scenarios.",
+      "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
+      "summary": "Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forec...",
       "upvotes": 1,
-      "arxiv_id": "2612.34300",
-      "url": "https://huggingface.co/papers/2612.34300",
+      "arxiv_id": "2612.31846",
+      "url": "https://huggingface.co/papers/2612.31846",
+      "githubRepo": null
+    },
+    {
+      "title": "ITDRBench: An Agent in a China Shop",
+      "summary": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change ...",
+      "upvotes": 1,
+      "arxiv_id": "2612.18871",
+      "url": "https://huggingface.co/papers/2612.18871",
+      "githubRepo": null
+    },
+    {
+      "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+      "summary": "Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same bl...",
+      "upvotes": 1,
+      "arxiv_id": "2612.24815",
+      "url": "https://huggingface.co/papers/2612.24815",
+      "githubRepo": "https://github.com/sdi1100041/carry-looped-diffusion"
+    },
+    {
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "summary": "A unified training recipe for looped large language models improves accuracy with additional loops while accelerating decoding through cross-loop residual updates, stochastic loop training, and parallel speculative decoding.",
+      "upvotes": 2,
+      "arxiv_id": "2612.35519",
+      "url": "https://huggingface.co/papers/2612.35519",
       "githubRepo": null
     }
   ],

@@ -4,6 +4,116 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "Sarvam 30B",
+        "type": "Model",
+        "summary": "Frontier Research model by Sarvam benchmarked on Artificial Analysis and a verified 66k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Sarvam",
+        "size": "66k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Sarvam, featuring native 66k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/sarvam-30b",
+        "benchmarks": "Context Window: 66k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/sarvam-30b",
+        "citations": [
+          {
+            "text": "Sarvam 30B on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/sarvam-30b"
+          },
+          {
+            "text": "Sarvam 30B Inference Providers",
+            "url": "https://artificialanalysis.ai/models/sarvam-30b/providers"
+          }
+        ],
+        "description": "Frontier Research model by Sarvam benchmarked on Artificial Analysis and a verified 66k Context window."
+      },
+      {
+        "name": "ScaleDown: Toolcall Fast",
+        "type": "Model",
+        "summary": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency.",
+        "task": "AI Coding",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "scaledown",
+        "size": "100k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 100k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"scaledown/toolcall-fast\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 100k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/scaledown/toolcall-fast",
+        "citations": [
+          {
+            "text": "ScaleDown: Toolcall Fast on OpenRouter",
+            "url": "https://openrouter.ai/scaledown/toolcall-fast"
+          }
+        ],
+        "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency."
+      },
+      {
+        "name": "Minimax-h3_Singularity_V3",
+        "type": "Model",
+        "summary": "Open-weights Video Generation model developed by DataifyResearch.",
+        "task": "Video Generation",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "DataifyResearch",
+        "size": "Open Weights",
+        "architecture": "DataifyResearch image to video architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"DataifyResearch/Minimax-h3_Singularity_V3\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"DataifyResearch/Minimax-h3_Singularity_V3\")",
+        "benchmarks": "Hugging Face Likes: 271, Downloads: 387,899",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
+        "citations": [
+          {
+            "text": "DataifyResearch/Minimax-h3_Singularity_V3 on Hugging Face",
+            "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3"
+          }
+        ],
+        "description": "Open-weights Video Generation model developed by DataifyResearch."
+      },
+      {
+        "name": "annas_archive_index_2026-02-08_parquet",
+        "type": "Dataset",
+        "summary": "Anna’s Archive Index — Parquet This is not a eulogy. On 16 December 2026, Anna’s Archive was locked out of its servers. The operators said it appeared to be an enforcement action. No agency or rights-holder has claimed responsibility. Anna's Archive is gone. This dataset is what remains of the index. Anna’s Archive was the largest free catalogue of books and academic papers ever assembled. The same material fed big labs AI training sets. Anthropic settled an… See the full description on the dataset page:.",
+        "task": "Computer Vision",
+        "license": "Open Data",
+        "year": 2026,
+        "org": "maurienne-ai",
+        "size": "1B<n<10B",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"maurienne-ai/annas_archive_index_2026-02-08_parquet\")",
+        "benchmarks": "Hugging Face Likes: 133, Downloads: 5,454",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet",
+        "citations": [
+          {
+            "text": "maurienne-ai/annas_archive_index_2026-02-08_parquet on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet"
+          }
+        ],
+        "description": "Anna’s Archive Index — Parquet This is not a eulogy. On 16 December 2026, Anna’s Archive was locked out of its servers. The operators said it appeared to be an enforcement action. No agency or rights-holder has claimed responsibility. Anna's Archive is gone. This dataset is what remains of the index. Anna’s Archive was the largest free catalogue of books and academic papers ever assembled. The same material fed big labs AI training sets. Anthropic settled an… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "Claude Opus 5.6",
         "type": "Model",
         "summary": "Frontier Research model by Anthropic benchmarked on Artificial Analysis with an Intelligence Index of 58.9 and a verified 1000k Context window.",
@@ -9252,62 +9362,6 @@
         "popular": false,
         "approved": true,
         "description": "3D human body reconstruction and mesh estimation foundation model powered by Meta AI's DINOv3 visual backbone.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "dinov3-vitl16-pretrain-lvd1689m",
-        "org": "Meta AI",
-        "type": "Model",
-        "task": "Computer Vision",
-        "license": "Open Weights",
-        "year": 2026,
-        "size": "1689M params",
-        "summary": "Self-supervised DINOv3 Vision Transformer (ViT-L/16) pretrained on 1.689B curated visual samples by Meta AI.",
-        "architecture": "facebook image feature extraction architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"facebook/dinov3-vitl16-pretrain-lvd1689m\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"facebook/dinov3-vitl16-pretrain-lvd1689m\")",
-        "benchmarks": "Trending Score: 164, Likes: 2,145, Downloads: 703,532",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m",
-        "citations": [
-          {
-            "url": "https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m",
-            "text": "facebook/dinov3-vitl16-pretrain-lvd1689m on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Self-supervised DINOv3 Vision Transformer (ViT-L/16) pretrained on 1.689B curated visual samples by Meta AI.",
-        "submitted_by": "daily-pulse-bot"
-      },
-      {
-        "name": "physical-engineerings-last-exam",
-        "org": "Google DeepMind",
-        "type": "Dataset",
-        "task": "NLP",
-        "license": "CC-BY-4.0",
-        "year": 2026,
-        "size": "n<1K",
-        "summary": "Physical-Engineering’s Last Exam (Dev Set) Physical-Engineering’s Last Exam (PLE) is a benchmark of long-horizon engineering tasks built by licensed practicing engine.",
-        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
-        "usage": "from datasets import load_dataset\r\n\r\ndataset = load_dataset(\"google/physical-engineerings-last-exam\")",
-        "benchmarks": "Trending Score: 17, Likes: 33, Downloads: 41,085",
-        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
-        "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
-        "citations": [
-          {
-            "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
-            "text": "google/physical-engineerings-last-exam on Hugging Face Datasets"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Physical-Engineering’s Last Exam (Dev Set) Physical-Engineering’s Last Exam (PLE) is a benchmark of long-horizon engineering tasks built by licensed practicing engine.",
         "submitted_by": "daily-pulse-bot"
       }
     ]
