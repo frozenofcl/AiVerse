@@ -1,23 +1,7 @@
 {
-  "timestamp": "2026-12-21T19:38:19.687Z",
+  "timestamp": "2026-12-22T02:58:22.638Z",
   "checked": 25,
-  "healthy": 22,
-  "broken": 3,
-  "issues": [
-    {
-      "name": "Lovable.dev",
-      "url": "https://lovable.dev",
-      "status": 403
-    },
-    {
-      "name": "DeepSeek Chat",
-      "url": "https://chat.deepseek.com",
-      "status": 403
-    },
-    {
-      "name": "Arena-Hard-Auto",
-      "url": "https://github.com/sunshanghai/arena-hard-auto",
-      "status": 404
-    }
-  ]
+  "healthy": 25,
+  "broken": 0,
+  "issues": []
 }

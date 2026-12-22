@@ -1,5 +1,48 @@
 [
   {
+    "id": "action_1797908349994_vqkqx",
+    "created_at": "2026-12-22T02:59:09.994Z",
+    "timestamp": "2026-12-22T02:59:09.994Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 3 new asset(s) queued",
+    "details": "Ingested 3 asset(s): Claude Sonnet 5.6, GPT-6.2 Cyber, SmolSwarm-9B. Checked health for 25 links (0 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 49075ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 3,
+      "newlyIngested": [
+        {
+          "name": "Claude Sonnet 5.6",
+          "type": "Model",
+          "org": "Anthropic"
+        },
+        {
+          "name": "GPT-6.2 Cyber",
+          "type": "Model",
+          "org": "OpenAI"
+        },
+        {
+          "name": "SmolSwarm-9B",
+          "type": "Model",
+          "org": "Hugging Face"
+        }
+      ],
+      "brokenLinks": 0,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 49075,
+      "runId": "50958758602",
+      "runNumber": "214",
+      "sha": "b180d05",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1797881956856_xu7nf",
     "created_at": "2026-12-21T19:39:16.856Z",
     "timestamp": "2026-12-21T19:39:16.856Z",
@@ -3874,54 +3917,6 @@
       "runId": "45007430577",
       "runNumber": "144",
       "sha": "4639957",
-      "ref": "refs/heads/main",
-      "workflow": "AI Radar & Ecosystem Sync"
-    }
-  },
-  {
-    "id": "action_1795312688703_h2js0",
-    "created_at": "2026-11-22T01:58:08.703Z",
-    "timestamp": "2026-11-22T01:58:08.703Z",
-    "workflow": "AI Radar & Ecosystem Sync",
-    "action": "AI_RADAR_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "AI Radar pulse executed: 766 entries audited, 4 new asset(s) queued",
-    "details": "Ingested 4 asset(s): Solar Pro 4, Baidu: ERNIE-Light-DT-1.0, Inkling-2-Mini-Uncensored-GGUF, StepAudio-3-Music. Checked health for 25 links (2 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 52956ms.",
-    "metadata": {
-      "totalCatalogEntries": 766,
-      "newlyIngestedCount": 4,
-      "newlyIngested": [
-        {
-          "name": "Solar Pro 4",
-          "type": "Model",
-          "org": "Upstage"
-        },
-        {
-          "name": "Baidu: ERNIE-Light-DT-1.0",
-          "type": "Model",
-          "org": "baidu"
-        },
-        {
-          "name": "Inkling-2-Mini-Uncensored-GGUF",
-          "type": "Model",
-          "org": "AtomicChat"
-        },
-        {
-          "name": "StepAudio-3-Music",
-          "type": "Platform",
-          "org": "stepfun-ai"
-        }
-      ],
-      "brokenLinks": 2,
-      "trendingModels": 10,
-      "trendingPapers": 5,
-      "trendingCount": 15,
-      "securityScore": 100,
-      "durationMs": 52956,
-      "runId": "44973802073",
-      "runNumber": "143",
-      "sha": "7698262",
       "ref": "refs/heads/main",
       "workflow": "AI Radar & Ecosystem Sync"
     }

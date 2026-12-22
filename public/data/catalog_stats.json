@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T19:38:19.489Z",
+  "timestamp": "2026-12-22T02:58:22.272Z",
   "totalEntries": 569,
   "popularEntries": 300,
   "totalUsers": 10,
@@ -85,7 +85,7 @@
     "Sustainable Use License": 1
   },
   "toolOfTheDay": {
-    "name": "DeepSeek-V4-Flash-Vision-Exp",
+    "name": "DeepSeek-V4.1-Flash",
     "org": "DeepSeek AI",
     "type": "Model",
     "task": "Multimodal",
@@ -94,14 +94,14 @@
     "size": "Open Weights",
     "summary": "Open-weights Multimodal model developed by DeepSeek AI.",
     "architecture": "DeepSeek image text to text architecture with community-tuned weights.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/DeepSeek-V4-Flash-Vision-Exp\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"deepseek-ai/DeepSeek-V4-Flash-Vision-Exp\")",
-    "benchmarks": "Trending Score: 582, Likes: 631, Downloads: 184,542",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/DeepSeek-V4.1-Flash\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"deepseek-ai/DeepSeek-V4.1-Flash\")",
+    "benchmarks": "Trending Score: 1336, Likes: 1,394, Downloads: 6",
     "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
     "citations": [
       {
-        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-        "text": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp on Hugging Face"
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash on Hugging Face"
       }
     ],
     "popular": true,

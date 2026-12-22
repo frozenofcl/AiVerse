@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-21)
+### ⚡ AiVerse AI Radar (2026-12-22)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **SubQ Savant 1.5** (`Model`), **Subquadratic: SubQ Savant 1.5** (`Model`), **antbench** (`Dataset`) |
-| 🌟 **Tool of the Day** | **DeepSeek-V4-Flash-Vision-Exp** (DeepSeek AI) — [Explore](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp) |
+| 📥 **Queued for Review** | **Claude Sonnet 5.6** (`Model`), **GPT-6.2 Cyber** (`Model`), **SmolSwarm-9B** (`Model`) |
+| 🌟 **Tool of the Day** | **DeepSeek-V4.1-Flash** (DeepSeek AI) — [Explore](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Privacy-Preserving Video Understanding with Small ...](https://huggingface.co/papers/2612.08468) |
-| 🛡️ **Catalog Links Checked** | **22/25** operational |
-| 🕒 **Last Synchronized** | `Mon, 21 Dec 2026 19:39:16 GMT` |
+| 📜 **Top Daily Paper** | [CyberPlayground: A Controllable Benchmark for Repo...](https://huggingface.co/papers/2612.18102) |
+| 🛡️ **Catalog Links Checked** | **25/25** operational |
+| 🕒 **Last Synchronized** | `Tue, 22 Dec 2026 02:59:09 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->
