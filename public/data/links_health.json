@@ -1,7 +1,13 @@
 {
-  "timestamp": "2026-12-22T02:58:22.638Z",
+  "timestamp": "2026-12-22T12:21:40.211Z",
   "checked": 25,
-  "healthy": 25,
-  "broken": 0,
-  "issues": []
+  "healthy": 24,
+  "broken": 1,
+  "issues": [
+    {
+      "name": "Character.ai",
+      "url": "https://character.ai",
+      "status": 403
+    }
+  ]
 }

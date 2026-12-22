@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T02:58:22.277Z",
+  "timestamp": "2026-12-22T12:21:39.911Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,8 +58,8 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 2238,
-      "downloads": 24547,
+      "likes": 2297,
+      "downloads": 29753,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face"
@@ -67,8 +67,8 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 4557,
-      "downloads": 134345,
+      "likes": 4619,
+      "downloads": 152991,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face"
@@ -76,8 +76,8 @@
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "author": "Meta AI",
-      "likes": 1336,
-      "downloads": 24309,
+      "likes": 1396,
+      "downloads": 36579,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "source": "Hugging Face"
@@ -85,8 +85,8 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 11127,
-      "downloads": 455790,
+      "likes": 11185,
+      "downloads": 475674,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
@@ -94,43 +94,43 @@
   ],
   "papers": [
     {
-      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-      "summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
-      "upvotes": 6,
-      "arxiv_id": "2612.18102",
-      "url": "https://huggingface.co/papers/2612.18102",
-      "githubRepo": "https://github.com/cyberplayground-bench/cyberplayground"
+      "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
+      "summary": "A benchmark evaluates how different academic writing tasks and humanizer rewrites affect the detectability of AI-generated text, revealing low detector recall and complementary evasion strategies.",
+      "upvotes": 4,
+      "arxiv_id": "2612.35160",
+      "url": "https://huggingface.co/papers/2612.35160",
+      "githubRepo": "https://github.com/SpeedAI-Lab/SciDet-Bench"
     },
     {
-      "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
-      "summary": "A unified policy-optimization view of diffusion reinforcement learning reveals mechanisms and trade-offs across reverse-process, forward-process, and mixed paradigms, enabling more efficient algorithms and practical recipes for scalable visual generation.",
-      "upvotes": 1,
-      "arxiv_id": "2612.26994",
-      "url": "https://huggingface.co/papers/2612.26994",
-      "githubRepo": null
-    },
-    {
-      "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
-      "summary": "OEABench is a fine-grained evidence attribution benchmark that evaluates omni models’ joint use of multimodal evidence and their susceptibility to cross-modal distractions through controlled audiovisual questions and interventions.",
-      "upvotes": 3,
-      "arxiv_id": "2612.19105",
-      "url": "https://huggingface.co/papers/2612.19105",
-      "githubRepo": null
-    },
-    {
-      "title": "Waifu2D: We Animate Illustrations For You",
-      "summary": "In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each...",
-      "upvotes": 0,
-      "arxiv_id": "2612.20310",
-      "url": "https://huggingface.co/papers/2612.20310",
-      "githubRepo": null
-    },
-    {
-      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
-      "summary": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. ...",
+      "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+      "summary": "LiveAct is a lightweight agentic full-duplex speech framework that separates floor control from asynchronous tool execution and achieves strong real-time, tool-use, and spoken dialogue results with limited training data.",
       "upvotes": 2,
-      "arxiv_id": "2612.25624",
-      "url": "https://huggingface.co/papers/2612.25624",
+      "arxiv_id": "2612.32383",
+      "url": "https://huggingface.co/papers/2612.32383",
+      "githubRepo": "https://github.com/ictnlp/LiveAct"
+    },
+    {
+      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "summary": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-dr...",
+      "upvotes": 2,
+      "arxiv_id": "2612.35038",
+      "url": "https://huggingface.co/papers/2612.35038",
+      "githubRepo": "https://github.com/CSU-JPG/LabAtlas"
+    },
+    {
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar o...",
+      "upvotes": 5,
+      "arxiv_id": "2612.31362",
+      "url": "https://huggingface.co/papers/2612.31362",
+      "githubRepo": "https://github.com/spatial-agi/awesome-spatial-intelligence"
+    },
+    {
+      "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+      "summary": "A unified architecture co-scales feature interaction and sequence modeling for recommender ranking, improving scalability and online serving efficiency with demonstrated gains in advertising and push notification scenarios.",
+      "upvotes": 1,
+      "arxiv_id": "2612.34300",
+      "url": "https://huggingface.co/papers/2612.34300",
       "githubRepo": null
     }
   ],

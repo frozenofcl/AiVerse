@@ -1,5 +1,48 @@
 [
   {
+    "id": "action_1797942146197_nf6t0",
+    "created_at": "2026-12-22T12:22:26.197Z",
+    "timestamp": "2026-12-22T12:22:26.197Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 3 new asset(s) queued",
+    "details": "Ingested 3 asset(s): Claude Opus 5.6, MoonshotAI: Kimi Pro Latest (TEE), FLiTo. Checked health for 25 links (1 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 47906ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 3,
+      "newlyIngested": [
+        {
+          "name": "Claude Opus 5.6",
+          "type": "Model",
+          "org": "Anthropic"
+        },
+        {
+          "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+          "type": "Model",
+          "org": "~moonshotai"
+        },
+        {
+          "name": "FLiTo",
+          "type": "Model",
+          "org": "Apple"
+        }
+      ],
+      "brokenLinks": 1,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 47906,
+      "runId": "51056094084",
+      "runNumber": "215",
+      "sha": "6165f4e",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1797936866888_jkl2r",
     "created_at": "2026-12-22T10:54:26.888Z",
     "timestamp": "2026-12-22T10:54:26.888Z",
@@ -3876,27 +3919,6 @@
       "sha": "433e97b",
       "ref": "refs/heads/main",
       "workflow": "AI Radar & Ecosystem Sync"
-    }
-  },
-  {
-    "id": "action_1795349208803_e6ne5",
-    "created_at": "2026-11-22T12:06:48.803Z",
-    "timestamp": "2026-11-22T12:06:48.803Z",
-    "workflow": "Leaderboard Sync",
-    "action": "LEADERBOARD_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "Leaderboard Sync completed: 288 benchmarked frontier models active",
-    "details": "Ingested live flight data from Artificial Analysis and OpenRouter. Compiled into src/data/leaderboardData.ts in 393ms.",
-    "metadata": {
-      "totalModels": 288,
-      "durationMs": 393,
-      "targetFile": "src/data/leaderboardData.ts",
-      "runId": "45020511185",
-      "runNumber": "9",
-      "sha": "239e134",
-      "ref": "refs/heads/main",
-      "workflow": "Leaderboard Sync"
     }
   }
 ]

@@ -4,6 +4,91 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "Claude Opus 5.6",
+        "type": "Model",
+        "summary": "Frontier Research model by Anthropic benchmarked on Artificial Analysis with an Intelligence Index of 58.9 and a verified 1000k Context window.",
+        "task": "Research",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "Anthropic",
+        "size": "1000k Context · Proprietary Model",
+        "architecture": "Proprietary frontier neural architecture developed by Anthropic, featuring native 1000k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/claude-opus-5-6",
+        "benchmarks": "Context Window: 1000k Context, Intelligence Index: 58.9, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
+        "citations": [
+          {
+            "text": "Claude Opus 5.6 on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/claude-opus-5-6"
+          },
+          {
+            "text": "Claude Opus 5.6 Inference Providers",
+            "url": "https://artificialanalysis.ai/models/claude-opus-5-6/providers"
+          }
+        ],
+        "description": "Frontier Research model by Anthropic benchmarked on Artificial Analysis with an Intelligence Index of 58.9 and a verified 1000k Context window."
+      },
+      {
+        "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+        "type": "Model",
+        "summary": "This model always redirects to the latest model in the Kimi Pro family.",
+        "task": "NLP",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "~moonshotai",
+        "size": "1049k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"~moonshotai/kimi-pro-latest:tee\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee",
+        "citations": [
+          {
+            "text": "MoonshotAI: Kimi Pro Latest (TEE) on OpenRouter",
+            "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee"
+          }
+        ],
+        "description": "This model always redirects to the latest model in the Kimi Pro family."
+      },
+      {
+        "name": "FLiTo",
+        "type": "Model",
+        "summary": "Open-weights NLP model developed by Apple.",
+        "task": "NLP",
+        "license": "Apple AMLR",
+        "year": 2026,
+        "org": "Apple",
+        "size": "Open Weights",
+        "architecture": "Apple image to 3d architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"apple/FLiTo\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"apple/FLiTo\")",
+        "benchmarks": "Hugging Face Likes: 804, Downloads: 68,196",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/apple/FLiTo",
+        "citations": [
+          {
+            "text": "apple/FLiTo on Hugging Face",
+            "url": "https://huggingface.co/apple/FLiTo"
+          }
+        ],
+        "description": "Open-weights NLP model developed by Apple."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "Claude Sonnet 5.6",
         "type": "Model",
         "summary": "Frontier Research model by Anthropic benchmarked on Artificial Analysis with an Intelligence Index of 45.9 and a verified 1000k Context window.",
@@ -9223,62 +9308,6 @@
         "popular": false,
         "approved": true,
         "description": "Physical-Engineering’s Last Exam (Dev Set) Physical-Engineering’s Last Exam (PLE) is a benchmark of long-horizon engineering tasks built by licensed practicing engine.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "RelayVSR",
-        "org": "Comfy-Org",
-        "type": "Model",
-        "task": "Image Generation",
-        "license": "Apache-2.0",
-        "year": 2026,
-        "size": "Open Weights",
-        "summary": "Open-weights Image Generation model developed by Comfy-Org.",
-        "architecture": "Comfy-Org unconditional image generation architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"Comfy-Org/RelayVSR\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"Comfy-Org/RelayVSR\")",
-        "benchmarks": "Trending Score: 168, Likes: 186, Downloads: 91,134",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/Comfy-Org/RelayVSR",
-        "citations": [
-          {
-            "url": "https://huggingface.co/Comfy-Org/RelayVSR",
-            "text": "Comfy-Org/RelayVSR on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights Image Generation model developed by Comfy-Org.",
-        "submitted_by": "daily-pulse-bot"
-      },
-      {
-        "name": "Nemotron-Personas-Finance-Japan",
-        "org": "NVIDIA",
-        "type": "Dataset",
-        "task": "NLP",
-        "license": "CC-BY-4.0",
-        "year": 2026,
-        "size": "1M<n<10M",
-        "summary": "Nemotron-Personas-Finance-Japan 現実世界の分布に基づいた金融に特化したペルソナ生成のための複合AIアプローチ データセット概要 (Dataset Overview): Nemotron-Personas-Finance-Japan は、日本における.",
-        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
-        "usage": "from datasets import load_dataset\r\n\r\ndataset = load_dataset(\"nvidia/Nemotron-Personas-Finance-Japan\")",
-        "benchmarks": "Trending Score: 18, Likes: 19, Downloads: 1,732",
-        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
-        "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Finance-Japan",
-        "citations": [
-          {
-            "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Finance-Japan",
-            "text": "nvidia/Nemotron-Personas-Finance-Japan on Hugging Face Datasets"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Nemotron-Personas-Finance-Japan 現実世界の分布に基づいた金融に特化したペルソナ生成のための複合AIアプローチ データセット概要 (Dataset Overview): Nemotron-Personas-Finance-Japan は、日本における.",
         "submitted_by": "daily-pulse-bot"
       }
     ]
