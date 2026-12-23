@@ -1,5 +1,6 @@
+import { VoxLauncherLabel } from "./components/VoxLogo";
 import React, { useState, useMemo, useEffect, useCallback, useRef, lazy, Suspense } from "react";
-import { Filter, X, Check, Sparkles, ArrowLeft, AlertTriangle, Building2, Box, ChevronLeft, ChevronRight, ArrowRight, ShieldAlert, RefreshCw, Zap } from "lucide-react";
+import { Filter, X, Check, Sparkles, ArrowLeft, AlertTriangle, Building2, Box, ChevronLeft, ChevronRight, ArrowRight, ShieldAlert, RefreshCw } from "lucide-react";
 import { ThemeContext, useTheme } from "./lib/theme";
 import { useTokens } from "./lib/theme";
 import { Navbar } from "./components/Navbar";
@@ -44,6 +45,11 @@ import { useAppRouter, getRouteSeo } from "./lib/router";
 import { getRelatedEntries, getCompareCandidates } from "./lib/relatedEntries";
 
 
+function navigationMotion(): ScrollBehavior {
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth";
+}
+
+const Learn = lazy(() => import("./components/Learn"));
 const DetailModal = lazy(() =>
   import("./components/DetailModal").then((m) => ({ default: m.DetailModal })),
 );
@@ -149,6 +155,7 @@ const Inner: React.FC = () => {
   const isEntries = route.type === "entries";
   const activeView: "landing" | "catalog" = isEntries ? "catalog" : "landing";
   const [adminDashboardKey, setAdminDashboardKey] = useState(0);
+  const [openChatOnLoad, setOpenChatOnLoad] = useState(false);
   const [hasChatLoaded, setHasChatLoaded] = useState(false);
 
   useEffect(() => {
@@ -208,9 +215,9 @@ const Inner: React.FC = () => {
 
       setTimeout(() => {
         if (catalogSectionRef.current) {
-          catalogSectionRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
+          catalogSectionRef.current.scrollIntoView({ behavior: navigationMotion(), block: "start" });
         } else {
-          window.scrollTo({ top: 0, behavior: "smooth" });
+          window.scrollTo({ top: 0, behavior: navigationMotion() });
         }
       }, 60);
     },
@@ -232,7 +239,7 @@ const Inner: React.FC = () => {
   const catalogSectionRef = useRef<HTMLDivElement | null>(null);
   const scrollToCatalog = useCallback(() => {
     requestAnimationFrame(() => {
-      catalogSectionRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+      catalogSectionRef.current?.scrollIntoView({ behavior: navigationMotion(), block: "start" });
     });
   }, []);
   const [isAdding, setIsAdding] = useState(false);
@@ -1181,6 +1188,11 @@ const Inner: React.FC = () => {
           setCurrentPage(1);
           window.scrollTo(0, 0);
         }}
+        onLearn={() => {
+          handleSelectEntry(null);
+          navigate("/learn");
+          window.scrollTo(0, 0);
+        }}
         onViewLeaderboard={() => {
           handleSelectEntry(null);
           navigate("/leaderboard");
@@ -1258,15 +1270,15 @@ const Inner: React.FC = () => {
             </div>
           }
         >
-      {isPrivacy ? (
+      {route.type === "learn" ? <Learn /> : isPrivacy ? (
         <PrivacyPolicy onBackToHome={() => {
           navigate("/dashboard");
-          window.scrollTo({ top: 0, behavior: "smooth" });
+          window.scrollTo({ top: 0, behavior: navigationMotion() });
         }} />
       ) : isTerms ? (
         <TermsOfService onBackToHome={() => {
           navigate("/dashboard");
-          window.scrollTo({ top: 0, behavior: "smooth" });
+          window.scrollTo({ top: 0, behavior: navigationMotion() });
         }} />
       ) : selected ? (
         <Suspense
@@ -1293,7 +1305,7 @@ const Inner: React.FC = () => {
             }}
             onOpenPlayground={() => {
               navigate("/features/playground");
-              window.scrollTo({ top: 0, behavior: "smooth" });
+              window.scrollTo({ top: 0, behavior: navigationMotion() });
             }}
             onViewEcosystem={handleViewEcosystem}
           />
@@ -1302,7 +1314,7 @@ const Inner: React.FC = () => {
         <LeaderboardView
           onBackToHome={() => {
             navigate("/");
-            window.scrollTo({ top: 0, behavior: "smooth" });
+            window.scrollTo({ top: 0, behavior: navigationMotion() });
           }}
           onSelectEntryByName={(modelName) => {
             const entry = entries.find(e => 
@@ -1343,7 +1355,7 @@ const Inner: React.FC = () => {
           }}
           onBackToHome={() => {
             navigate("/dashboard");
-            window.scrollTo({ top: 0, behavior: "smooth" });
+            window.scrollTo({ top: 0, behavior: navigationMotion() });
           }}
           // Wizard Props
           wizardStep={wizardStep}
@@ -1377,7 +1389,7 @@ const Inner: React.FC = () => {
             onSectionChange={(sec) => navigate(`/admin?section=${sec}`, { replace: true })}
             onBackToHome={() => {
               navigate("/dashboard");
-              window.scrollTo({ top: 0, behavior: "smooth" });
+              window.scrollTo({ top: 0, behavior: navigationMotion() });
             }}
             onViewEntry={handleSelectEntry}
           />
@@ -1417,14 +1429,14 @@ const Inner: React.FC = () => {
             } else {
               navigate("/dashboard");
             }
-            window.scrollTo({ top: 0, behavior: "smooth" });
+            window.scrollTo({ top: 0, behavior: navigationMotion() });
           }}
           onViewEntry={(entry) => {
             handleSelectEntry(entry);
           }}
           onExploreCatalog={() => {
             navigate("/entries");
-            window.scrollTo({ top: 0, behavior: "smooth" });
+            window.scrollTo({ top: 0, behavior: navigationMotion() });
           }}
         />
       ) : activeView === "landing" ? (
@@ -1443,19 +1455,19 @@ const Inner: React.FC = () => {
               setCatalogDisplayMode("assets");
               setCurrentPage(1);
               navigate("/entries");
-              window.scrollTo({ top: 0, behavior: "smooth" });
+              window.scrollTo({ top: 0, behavior: navigationMotion() });
             }}
             onNavigateLeaderboard={() => {
               navigate("/leaderboard");
-              window.scrollTo({ top: 0, behavior: "smooth" });
+              window.scrollTo({ top: 0, behavior: navigationMotion() });
             }}
             onNavigateFeatures={(subpage) => {
               navigate(`/features/${subpage}`);
-              window.scrollTo({ top: 0, behavior: "smooth" });
+              window.scrollTo({ top: 0, behavior: navigationMotion() });
             }}
             onNavigateChat={() => {
               navigate("/chat");
-              window.scrollTo({ top: 0, behavior: "smooth" });
+              window.scrollTo({ top: 0, behavior: navigationMotion() });
             }}
           />
 
@@ -1474,16 +1486,16 @@ const Inner: React.FC = () => {
                 setCatalogDisplayMode("assets");
                 navigate("/entries");
                 setCurrentPage(1);
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
               onViewEcosystems={() => {
                 setCatalogDisplayMode("ecosystems");
                 navigate("/entries?view=ecosystems");
                 setCurrentPage(1);
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
               onScrollToRadar={() => {
-                document.getElementById("radar-pulse")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                document.getElementById("radar-pulse")?.scrollIntoView({ behavior: navigationMotion(), block: "start" });
               }}
             />
 
@@ -1499,12 +1511,12 @@ const Inner: React.FC = () => {
               onToggleBookmark={handleToggleBookmark}
               onViewSaved={() => {
                 navigate("/entries?tab=saved");
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
               onOpenAuth={(mode) => openAuthModal(mode)}
               onOpenWizard={() => {
                 navigate("/features/wizard");
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
               onQuickInterestsChange={handleQuickInterestsChange}
             />
@@ -1521,7 +1533,7 @@ const Inner: React.FC = () => {
                 setCompareToolA(toolA);
                 setCompareToolB(toolB);
                 navigate("/features/compare");
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
               onViewAll={(targetCat) => {
                 if (targetCat === "Ecosystems") {
@@ -1535,7 +1547,7 @@ const Inner: React.FC = () => {
                   navigate("/entries");
                 }
                 setCurrentPage(1);
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
               searchQuery={searchInput}
               activeCategory={catalogDisplayMode === "ecosystems" ? "Ecosystems" : typeFilter}
@@ -1559,7 +1571,7 @@ const Inner: React.FC = () => {
                 setTaskFilter("All Tasks");
                 navigate("/entries");
                 setCurrentPage(1);
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
               onFilterByTask={(targetTask) => {
                 setCatalogDisplayMode("assets");
@@ -1567,11 +1579,11 @@ const Inner: React.FC = () => {
                 setTaskFilter(targetTask);
                 navigate("/entries");
                 setCurrentPage(1);
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
               onOpenLeaderboard={() => {
                 navigate("/leaderboard");
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
             />
 
@@ -1584,19 +1596,19 @@ const Inner: React.FC = () => {
               onOpenAuth={(mode) => openAuthModal(mode)}
               onOpenWizard={() => {
                 navigate("/features/wizard");
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
               onOpenArena={() => {
                 navigate("/features/compare");
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
               onOpenPlayground={() => {
                 navigate("/features/playground");
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
               onOpenSuite={() => {
                 navigate("/features");
-                window.scrollTo({ top: 0, behavior: "smooth" });
+                window.scrollTo({ top: 0, behavior: navigationMotion() });
               }}
             />
           </div>
@@ -1786,7 +1798,7 @@ const Inner: React.FC = () => {
                       onClick={() => {
                         setCatalogDisplayMode("ecosystems");
                         setCurrentPage(1);
-                        window.scrollTo({ top: 0, behavior: "smooth" });
+                        window.scrollTo({ top: 0, behavior: navigationMotion() });
                       }}
                       className="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white transition-all cursor-pointer shadow-sm shadow-indigo-500/20"
                     >
@@ -1912,7 +1924,7 @@ const Inner: React.FC = () => {
                             <button
                               onClick={() => {
                                 setCurrentPage((p) => Math.max(1, p - 1));
-                                window.scrollTo({ top: 0, behavior: "smooth" });
+                                window.scrollTo({ top: 0, behavior: navigationMotion() });
                               }}
                               disabled={currentPage === 1}
                               className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-medium border border-neutral-200 dark:border-white/[0.08] bg-white dark:bg-[#121319] text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-white/[0.05] disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-all shadow-xs"
@@ -1943,7 +1955,7 @@ const Inner: React.FC = () => {
                                     key={pageNum}
                                     onClick={() => {
                                       setCurrentPage(pageNum);
-                                      window.scrollTo({ top: 0, behavior: "smooth" });
+                                      window.scrollTo({ top: 0, behavior: navigationMotion() });
                                     }}
                                     className={`min-w-8 h-8 flex items-center justify-center rounded-xl text-xs font-semibold transition-all cursor-pointer ${
                                       isCurrent
@@ -1960,7 +1972,7 @@ const Inner: React.FC = () => {
                             <button
                               onClick={() => {
                                 setCurrentPage((p) => Math.min(totalPages, p + 1));
-                                window.scrollTo({ top: 0, behavior: "smooth" });
+                                window.scrollTo({ top: 0, behavior: navigationMotion() });
                               }}
                               disabled={currentPage === totalPages}
                               className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-medium border border-neutral-200 dark:border-white/[0.08] bg-white dark:bg-[#121319] text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-white/[0.05] disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-all shadow-xs"
@@ -2020,7 +2032,7 @@ const Inner: React.FC = () => {
                 onClick={(e) => {
                   e.preventDefault();
                   navigate("/dashboard");
-                  window.scrollTo({ top: 0, behavior: "smooth" });
+                  window.scrollTo({ top: 0, behavior: navigationMotion() });
                 }}
                 className="flex items-center gap-3 text-neutral-900 dark:text-white hover:opacity-85 transition-opacity"
               >
@@ -2068,7 +2080,7 @@ const Inner: React.FC = () => {
                   <button 
                     onClick={() => { 
                       navigate("/entries");
-                      window.scrollTo({ top: 0, behavior: "smooth" }); 
+                      window.scrollTo({ top: 0, behavior: navigationMotion() });
                     }} 
                     className="hover:underline hover:text-neutral-900 dark:hover:text-white cursor-pointer text-left transition-colors"
                   >
@@ -2079,7 +2091,7 @@ const Inner: React.FC = () => {
                   <button 
                     onClick={() => { 
                       navigate("/entries?view=ecosystems");
-                      window.scrollTo({ top: 0, behavior: "smooth" }); 
+                      window.scrollTo({ top: 0, behavior: navigationMotion() });
                     }} 
                     className="hover:underline hover:text-neutral-900 dark:hover:text-white cursor-pointer text-left transition-colors"
                   >
@@ -2090,7 +2102,7 @@ const Inner: React.FC = () => {
                   <button 
                     onClick={() => { 
                       navigate("/features/compare");
-                      window.scrollTo({ top: 0, behavior: "smooth" }); 
+                      window.scrollTo({ top: 0, behavior: navigationMotion() });
                     }} 
                     className="hover:underline hover:text-neutral-900 dark:hover:text-white cursor-pointer text-left transition-colors"
                   >
@@ -2101,7 +2113,7 @@ const Inner: React.FC = () => {
                   <button 
                     onClick={() => { 
                       navigate("/features/wizard");
-                      window.scrollTo({ top: 0, behavior: "smooth" }); 
+                      window.scrollTo({ top: 0, behavior: navigationMotion() });
                     }} 
                     className="hover:underline hover:text-neutral-900 dark:hover:text-white cursor-pointer text-left transition-colors"
                   >
@@ -2112,7 +2124,7 @@ const Inner: React.FC = () => {
                   <button 
                     onClick={() => { 
                       navigate("/features/playground");
-                      window.scrollTo({ top: 0, behavior: "smooth" }); 
+                      window.scrollTo({ top: 0, behavior: navigationMotion() });
                     }} 
                     className="hover:underline hover:text-neutral-900 dark:hover:text-white cursor-pointer text-left transition-colors"
                   >
@@ -2123,7 +2135,7 @@ const Inner: React.FC = () => {
                   <button 
                     onClick={() => { 
                       navigate("/features");
-                      window.scrollTo({ top: 0, behavior: "smooth" }); 
+                      window.scrollTo({ top: 0, behavior: navigationMotion() });
                     }} 
                     className="hover:underline hover:text-neutral-900 dark:hover:text-white cursor-pointer text-left transition-colors"
                   >
@@ -2190,7 +2202,7 @@ const Inner: React.FC = () => {
                   <button 
                     onClick={() => { 
                       navigate("/privacy");
-                      window.scrollTo({ top: 0, behavior: "smooth" }); 
+                      window.scrollTo({ top: 0, behavior: navigationMotion() });
                     }} 
                     className="hover:underline hover:text-neutral-900 dark:hover:text-white cursor-pointer text-left transition-colors"
                   >
@@ -2201,7 +2213,7 @@ const Inner: React.FC = () => {
                   <button 
                     onClick={() => { 
                       navigate("/terms");
-                      window.scrollTo({ top: 0, behavior: "smooth" }); 
+                      window.scrollTo({ top: 0, behavior: navigationMotion() });
                     }} 
                     className="hover:underline hover:text-neutral-900 dark:hover:text-white cursor-pointer text-left transition-colors"
                   >
@@ -2247,7 +2259,7 @@ const Inner: React.FC = () => {
               <button
                 onClick={() => {
                   navigate("/features");
-                  window.scrollTo({ top: 0, behavior: "smooth" });
+                  window.scrollTo({ top: 0, behavior: navigationMotion() });
                 }}
                 className="hover:underline text-neutral-700 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white cursor-pointer transition-colors"
               >
@@ -2280,7 +2292,7 @@ const Inner: React.FC = () => {
               <button
                 onClick={() => {
                   navigate("/privacy");
-                  window.scrollTo({ top: 0, behavior: "smooth" });
+                  window.scrollTo({ top: 0, behavior: navigationMotion() });
                 }}
                 className="hover:underline text-neutral-700 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white cursor-pointer transition-colors"
               >
@@ -2289,7 +2301,7 @@ const Inner: React.FC = () => {
               <button
                 onClick={() => {
                   navigate("/terms");
-                  window.scrollTo({ top: 0, behavior: "smooth" });
+                  window.scrollTo({ top: 0, behavior: navigationMotion() });
                 }}
                 className="hover:underline text-neutral-700 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-white cursor-pointer transition-colors"
               >
@@ -2374,23 +2386,18 @@ const Inner: React.FC = () => {
         <button
           type="button"
           onClick={() => {
+            setOpenChatOnLoad(true);
             setHasChatLoaded(true);
           }}
-          className="group fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-40 flex items-center gap-2 px-3.5 py-2.5 rounded-full shadow-[0_8px_30px_rgba(0,0,0,0.18)] dark:shadow-[0_8px_30px_rgba(255,255,255,0.12)] bg-neutral-950 text-white dark:bg-white dark:text-neutral-950 border border-neutral-800 dark:border-white/20 hover:border-neutral-700 dark:hover:border-white/40 transition-colors duration-150 cursor-pointer"
+          className="vox-launcher"
           aria-label="Open Vox AI Assistant"
         >
-          <div className="relative flex items-center justify-center w-6 h-6 rounded-full bg-gradient-to-tr from-indigo-500 to-violet-500 text-white shadow-xs">
-            <Zap size={13} className="fill-white" />
-            <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-400 ring-2 ring-neutral-900 dark:ring-white" />
-          </div>
-          <span className="text-xs font-semibold tracking-wide">Ask Vox</span>
-          <span className="text-[10px] uppercase font-bold px-1.5 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 dark:text-indigo-600 border border-indigo-500/30">
-            Groq LPU
-          </span>
+          <VoxLauncherLabel />
         </button>
       ) : (
         <Suspense fallback={null}>
           <ChatWidget
+            initialOpen={openChatOnLoad}
             entryNames={entryNames}
             onEntrySelect={selectEntryByName}
             entries={entries}
@@ -2484,19 +2491,19 @@ const Inner: React.FC = () => {
             setCatalogDisplayMode("assets");
             setCurrentPage(1);
             navigate("/entries");
-            window.scrollTo({ top: 0, behavior: "smooth" });
+            window.scrollTo({ top: 0, behavior: navigationMotion() });
           }}
           onNavigateLeaderboard={() => {
             navigate("/leaderboard");
-            window.scrollTo({ top: 0, behavior: "smooth" });
+            window.scrollTo({ top: 0, behavior: navigationMotion() });
           }}
           onNavigateFeatures={(subpage) => {
             navigate(subpage === "overview" ? "/features" : `/features/${subpage}`);
-            window.scrollTo({ top: 0, behavior: "smooth" });
+            window.scrollTo({ top: 0, behavior: navigationMotion() });
           }}
           onNavigateChat={() => {
             navigate("/chat");
-            window.scrollTo({ top: 0, behavior: "smooth" });
+            window.scrollTo({ top: 0, behavior: navigationMotion() });
           }}
           onAddEntry={handleAddClick}
         />

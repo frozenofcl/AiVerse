@@ -1,3 +1,4 @@
+import { VoxLogo } from "./VoxLogo";
 import React, { useMemo, useRef, useState } from "react";
 import {
   ArrowRight,
@@ -9,7 +10,6 @@ import {
   Swords,
   Trophy,
   X,
-  Zap,
 } from "lucide-react";
 import { searchCatalogQuickMatches } from "../lib/dashboard";
 import { TYPE_GLYPH, useTheme } from "../lib/theme";
@@ -51,11 +51,8 @@ const CSS = `
 .dh-fade{animation:dh-fade .4s ease-out both}
 .dh-marquee{animation:dh-marquee 50s linear infinite}
 .dh-marquee:hover{animation-play-state:paused}
-.dh-btn::after{content:"";position:absolute;inset:auto 14% -2px;height:3px;border-radius:9px;background:linear-gradient(90deg,#8b5cf6,#3b82f6,#10b981,#facc15,#f43f5e,#8b5cf6);background-size:200% 100%;filter:blur(2.5px);animation:dh-slide 5s linear infinite;transition:inset .3s,filter .3s}
-.dh-btn:hover::after{inset:auto 6% -3px;filter:blur(5px)}
 @keyframes dh-fade{from{opacity:0.6;transform:translateY(4px)}to{opacity:1;transform:none}}
 @keyframes dh-marquee{to{transform:translateX(-50%)}}
-@keyframes dh-slide{to{background-position:200% 0}}
 @media (prefers-reduced-motion:reduce){.dh-hero *,.dh-hero *::after{animation:none!important}}
 `;
 
@@ -286,7 +283,7 @@ const Halftone: React.FC<{ dark: boolean }> = ({ dark }) => {
           "linear-gradient(to bottom, transparent, black 8%, black 85%, transparent 100%)",
       }}
     >
-      <canvas ref={ref} className="h-full w-full" />
+      <canvas ref={ref} className="h-full w-full opacity-35 [mask-image:radial-gradient(ellipse_at_center,transparent_26%,black_74%)]" />
     </div>
   );
 };
@@ -350,7 +347,7 @@ export const DashboardHero: React.FC<DashboardHeroProps> = ({
 
   return (
     <section
-      className={`dh-hero relative flex min-h-[calc(100vh-4rem)] min-h-[calc(100dvh-4rem)] w-full flex-col overflow-hidden border-b text-neutral-950 transition-colors dark:text-white ${
+      className={`dh-hero relative flex min-h-[calc(100svh-4rem)] w-full flex-col overflow-hidden border-b text-neutral-950 transition-colors dark:text-white ${
         isAmoled
           ? "border-white/[0.08] bg-[#050507]"
           : "border-neutral-200/80 bg-white dark:border-white/[0.08] dark:bg-[#050507]"
@@ -379,15 +376,15 @@ export const DashboardHero: React.FC<DashboardHeroProps> = ({
         </button>
 
         <h1 className="max-w-4xl text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-medium leading-[1.12] sm:leading-[1.05] tracking-[-0.035em]">
-          <span className="block text-neutral-600 dark:text-neutral-300">Discover the Frontier</span>
-          <span className="block">and Map the AI Universe.</span>
+          <span className="block">Explore the AI universe.</span>
+          <span className="block text-indigo-600 dark:text-indigo-400">Find your next model.</span>
         </h1>
 
         <p
           className="dh-fade mt-4 sm:mt-5 max-w-xl text-sm leading-relaxed text-neutral-600 sm:text-base dark:text-neutral-300"
           style={{ animationDelay: "0.15s" }}
         >
-          The citation-backed AI intelligence hub. Verified architectures, frontier benchmarks, and live ecosystem telemetry.
+          Search models, tools, and datasets. Compare benchmarks and explore the labs behind them.
         </p>
 
         {/* Hero Instant Command Search */}
@@ -561,15 +558,15 @@ export const DashboardHero: React.FC<DashboardHeroProps> = ({
 
         {/* Primary CTA + Quick Action Launchers */}
         <div
-          className="dh-cutout dh-fade relative z-10 mt-6 flex flex-wrap items-center justify-center gap-2.5"
+          className="dh-cutout dh-fade relative z-10 mt-6 grid w-full max-w-sm grid-cols-2 gap-2 sm:flex sm:max-w-none sm:flex-wrap sm:items-center sm:justify-center sm:gap-2.5 [&>button]:justify-center"
           style={{ animationDelay: "0.3s" }}
         >
           <button
             type="button"
             onClick={onScrollToCatalog}
-            className="dh-btn group relative inline-flex cursor-pointer items-center gap-2 rounded-full bg-neutral-950 px-5 py-2.5 text-xs sm:text-sm font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-500 dark:bg-white dark:text-neutral-950"
+            className="dh-btn col-span-2 group relative inline-flex cursor-pointer items-center gap-2 rounded-full bg-neutral-950 px-5 py-2.5 text-xs sm:text-sm font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-500 dark:bg-white dark:text-neutral-950"
           >
-            Explore Intelligence Hub
+            Explore dashboard
             <ChevronDown size={15} className="transition-transform group-hover:translate-y-0.5" />
           </button>
 
@@ -628,7 +625,7 @@ export const DashboardHero: React.FC<DashboardHeroProps> = ({
                   : "border-neutral-200 bg-white/90 text-neutral-700 hover:border-neutral-300 hover:text-neutral-950 shadow-2xs"
               }`}
             >
-              <Zap size={13} className="text-emerald-500" />
+              <VoxLogo size={18} />
               <span>Ask Vox</span>
             </button>
           )}

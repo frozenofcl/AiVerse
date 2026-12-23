@@ -1,3 +1,4 @@
+import { VoxLogo, VoxLauncherLabel } from "./VoxLogo";
 import React, { useState, useRef, useEffect, useMemo, useCallback } from 'react';
 import {
   X,
@@ -7,7 +8,7 @@ import {
   Check,
   AlertCircle,
   ExternalLink,
-  Sparkles,
+  ChevronRight,
   Mic,
   MicOff,
   Volume2,
@@ -145,27 +146,31 @@ export const parseContentAndReasoning = (content?: string, reasoning?: string) =
 
 const PREBUILT_PROMPTS = [
   {
-    title: "DeepSeek-R1 vs OpenAI o1",
-    subtitle: "Compare architectures, reasoning traces & pricing",
-    prompt: "Compare DeepSeek-R1 vs OpenAI o1 across architecture, mathematical reasoning benchmarks, and inference cost trade-offs.",
+    icon: Scale,
+    title: "Compare two models",
+    subtitle: "Quality, cost, and speed",
+    prompt: "Compare two models for a customer support chatbot. Ask about my requirements first.",
     mode: "compare" as ChatMode,
   },
   {
-    title: "Top Open-Source Coding LLMs",
-    subtitle: "Qwen 2.5-Coder vs DeepSeek vs Llama",
-    prompt: "What are the top 3 open-weights models for AI coding in 2025? Compare their HumanEval scores and VRAM footprints.",
+    icon: Code,
+    title: "Find a coding assistant",
+    subtitle: "Local models that fit my hardware",
+    prompt: "Help me choose a local coding model. Ask about my hardware and coding tasks first.",
     mode: "code" as ChatMode,
   },
   {
-    title: "Claude 3.7 Hybrid Reasoning",
-    subtitle: "Instant response vs dynamic thinking budgets",
-    prompt: "Explain how Claude 3.7 Sonnet's hybrid reasoning mechanism works and when to allocate higher thinking budgets.",
+    icon: Brain,
+    title: "Explain reasoning models",
+    subtitle: "When extra thinking time helps",
+    prompt: "Explain reasoning models with a short example and show when extra thinking time helps.",
     mode: "reasoning" as ChatMode,
   },
   {
-    title: "Groq LPU vs Traditional GPUs",
-    subtitle: "Deterministic architecture delivering 500+ tok/s",
-    prompt: "Why do Groq LPUs achieve 500+ tokens/sec on open models compared to H100 clusters? Explain the architectural differences.",
+    icon: Zap,
+    title: "Understand inference",
+    subtitle: "How GPUs and LPUs differ",
+    prompt: "Compare GPU and LPU inference in terms of throughput, latency, and flexibility.",
     mode: "flagship" as ChatMode,
   },
 ];
@@ -233,8 +238,8 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
           {
             role: 'assistant',
             content: userName
-              ? `Hello **${userName}**! I'm **Vox**, running on **Groq LPU silicon** delivering 500+ tokens/sec inference. Ask me to compare models, analyze architectures, or check benchmark performance across our 330+ indexed technologies.`
-              : `Hello! I'm **Vox**, running on **Groq LPU silicon** delivering 500+ tokens/sec inference. Ask me to compare frontier models, analyze architectures, or check benchmark performance across our 330+ indexed technologies.`,
+              ? `Hello **${userName}**! I'm **Vox**, your guide to the AI catalog. What would you like to explore?`
+              : `Hello! I'm **Vox**, your guide to the AI catalog. What would you like to explore?`,
           },
         ],
       },
@@ -285,8 +290,8 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
         {
           role: 'assistant',
           content: userName
-            ? `Hello **${userName}**! I'm **Vox**, running on **Groq LPU silicon** delivering 500+ tokens/sec inference. Ask me to compare models, analyze architectures, or check benchmark performance across our 330+ indexed technologies.`
-            : `Hello! I'm **Vox**, running on **Groq LPU silicon** delivering 500+ tokens/sec inference. Ask me to compare frontier models, analyze architectures, or check benchmark performance across our 330+ indexed technologies.`,
+            ? `Hello **${userName}**! I'm **Vox**, your guide to the AI catalog. What would you like to explore?`
+            : `Hello! I'm **Vox**, your guide to the AI catalog. What would you like to explore?`,
         },
       ],
     };
@@ -335,8 +340,8 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
           {
             role: 'assistant',
             content: userName
-              ? `Hello **${userName}**! I'm **Vox**, running on **Groq LPU silicon** delivering 500+ tokens/sec inference. Ask me to compare models, analyze architectures, or check benchmark performance across our 330+ indexed technologies.`
-              : `Hello! I'm **Vox**, running on **Groq LPU silicon** delivering 500+ tokens/sec inference. Ask me to compare frontier models, analyze architectures, or check benchmark performance across our 330+ indexed technologies.`,
+              ? `Hello **${userName}**! I'm **Vox**, your guide to the AI catalog. What would you like to explore?`
+              : `Hello! I'm **Vox**, your guide to the AI catalog. What would you like to explore?`,
           },
         ],
       };
@@ -899,7 +904,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
   }, [entries, onEntrySelect, copiedCodeText]);
 
   // Main Streaming Send Handler
-  const handleSend = async (textToSend?: string) => {
+  const handleSend = async (textToSend?: string, mode = currentMode) => {
     const text = textToSend && typeof textToSend === 'string' ? textToSend : input;
     if (!text.trim() || isStreaming) return;
 
@@ -945,7 +950,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
     abortControllerRef.current = controller;
 
     try {
-      const modeConfig = CHAT_MODES.find((m) => m.id === currentMode) || CHAT_MODES[0];
+      const modeConfig = CHAT_MODES.find((m) => m.id === mode) || CHAT_MODES[0];
       const requestMessages = messages.filter((m) => m.role !== 'error');
 
       const response = await fetch('/api/chat', {
@@ -1127,7 +1132,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
     );
   }, [sessions, searchHistoryQuery]);
 
-  const isInitialEmpty = messages.length <= 1;
+  const isInitialEmpty = !messages.some((message) => message.role === 'user');
 
   // ══════════════════════════════════════════════════════════════════════
   // MODE 1: FULLSCREEN CHATGPT STUDIO (/chat route)
@@ -1152,14 +1157,10 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
           {/* Sidebar Top: Logo + Collapse Sidebar */}
           <div className="p-3 flex items-center justify-between border-b border-neutral-200/70 dark:border-white/[0.06]">
             <div className="flex items-center gap-2 px-2">
-              <div className="w-6 h-6 rounded-lg bg-gradient-to-tr from-indigo-500 to-violet-500 text-white flex items-center justify-center shadow-xs">
-                <Zap size={13} className="fill-white" />
-              </div>
+              <VoxLogo size={32} />
               <div className="flex items-center gap-1.5">
                 <span className="font-bold text-sm tracking-tight">Vox</span>
-                <span className="text-[10px] px-1.5 py-0.5 rounded bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-semibold border border-indigo-500/20">
-                  Groq LPU
-                </span>
+
               </div>
             </div>
 
@@ -1293,11 +1294,9 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
                   onClick={() => setShowModeDropdown(!showModeDropdown)}
                   className="flex items-center gap-2 px-3 py-1.5 rounded-xl hover:bg-neutral-100 dark:hover:bg-white/[0.08] transition-colors cursor-pointer font-bold text-base text-neutral-900 dark:text-white tracking-tight"
                 >
-                  <Zap size={15} className="text-indigo-500 fill-indigo-500" />
+                  <VoxLogo size={23} />
                   <span>{currentModeConfig.name}</span>
-                  <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-indigo-500/10 text-indigo-600 dark:text-indigo-300 font-semibold border border-indigo-500/20">
-                    Groq LPU
-                  </span>
+
                   <ChevronDown size={14} className="text-neutral-400 mt-0.5" />
                 </button>
 
@@ -1327,7 +1326,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
                           </div>
                           <div className="min-w-0 flex-1">
                             <p className="text-xs font-semibold leading-tight">{mode.name}</p>
-                            <p className="text-[10px] text-neutral-400 line-clamp-1 mt-0.5">{mode.tagline}</p>
+                            <p className="text-xs text-neutral-500 dark:text-neutral-400 line-clamp-1 mt-0.5">{mode.tagline}</p>
                           </div>
                           {isSelected && <Check size={14} className="text-indigo-600 dark:text-indigo-400 shrink-0" />}
                         </button>
@@ -1400,19 +1399,17 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
           </header>
 
           {/* Centered Conversation Area */}
-          <div className="flex-1 overflow-y-auto px-4 sm:px-6 py-6 no-scrollbar flex flex-col justify-between">
-            {/* Empty / Welcome State ("What can I help with?") */}
+          <div className="vox-thread flex-1 overflow-y-auto px-4 sm:px-6 py-6 no-scrollbar flex flex-col justify-between">
+            {/* Empty / Welcome State ("What would you like to explore?") */}
             {isInitialEmpty ? (
               <div className="max-w-2xl mx-auto w-full my-auto flex flex-col items-center text-center animate-[fadeUp_0.25s_ease-out]">
-                <div className="w-14 h-14 rounded-2xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20 flex items-center justify-center mb-5 ring-8 ring-indigo-500/5">
-                  <Sparkles size={26} />
-                </div>
+                <VoxLogo size={76} className="mb-4 drop-shadow-lg" />
 
                 <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2">
-                  What can I help with?
+                  What would you like to explore?
                 </h2>
                 <p className="text-sm text-neutral-500 dark:text-neutral-400 max-w-md mb-8 leading-relaxed">
-                  Ask me anything about foundation models, benchmark scores, architectures, or open-source AI frameworks.
+                  Compare models, understand benchmarks, or find a tool for your next project.
                 </p>
 
                 {/* Suggestion prompt cards */}
@@ -1422,14 +1419,16 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
                       key={idx}
                       onClick={() => {
                         setCurrentMode(item.mode);
-                        handleSend(item.prompt);
+                        handleSend(item.prompt, item.mode);
                       }}
-                      className="p-4 rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[#0c0d11] hover:bg-neutral-50 dark:hover:bg-[#121319] hover:border-indigo-300 dark:hover:border-indigo-500/35 transition-all group cursor-pointer shadow-2xs"
+                      className="vox-prompt p-4 rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[#0c0d11] hover:bg-neutral-50 dark:hover:bg-[#121319] hover:border-indigo-300 dark:hover:border-indigo-500/35 transition-all group cursor-pointer shadow-2xs"
                     >
-                      <h4 className="text-xs font-semibold text-neutral-900 dark:text-neutral-200 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">
+                      <item.icon size={19} className="vox-topic" />
+                      <ChevronRight size={15} className="vox-next" />
+                      <h4 className="text-sm font-semibold text-neutral-900 dark:text-neutral-200 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">
                         {item.title}
                       </h4>
-                      <p className="text-[11px] text-neutral-500 dark:text-neutral-400 line-clamp-1 mt-1">
+                      <p className="text-xs text-neutral-500 dark:text-neutral-400 line-clamp-1 mt-1">
                         {item.subtitle}
                       </p>
                     </button>
@@ -1456,7 +1455,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
                     >
                       {!isUser && (
                         <div className="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0 shadow-sm shadow-indigo-500/20 mt-1">
-                          <Sparkles size={15} />
+                          <VoxLogo size="85%" variant="current" />
                         </div>
                       )}
 
@@ -1597,7 +1596,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
           <footer className="p-4 shrink-0 bg-gradient-to-t from-neutral-50 via-neutral-50/90 to-transparent dark:from-[#050507] dark:via-[#050507]/90 dark:to-transparent">
             <div className="max-w-3xl mx-auto w-full">
               <div className="rounded-2xl border border-neutral-200 dark:border-white/[0.1] bg-white dark:bg-[#0c0d11] shadow-lg p-3 flex flex-col focus-within:ring-2 focus-within:ring-indigo-500/20 focus-within:border-indigo-500/40 transition-all">
-                <textarea
+                <textarea aria-label="Message Vox"
                   ref={textareaRef}
                   rows={1}
                   value={input}
@@ -1607,7 +1606,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
                     e.target.style.height = Math.min(e.target.scrollHeight, 180) + 'px';
                   }}
                   onKeyDown={(e) => {
-                    if (e.key === 'Enter' && !e.shiftKey) {
+                    if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
                       e.preventDefault();
                       handleSend();
                     }
@@ -1635,7 +1634,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
                     )}
 
                     <span className="text-xs text-neutral-400 hidden sm:inline ml-1 font-medium">
-                      Groq LPU Engine • 500+ tok/s
+                      Shift + Enter for a new line
                     </span>
                   </div>
 
@@ -1667,7 +1666,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
               </div>
 
               <p className="text-[11px] text-center text-neutral-400 dark:text-neutral-500 mt-2.5">
-                Accelerated by Groq LPU silicon delivering 500+ tokens/sec. Verify specs with AiVerse directory.
+                Vox can make mistakes. Check important details against the original sources.
               </p>
             </div>
           </footer>
@@ -1688,38 +1687,26 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
             ensureNewSessionOnOpen();
             setIsMiniOpen(true);
           }}
-          className="group fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-40 flex items-center gap-2 px-3.5 py-2.5 rounded-full shadow-[0_8px_30px_rgba(0,0,0,0.18)] dark:shadow-[0_8px_30px_rgba(255,255,255,0.12)] bg-neutral-950 text-white dark:bg-white dark:text-neutral-950 border border-neutral-800 dark:border-white/20 hover:border-neutral-700 dark:hover:border-white/40 transition-colors duration-150 cursor-pointer"
+          className="vox-launcher"
           aria-label="Open Vox AI Assistant"
         >
-          <div className="relative flex items-center justify-center w-6 h-6 rounded-full bg-gradient-to-tr from-indigo-500 to-violet-500 text-white shadow-xs">
-            <Zap size={13} className="fill-white" />
-            <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-400 ring-2 ring-neutral-900 dark:ring-white" />
-          </div>
-          <span className="font-semibold text-xs tracking-tight">Vox</span>
-          <span className="text-[10px] px-1.5 py-0.5 rounded-full font-bold bg-indigo-500/20 text-indigo-300 dark:text-indigo-600 border border-indigo-500/30">
-            Groq LPU
-          </span>
+          <VoxLauncherLabel />
         </button>
       )}
 
       {/* ── Compact Mini Floating Card in Right Bottom Corner ── */}
       {isMiniOpen && (
-        <div className="fixed bottom-3 right-3 sm:bottom-6 sm:right-6 z-50 w-[calc(100vw-24px)] sm:w-[410px] h-[520px] max-h-[calc(100dvh-24px)] rounded-2xl shadow-[0_20px_60px_rgba(0,0,0,0.25)] dark:shadow-[0_24px_70px_rgba(0,0,0,0.75)] bg-white dark:bg-[#0c0d11] border border-neutral-200/90 dark:border-white/[0.08] flex flex-col overflow-hidden backdrop-blur-2xl animate-[fadeUp_0.2s_ease-out]">
+        <div className="fixed bottom-3 right-3 sm:bottom-6 sm:right-6 z-50 w-[calc(100vw-24px)] sm:w-[400px] h-[560px] max-h-[calc(100dvh-24px)] rounded-3xl shadow-[0_20px_60px_rgba(0,0,0,0.25)] dark:shadow-[0_24px_70px_rgba(0,0,0,0.75)] bg-white dark:bg-[#0c0d11] border border-neutral-200/90 dark:border-white/[0.08] flex flex-col overflow-hidden backdrop-blur-2xl animate-[fadeUp_0.2s_ease-out]">
           {/* Mini Header */}
           <div className="px-3.5 py-2.5 border-b border-neutral-200/80 dark:border-white/[0.08] bg-neutral-50/90 dark:bg-[#090a0e]/90 backdrop-blur-xl flex items-center justify-between shrink-0">
             <div className="flex items-center gap-2">
               <div className="relative">
-                <div className="w-6 h-6 rounded-lg bg-gradient-to-tr from-indigo-500 to-violet-500 text-white flex items-center justify-center shadow-xs">
-                  <Zap size={13} className="fill-white" />
-                </div>
-                <span className="absolute -bottom-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-400 ring-1 ring-white dark:ring-[#090a0e]" />
+                <VoxLogo size={32} />
+
               </div>
               <div className="flex items-center gap-1.5">
                 <span className="font-bold text-xs text-neutral-900 dark:text-white">Vox</span>
-                <span className="text-[10px] px-1.5 py-0.5 rounded bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-semibold flex items-center gap-0.5 border border-indigo-500/20">
-                  <Zap size={9} className="fill-indigo-500" />
-                  Groq LPU
-                </span>
+
                 {currentUserKey ? (
                   <span className="inline-flex items-center gap-0.5 text-[9.5px] px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 font-medium" title="Conversations saved to account">
                     <Cloud size={9} />
@@ -1739,9 +1726,9 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
                   onNavigateToChat?.();
                 }}
                 className="flex items-center gap-1 px-2 py-1 rounded-md text-[11px] font-semibold text-indigo-600 dark:text-indigo-400 hover:bg-indigo-500/10 transition-colors cursor-pointer mr-1 border border-indigo-500/20"
-                title="Expand to Fullscreen Groq Studio (/chat)"
+                title="Open full chat"
               >
-                <span>/chat</span>
+                <span>Expand</span>
                 <Maximize2 size={11} />
               </button>
 
@@ -1764,26 +1751,28 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
           </div>
 
           {/* Mini Message Thread */}
-          <div className="flex-1 overflow-y-auto px-3.5 py-3 flex flex-col gap-3.5 text-xs no-scrollbar bg-white dark:bg-[#050507]">
+          <div className="vox-thread flex-1 overflow-y-auto px-4 py-4 flex flex-col gap-4 text-sm no-scrollbar bg-white dark:bg-[#050507]">
             {isInitialEmpty && (
-              <div className="py-2 flex flex-col gap-2.5 animate-[fadeUp_0.15s_ease-out]">
+              <div className="my-auto py-2 flex flex-col gap-5 animate-[fadeUp_0.15s_ease-out]">
                 <div>
-                  <h3 className="font-bold text-xs text-neutral-900 dark:text-white">
-                    What can I help with?
+                  <h3 className="text-xl tracking-tight font-semibold text-neutral-900 dark:text-white">
+                    What would you like to explore?
                   </h3>
-                  <p className="text-[11px] text-neutral-500 dark:text-neutral-400 mt-0.5">
-                    Ask me about models, benchmark scores, or framework architectures.
+                  <p className="text-sm text-neutral-500 dark:text-neutral-400 mt-1">
+                    Pick a starting point or ask your own question.
                   </p>
                 </div>
 
-                <div className="flex flex-col gap-1.5">
-                  {PREBUILT_PROMPTS.slice(0, 3).map((item, idx) => (
+                <div className="flex flex-col gap-2">
+                  {PREBUILT_PROMPTS.map((item, idx) => (
                     <button
                       key={idx}
-                      onClick={() => handleSend(item.prompt)}
-                      className="p-2.5 rounded-xl border border-neutral-200/80 dark:border-white/[0.08] bg-neutral-50/70 dark:bg-[#0c0d11] hover:border-indigo-400 dark:hover:border-indigo-500/40 text-left transition-all cursor-pointer"
+                      onClick={() => { setCurrentMode(item.mode); handleSend(item.prompt, item.mode); }}
+                      className="vox-prompt p-3 rounded-2xl border border-neutral-200/80 dark:border-white/[0.08] bg-white dark:bg-[#0c0d11] hover:border-indigo-400 dark:hover:border-indigo-500/40 text-left transition-all cursor-pointer"
                     >
-                      <p className="text-[11.5px] font-semibold text-neutral-800 dark:text-neutral-200 line-clamp-1">
+                      <item.icon size={19} className="vox-topic" />
+                      <ChevronRight size={15} className="vox-next" />
+                      <p className="text-sm font-semibold text-neutral-800 dark:text-neutral-200 line-clamp-1">
                         {item.title}
                       </p>
                       <p className="text-[10px] text-neutral-400 line-clamp-1 mt-0.5">
@@ -1795,7 +1784,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
               </div>
             )}
 
-            {messages.map((msg, idx) => {
+            {!isInitialEmpty && messages.map((msg, idx) => {
               if (msg.role === 'system') return null;
 
               const isUser = msg.role === 'user';
@@ -1812,7 +1801,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
                 >
                   {!isUser && (
                     <div className="w-5 h-5 rounded-md bg-indigo-600 text-white flex items-center justify-center shrink-0 shadow-xs mt-0.5">
-                      <Sparkles size={11} />
+                      <VoxLogo size="85%" variant="current" />
                     </div>
                   )}
 
@@ -1931,7 +1920,7 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
           {/* Mini Input Box */}
           <div className="p-2.5 border-t border-neutral-200/80 dark:border-white/[0.08] bg-neutral-50/90 dark:bg-[#090a0e]/90 backdrop-blur-xl shrink-0">
             <div className="relative flex items-end gap-1.5 rounded-xl border border-neutral-200 dark:border-white/[0.1] px-2.5 py-1.5 bg-white dark:bg-[#121319] focus-within:border-indigo-500 focus-within:ring-2 focus-within:ring-indigo-500/20 transition-all">
-              <textarea
+              <textarea aria-label="Message Vox"
                 ref={miniTextareaRef}
                 rows={1}
                 value={input}
@@ -1941,13 +1930,13 @@ export const ChatWidget: React.FC<ChatWidgetProps> = ({
                   e.target.style.height = Math.min(e.target.scrollHeight, 90) + 'px';
                 }}
                 onKeyDown={(e) => {
-                  if (e.key === 'Enter' && !e.shiftKey) {
+                  if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
                     e.preventDefault();
                     handleSend();
                   }
                 }}
-                placeholder={isListening ? 'Listening...' : 'Message Vox... (Enter to send)'}
-                className="flex-1 bg-transparent outline-none text-xs text-neutral-900 dark:text-white placeholder:text-neutral-400 resize-none max-h-24 py-1 leading-relaxed no-scrollbar"
+                placeholder={isListening ? 'Listening...' : 'Message Vox…'}
+                className="flex-1 bg-transparent outline-none text-sm text-neutral-900 dark:text-white placeholder:text-neutral-400 resize-none max-h-24 py-1 leading-relaxed no-scrollbar"
                 disabled={isStreaming}
               />
 

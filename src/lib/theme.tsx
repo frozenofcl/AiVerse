@@ -21,7 +21,7 @@ const darkTokens: TokenMap = {
   // Text
   textPrimary: "text-white",
   textSecondary: "text-neutral-400",
-  textMuted: "text-neutral-500",
+  textMuted: "text-neutral-400",
   textAccent: "text-white",
   // Borders
   border: "border-white/[0.08]",
@@ -36,7 +36,7 @@ const darkTokens: TokenMap = {
   pillActive: "bg-white text-neutral-950 border border-white font-semibold",
   pillInactive: "border border-white/10 text-neutral-400 hover:border-white/25 hover:text-white",
   // Card
-  card: "bg-[#0c0d11] border border-white/[0.08] hover:border-white/20 hover:bg-[#11131a]",
+  card: "transition-[background-color,border-color,box-shadow,transform] duration-200 ease-out bg-[#0c0d11] border border-white/[0.08] hover:border-indigo-400/35 hover:bg-[#11131a]",
   // Modal
   modal: "bg-[#0d0e12] border border-white/10 shadow-2xl",
   modalOverlay: "fixed inset-0 z-50 flex items-center justify-center p-4 md:p-6 bg-black/70 backdrop-blur-md animate-[fadeIn_0.15s_ease-out]",
@@ -122,7 +122,7 @@ const light: TokenMap = {
   pillActive: "bg-neutral-900 border border-neutral-900 text-white font-semibold",
   pillInactive: "border border-neutral-200 text-neutral-500 hover:border-neutral-300 hover:text-neutral-900",
   // Card
-  card: "bg-white border border-neutral-200/80 hover:border-neutral-300 hover:shadow-xs",
+  card: "transition-[background-color,border-color,box-shadow,transform] duration-200 ease-out bg-white border border-neutral-200/80 hover:border-neutral-300 hover:shadow-xs",
   // Modal
   modal: "bg-white border border-neutral-200 shadow-2xl",
   modalOverlay: "fixed inset-0 z-50 flex items-center justify-center p-4 md:p-6 bg-black/50 backdrop-blur-sm animate-[fadeIn_0.15s_ease-out]",

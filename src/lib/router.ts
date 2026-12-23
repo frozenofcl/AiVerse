@@ -36,6 +36,7 @@ export type AppRoute =
       type: "features";
       subpage: FeatureSubpage;
     }
+  | { type: "learn" }
   | { type: "leaderboard" }
   | { type: "chat" }
   | { type: "profile"; username: string }
@@ -130,6 +131,8 @@ export function parseRoute(pathname: string, search: string = ""): AppRoute {
     return { type: "dashboard" };
   }
 
+  if (p === "/learn") return { type: "learn" };
+
   // 5. Leaderboard (/leaderboard, /rankings, /benchmarks)
   if (p === "/leaderboard" || p === "/rankings" || p === "/benchmarks") {
     return { type: "leaderboard" };
@@ -204,6 +207,9 @@ export function routeToUrl(
       }
       break;
 
+    case "learn":
+      path = "/learn";
+      break;
     case "leaderboard":
       path = "/leaderboard";
       break;
@@ -436,6 +442,11 @@ export function getRouteSeo(route: AppRoute, entryName?: string | null) {
       }
       break;
 
+    case "learn":
+      title = "Learn AI | AiVerse";
+      desc = "Explore how ChatGPT works and train a small model with interactive lessons.";
+      path = "/learn";
+      break;
     case "leaderboard":
       title = "AI Intelligence & Performance Leaderboard | AiVerse";
       desc = "Comprehensive AI benchmarks, intelligence index, real-world pricing ($/1M tokens), generation speed, and latency verified across global model providers.";

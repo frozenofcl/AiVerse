@@ -38,16 +38,16 @@ export const EntryCard = memo(function EntryCard({
       onClick={() => onSelect(entryName)}
       style={animate ? { animationDelay: `${index * 30}ms` } : undefined}
       className={`
-        group flex flex-col rounded-2xl p-4 sm:p-5 cursor-pointer transition-all duration-200 border ${
+        group flex flex-col rounded-2xl p-4 sm:p-5 cursor-pointer transition-[background-color,border-color,box-shadow,translate] duration-200 border ${
           isCompared
             ? isAmoled
               ? "bg-[#11131d] border-indigo-500/60 ring-1 ring-indigo-500/25 shadow-[0_12px_32px_rgba(79,70,229,0.2)]"
               : "bg-indigo-50/40 border-indigo-500 ring-1 ring-indigo-500/20 shadow-sm"
             : isAmoled
-            ? "bg-[#0c0d11] border-white/[0.08] hover:border-indigo-500/35 hover:bg-[#101218] hover:shadow-[0_12px_32px_rgba(0,0,0,0.65)]"
+            ? "bg-[#0c0d11] border-white/[0.08] hover:border-indigo-500/35 hover:bg-[#101218] hover:shadow-[0_6px_18px_rgba(0,0,0,0.28)]"
             : "bg-white border-neutral-200/80 hover:border-indigo-300 hover:shadow-[0_12px_28px_rgba(15,23,42,0.06)]"
         }
-        hover:-translate-y-0.5
+        motion-safe:hover:-translate-y-0.5
         [content-visibility:auto]
         ${animate ? "animate-fade-in-up" : ""}
       `}
@@ -143,7 +143,12 @@ export const EntryCard = memo(function EntryCard({
 
       {/* ── 2. Resource Title ── */}
       <h3 className="text-base sm:text-[17px] font-semibold tracking-tight text-neutral-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 leading-snug mb-1.5 transition-colors">
-        {entry.name}
+        <button type="button" className="rounded text-left" onClick={(event) => {
+          event.stopPropagation();
+          onSelect(entryName);
+        }}>
+          {entry.name}
+        </button>
       </h3>
 
       {/* ── 3. Snippet Description ── */}

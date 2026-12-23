@@ -1,3 +1,5 @@
+import { GraduationCap as LearnIcon } from "lucide-react";
+import { VoxLogo } from "./VoxLogo";
 import React, { useState, useEffect, useRef, useMemo } from "react";
 import { createPortal } from "react-dom";
 import { SignedIn, SignedOut, useAuth } from "./AuthContext";
@@ -13,7 +15,6 @@ import {
   X,
   Home,
   Bookmark,
-  Zap,
   Terminal,
   Swords,
   Wand2,
@@ -38,6 +39,7 @@ interface NavbarProps {
   onViewAdminDashboard?: () => void;
   onBrowseAll?: () => void;
   onViewEcosystems?: () => void;
+  onLearn?: () => void;
   onViewLeaderboard?: () => void;
   onViewChat?: () => void;
   onViewFeatures?: (subpage?: "overview" | "playground" | "compare" | "wizard") => void;
@@ -96,6 +98,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   onViewAdminDashboard,
   onBrowseAll,
   onViewEcosystems,
+  onLearn,
   onViewLeaderboard,
   onViewChat,
   onViewFeatures,
@@ -137,6 +140,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   const isAllEntriesActive = currentRoute?.type === "entries" && currentRoute.tab === "assets";
   const isEcosystemsActive = currentRoute?.type === "entries" && currentRoute.tab === "ecosystems";
   const isSavedActive = currentRoute?.type === "entries" && currentRoute.tab === "saved";
+  const isLearnActive = currentRoute?.type === "learn";
   const isLeaderboardActive = currentRoute?.type === "leaderboard";
   const isChatActive = currentRoute?.type === "chat";
   const isFeaturesActive = currentRoute?.type === "features";
@@ -472,6 +476,20 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <span>Leaderboard</span>
               </button>
             )}
+            {onLearn && (
+              <button
+                type="button"
+                onClick={onLearn}
+                aria-current={isLearnActive ? "page" : undefined}
+                className={`flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-full text-xs transition-all cursor-pointer whitespace-nowrap shrink-0 ${
+                  isLearnActive ? navActiveClass : navInactiveClass
+                }`}
+                title="Learn AI"
+              >
+                <LearnIcon size={14} className={`shrink-0 ${isLearnActive ? "" : "text-indigo-500"}`} />
+                <span>Learn</span>
+              </button>
+            )}
 
             {onViewChat && (
               <button
@@ -481,9 +499,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                 className={`flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-full text-xs transition-all cursor-pointer whitespace-nowrap shrink-0 ${
                   isChatActive ? navActiveClass : navInactiveClass
                 }`}
-                title="Vox AI Assistant (Groq LPU)"
+                title="Vox AI Assistant"
               >
-                <Zap size={14} className={`shrink-0 ${isChatActive ? "" : "text-emerald-500"}`} />
+                <VoxLogo size={18} />
                 <span>Vox</span>
               </button>
             )}
@@ -750,6 +768,29 @@ export const Navbar: React.FC<NavbarProps> = ({
                           <span className="text-[11px] font-medium leading-tight">Rankings</span>
                         </button>
                       )}
+                      {onLearn && (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setIsAppsOpen(false);
+                            onLearn();
+                          }}
+                          className={`flex flex-col items-center gap-1.5 p-2.5 rounded-2xl text-center transition-colors cursor-pointer ${
+                            isLearnActive
+                              ? isAmoled
+                                ? "bg-indigo-500/15"
+                                : "bg-indigo-50"
+                              : isAmoled
+                              ? "hover:bg-white/[0.05]"
+                              : "hover:bg-neutral-100/80"
+                          }`}
+                        >
+                          <div className="w-10 h-10 rounded-2xl bg-sky-500/12 border border-sky-500/20 text-sky-600 dark:text-sky-400 flex items-center justify-center">
+                            <LearnIcon size={19} />
+                          </div>
+                          <span className="text-[11px] font-medium leading-tight">Learn</span>
+                        </button>
+                      )}
 
                       {/* 6. Vox Chat */}
                       {onViewChat && (
@@ -770,7 +811,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                           }`}
                         >
                           <div className="w-10 h-10 rounded-2xl bg-violet-500/12 border border-violet-500/20 text-violet-600 dark:text-violet-400 flex items-center justify-center">
-                            <Zap size={19} />
+                            <VoxLogo size={18} />
                           </div>
                           <span className="text-[11px] font-medium leading-tight">Vox Chat</span>
                         </button>
@@ -1028,6 +1069,24 @@ export const Navbar: React.FC<NavbarProps> = ({
                       </div>
                     </button>
                   )}
+                  {onLearn && (
+                    <button
+                      type="button"
+                      aria-current={isLearnActive ? "page" : undefined}
+                      onClick={() => {
+                        setIsMobileMenuOpen(false);
+                        onLearn();
+                      }}
+                      className={`w-full flex items-center justify-between px-4 py-2.5 rounded-full text-sm transition-colors cursor-pointer text-left ${
+                        isLearnActive ? navActiveClass : navInactiveClass
+                      }`}
+                    >
+                      <div className="flex items-center gap-3">
+                        <LearnIcon size={17} className={isLearnActive ? "" : "text-indigo-500"} />
+                        <span>Learn</span>
+                      </div>
+                    </button>
+                  )}
 
                   {onViewFeatures && (
                     <div className="pt-2.5 mt-1.5 border-t border-neutral-200/80 dark:border-white/[0.08] flex flex-col gap-1">
@@ -1122,7 +1181,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       }`}
                     >
                       <div className="flex items-center gap-3">
-                        <Zap size={17} className="text-emerald-500" />
+                        <VoxLogo size={18} />
                         <span>Vox AI Assistant</span>
                       </div>
                       <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-neutral-100 dark:bg-white/[0.06] text-neutral-500 dark:text-neutral-400">

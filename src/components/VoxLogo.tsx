@@ -6,47 +6,26 @@ interface VoxLogoProps {
   variant?: "gradient" | "current";
 }
 
-/** Vox — chat bubble with sparkle (assistant mark). */
-export function VoxLogo({
-  size = 24,
-  className = "",
-  variant = "gradient",
-}: VoxLogoProps) {
-  const uid = useId().replace(/:/g, "");
-  const gradId = `vox-grad-${uid}`;
-
-  const stroke = variant === "current" ? "currentColor" : `url(#${gradId})`;
-  const fill = variant === "current" ? "currentColor" : `url(#${gradId})`;
-
+export function VoxLogo({ size = 24, className, variant = "gradient" }: VoxLogoProps) {
+  const id = useId().replace(/:/g, "");
   return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 24 24"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={className}
-      aria-hidden
-    >
-      {variant === "gradient" && (
-        <defs>
-          <linearGradient id={gradId} x1="3" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#22d3ee" />
-            <stop offset="1" stopColor="#3b82f6" />
-          </linearGradient>
-        </defs>
-      )}
-
-      <path
-        d="M6.25 4.75h11.5a2.25 2.25 0 0 1 2.25 2.25v6.25a2.25 2.25 0 0 1-2.25 2.25H11.5l-3.75 3.25V15.5H6.25a2.25 2.25 0 0 1-2.25-2.25V7a2.25 2.25 0 0 1 2.25-2.25Z"
-        stroke={stroke}
-        strokeWidth="1.75"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M12 8.25l.85 1.7 1.9.75-1.9.75-.85 1.7-.85-1.7-1.9-.75 1.9-.75.85-1.7Z"
-        fill={fill}
-      />
+    <svg width={size} height={size} viewBox="0 0 48 48" className={className} aria-hidden="true">
+      <defs>
+        <linearGradient id={id} x1="0" y1="0" x2="0.85" y2="1">
+          <stop stopColor="#28c8ee" />
+          <stop offset=".46" stopColor="#5261fa" />
+          <stop offset="1" stopColor="#812ee9" />
+        </linearGradient>
+      </defs>
+      {/* A speech balloon with a V-shaped chin and two transparent eyes. */}
+      <path fillRule="evenodd" fill={variant === "current" ? "currentColor" : `url(#${id})`}
+        d="M2 20C2 9 10 3 24 3s22 6 22 17c0 9-6 16-15 18l-5 6q-2 2-4 0l-5-6C8 36 2 29 2 20Z
+           M14 18a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0Z
+           M28 18a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0Z" />
     </svg>
   );
+}
+
+export function VoxLauncherLabel() {
+  return <><VoxLogo size={30} /><span className="text-sm font-semibold tracking-tight">Ask Vox</span></>;
 }
