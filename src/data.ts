@@ -14105,6 +14105,33 @@ export const entries: Entry[] = [
     "description": "Dataset of articulated 3D assets built for simulation-ready scene construction and embodied robotics interaction, spanning household goods, furniture, and kitchenware."
   },
   {
+    "name": "Health Vietnam",
+    "type": "Platform",
+    "summary": "Open 15-language evidence-based health directory with 60 browser-private clinical calculators, 52 specialty quizzes, 5 installable agent skills, and a zero-auth Remote MCP server.",
+    "task": "Education",
+    "license": "CC-BY-4.0",
+    "year": 2026,
+    "org": "Health Vietnam",
+    "size": "60 Tools / 12 MCP",
+    "architecture": "Browser-private client-side clinical calculators, localized Methodology Centers, 5 SKILL.md agent packages, and read-only Streamable HTTP MCP endpoint.",
+    "usage": "Connect compatible MCP clients to https://healthvietnam.com/mcp (zero auth, 12 read-only tools) or run 60 clinical calculators and 52 quizzes directly in the browser with Zero-PHI.",
+    "benchmarks": "60/60 clinical tools accessible via MCP; 52 quizzes across 28 specialties; 134,700+ indexed Vietnam medical and BHYT facilities.",
+    "limitations": "Educational and research reference only — not a substitute for professional medical diagnosis or clinical care. Skills and public docs are CC-BY-4.0; web UI tools run free without login.",
+    "popular": false,
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "citations": [
+      {
+        "text": "Health Vietnam GitHub repository (v1.2.0)",
+        "url": "https://github.com/healthvietnam/healthvietnam.com"
+      },
+      {
+        "text": "Zenodo archival record (DOI: 10.5281/zenodo.25181432)",
+        "url": "https://doi.org/10.5281/zenodo.25181432"
+      }
+    ],
+    "description": "Open 15-language evidence-based health directory (8 live SEA editions plus 7 language gateways) pairing 60 WHO Asia-Pacific & international browser-private clinical tools and 52 quizzes with 5 SKILL.md skills, 134,700+ Vietnam medical & BHYT facilities, and a zero-auth Remote MCP server."
+  },
+  {
     "name": "AutoOntologyBench",
     "org": "Vinyeh",
     "type": "Dataset",
