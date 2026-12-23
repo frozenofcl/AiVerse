@@ -1,28 +1,23 @@
 {
-  "timestamp": "2026-12-23T01:55:33.009Z",
+  "timestamp": "2026-12-23T08:12:53.298Z",
   "checked": 25,
-  "healthy": 21,
-  "broken": 4,
+  "healthy": 22,
+  "broken": 3,
   "issues": [
     {
-      "name": "LMSYS Chatbot Arena Conversations",
-      "url": "https://chat.lmsys.org",
-      "status": "Network Error"
+      "name": "Claude",
+      "url": "https://claude.ai",
+      "status": 403
     },
     {
-      "name": "GPT-3.5 Turbo",
-      "url": "https://platform.openai.com/docs/models/gpt-3-5-turbo",
-      "status": 404
+      "name": "Meta AI",
+      "url": "https://www.meta.ai",
+      "status": 403
     },
     {
-      "name": "GPT-3",
-      "url": "https://openai.com/research/language-models-are-few-shot-learners",
-      "status": 404
-    },
-    {
-      "name": "MMLU",
-      "url": "https://github.com/hendrycks/test",
-      "status": "Timeout"
+      "name": "Mistral Le Chat",
+      "url": "https://chat.mistral.ai",
+      "status": 403
     }
   ]
 }

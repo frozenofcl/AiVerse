@@ -1,5 +1,87 @@
 [
   {
+    "name": "ObviousQA",
+    "type": "Dataset",
+    "summary": "ObviousQA Objectively obvious questions that stump small language models.Marissa Tanner · Heronetic LLC Leaderboard · Sample quiz · Evaluation · Licenses ObviousQA consists of 800 test questions and 2,476 training questions across 8 subsets and 15 topics. The questions are designed to be simple enough that the average adult can answer them without looking anything up. In each case, the correct answer should be exceedingly clear. The expected score is 100%. Most questions… See the full description on the dataset page:.",
+    "task": "NLP",
+    "license": "Apache-2.0",
+    "year": 2026,
+    "org": "Heronetic",
+    "size": "1K<n<10K",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"Heronetic/ObviousQA\")",
+    "benchmarks": "Hugging Face Likes: 93, Downloads: 830",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/Heronetic/ObviousQA",
+    "citations": [
+      {
+        "text": "Heronetic/ObviousQA on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/Heronetic/ObviousQA"
+      }
+    ],
+    "description": "ObviousQA Objectively obvious questions that stump small language models.Marissa Tanner · Heronetic LLC Leaderboard · Sample quiz · Evaluation · Licenses ObviousQA consists of 800 test questions and 2,476 training questions across 8 subsets and 15 topics. The questions are designed to be simple enough that the average adult can answer them without looking anything up. In each case, the correct answer should be exceedingly clear. The expected score is 100%. Most questions… See the full description on the dataset page:.",
+    "created_at": "2026-12-23T08:12:52.750Z"
+  },
+  {
+    "name": "Cohere: Command A+",
+    "type": "Model",
+    "summary": "Command A+ is Cohere's flagship model for enterprise agentic workflows.",
+    "task": "Multimodal",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Cohere",
+    "size": "192k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 192k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"cohere/command-a-plus\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 192k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/cohere/command-a-plus",
+    "citations": [
+      {
+        "text": "Cohere: Command A+ on OpenRouter",
+        "url": "https://openrouter.ai/cohere/command-a-plus"
+      }
+    ],
+    "description": "Command A+ is Cohere's flagship model for enterprise agentic workflows.",
+    "created_at": "2026-12-23T08:12:52.750Z"
+  },
+  {
+    "name": "MiniCPM5-1B",
+    "type": "Model",
+    "summary": "Frontier Research model by OpenBMB benchmarked on Artificial Analysis and a verified 128k Context window.",
+    "task": "Research",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "OpenBMB",
+    "size": "128k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by OpenBMB, featuring native 128k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/minicpm5-1b",
+    "benchmarks": "Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/minicpm5-1b",
+    "citations": [
+      {
+        "text": "MiniCPM5-1B on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/minicpm5-1b"
+      },
+      {
+        "text": "MiniCPM5-1B Inference Providers",
+        "url": "https://artificialanalysis.ai/models/minicpm5-1b/providers"
+      }
+    ],
+    "description": "Frontier Research model by OpenBMB benchmarked on Artificial Analysis and a verified 128k Context window.",
+    "created_at": "2026-12-23T08:12:52.750Z"
+  },
+  {
     "name": "GroundInstruct",
     "type": "Dataset",
     "summary": "GroundInstruct is a dataset of 17,451 training examples across 20 topics, training SLMs to use Web Search and Calculator tools to make a grounded output. Each user question leads to a search, a calculation, or both, followed by a complete answer. Sources and construction Article titles, links and passages come from Wikipedia, with a knowledge cutoff of April 2026(although the model will be able to search for any data if you give it the right tools). Search responses are… See the full description on the dataset page:.",

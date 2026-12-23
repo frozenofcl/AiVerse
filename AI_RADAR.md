@@ -2,41 +2,34 @@
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Wed, 23 Dec 2026 01:56:34 GMT`*
+*Last Synchronized: `Wed, 23 Dec 2026 08:13:40 GMT`*
 
 ---
 
-## 📥 Newly Queued Assets for Review (4)
+## 📥 Newly Queued Assets for Review (3)
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Mercury 2.5** (`Model` • *Inception*)
-> Frontier Research model by Inception benchmarked on Artificial Analysis and a verified 260k Context window.
+### **MiniCPM5-1B** (`Model` • *OpenBMB*)
+> Frontier Research model by OpenBMB benchmarked on Artificial Analysis and a verified 128k Context window.
 
-- 🏷️ **Domain & License**: `Research` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 260k Context, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/mercury-2-5](https://artificialanalysis.ai/models/mercury-2-5)
+- 🏷️ **Domain & License**: `Research` • `Open Weights` (2026)
+- ⚡ **Metrics**: `Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/minicpm5-1b](https://artificialanalysis.ai/models/minicpm5-1b)
 
-### **MoonshotAI: Kimi K3.1 Pro (TEE)** (`Model` • *Moonshot AI*)
-> Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window.
+### **Cohere: Command A+** (`Model` • *Cohere*)
+> Command A+ is Cohere's flagship model for enterprise agentic workflows.
 
-- 🏷️ **Domain & License**: `AI Coding` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee](https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee)
+- 🏷️ **Domain & License**: `Multimodal` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 192k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/cohere/command-a-plus](https://openrouter.ai/cohere/command-a-plus)
 
-### **Comfy-Tatami** (`Model` • *Comfy-Org*)
-> Open-weights NLP model developed by Comfy-Org.
+### **ObviousQA** (`Dataset` • *Heronetic*)
+> ObviousQA Objectively obvious questions that stump small language models.Marissa Tanner · Heronetic LLC Leaderboard · Sample quiz · Evaluation · Licenses ObviousQA consists of 800 test questions and 2,476 training questions across 8 subsets and 15 topics. The questions are designed to be simple enough that the average adult can answer them without looking anything up. In each case, the correct answer should be exceedingly clear. The expected score is 100%. Most questions… See the full description on the dataset page:.
 
 - 🏷️ **Domain & License**: `NLP` • `Apache-2.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 363, Downloads: 597,470`
-- 🔗 **Resource Link**: [https://huggingface.co/Comfy-Org/Comfy-Tatami](https://huggingface.co/Comfy-Org/Comfy-Tatami)
-
-### **GroundInstruct** (`Dataset` • *TinyNX*)
-> GroundInstruct is a dataset of 17,451 training examples across 20 topics, training SLMs to use Web Search and Calculator tools to make a grounded output. Each user question leads to a search, a calculation, or both, followed by a complete answer. Sources and construction Article titles, links and passages come from Wikipedia, with a knowledge cutoff of April 2026(although the model will be able to search for any data if you give it the right tools). Search responses are… See the full description on the dataset page:.
-
-- 🏷️ **Domain & License**: `NLP` • `CC-BY-SA-4.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 66, Downloads: 341`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/TinyNX/GroundInstruct](https://huggingface.co/datasets/TinyNX/GroundInstruct)
+- ⚡ **Metrics**: `Hugging Face Likes: 93, Downloads: 830`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/Heronetic/ObviousQA](https://huggingface.co/datasets/Heronetic/ObviousQA)
 
 ---
 
@@ -61,10 +54,10 @@
 | **GPT-6.2 Cyber** | `OpenRouter` | OpenAI (Cloud Model API) | ❤️ 120 · 📥 1,050,000 | [View](https://openrouter.ai/openai/gpt-6.2-cyber) |
 | **Claude Opus 5.6** | `OpenRouter` | Anthropic (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/anthropic/claude-opus-5.6) |
 | **Claude Sonnet 5.6** | `OpenRouter` | Anthropic (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/anthropic/claude-sonnet-5.6) |
-| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 2,407 · 📥 29,753 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| **meta-models/Muse-Glimmer-1.5-30B** | `Hugging Face` | Meta AI (image-text-to-text) | ❤️ 1,515 · 📥 36,579 | [View](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
-| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 4,721 · 📥 152,991 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 11,311 · 📥 475,674 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 2,439 · 📥 29,753 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| **meta-models/Muse-Glimmer-1.5-30B** | `Hugging Face` | Meta AI (image-text-to-text) | ❤️ 1,547 · 📥 36,579 | [View](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 4,766 · 📥 152,991 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 11,349 · 📥 475,674 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 
 
 ---
@@ -74,11 +67,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache** | 👍 0 | Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per qu... | [Read](https://huggingface.co/papers/2612.35527) |
-| **Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes** | 👍 0 | AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of ... | [Read](https://huggingface.co/papers/2612.29884) |
-| **Experience Prompting: In-context Adaptation to Object Physics in Video Models** | 👍 1 | A video generative model is adapted in context to object physics using reference videos, enabling physics-consistent generation and generalization to real-world and robotic scenarios. | [Read](https://huggingface.co/papers/2612.34022) |
-| **Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing** | 👍 1 | Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to... | [Read](https://huggingface.co/papers/2612.32299) |
-| **The Cost of Sounding Different: Accent Bias in Audio Language Models** | 👍 5 | Audio language models show accent bias, assigning lower speech delivery scores to Chinese- and Nigerian-accented English speakers and scoring speech against an implicit American acoustic norm. | [Read](https://huggingface.co/papers/2612.35377) |
+| **Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment** | 👍 1 | A reinforcement learning framework couples retained-state reward design with conversation-level credit assignment to improve memory usefulness in multi-turn search agents, yielding higher exact match on question-answering benchmarks. | [Read](https://huggingface.co/papers/2612.34425) |
+| **EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations** | 👍 3 | A unified egocentric world model jointly generates and reconstructs video, camera trajectory, and full-body motion by representing poses as 2D maps and coupling an embodied tower with a pretrained video transformer. | [Read](https://huggingface.co/papers/2612.37754) |
+| **AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning** | 👍 9 | A robot-use agent trained with a complementary toolset and reflection-guided self-training generalizes from simulation to unseen real-world objects and tasks while achieving high success rates and faster execution. | [Read](https://huggingface.co/papers/2612.31345) |
+| **VOVR: Effective Vision-Only Video Restoration** | 👍 13 | VOVR trains a vision-only video restoration model using a bidirectional video autoencoder and visually grounded conditions from pretrained vision encoders and optical flow to guide a diffusion transformer, achieving temporally coherent detail-rich restoration with one-step inference. | [Read](https://huggingface.co/papers/2612.37737) |
+| **Scene-to-Scene Translation in 3D with Video Generative Priors** | 👍 9 | S2S3D edits 3D scenes consistently across viewpoints by combining sparse anchor image editing with a video generative prior and a Gaussian scene memory, avoiding paired multi-view training data. | [Read](https://huggingface.co/papers/2612.36757) |
 
 
 ---
@@ -91,7 +84,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `21/25` healthy verified (`4` flagged / timed out)
+- **Sample Link Health Check**: `22/25` healthy verified (`3` flagged / timed out)
 - **Dependency Security**: `44` advisories flagged across `578` dependencies (`3` critical, `26` high)
 
 ---
