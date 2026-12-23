@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T08:12:52.773Z",
+  "timestamp": "2026-12-23T16:58:40.683Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,8 +58,8 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 2439,
-      "downloads": 29753,
+      "likes": 2492,
+      "downloads": 34632,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face"
@@ -67,8 +67,8 @@
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "author": "Meta AI",
-      "likes": 1547,
-      "downloads": 36579,
+      "likes": 1599,
+      "downloads": 45627,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "source": "Hugging Face"
@@ -76,8 +76,8 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 4766,
-      "downloads": 152991,
+      "likes": 4804,
+      "downloads": 175509,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face"
@@ -85,8 +85,8 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 11349,
-      "downloads": 475674,
+      "likes": 11398,
+      "downloads": 496288,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
-      "summary": "A reinforcement learning framework couples retained-state reward design with conversation-level credit assignment to improve memory usefulness in multi-turn search agents, yielding higher exact match on question-answering benchmarks.",
+      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+      "summary": "A gated MLP is functionally equivalent to a mixture-of-experts layer with rank-1 experts and matching gating, and an MoE with gated-MLP experts can be computed by a single wide gated MLP plus a router, so the distinction is a design choice about expert expressiveness and gating sparsity.",
       "upvotes": 1,
-      "arxiv_id": "2612.34425",
-      "url": "https://huggingface.co/papers/2612.34425",
-      "githubRepo": "https://github.com/yfsong00/MemCredit"
+      "arxiv_id": "2612.23584",
+      "url": "https://huggingface.co/papers/2612.23584",
+      "githubRepo": null
     },
     {
-      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
-      "summary": "A unified egocentric world model jointly generates and reconstructs video, camera trajectory, and full-body motion by representing poses as 2D maps and coupling an embodied tower with a pretrained video transformer.",
-      "upvotes": 3,
-      "arxiv_id": "2612.37754",
-      "url": "https://huggingface.co/papers/2612.37754",
-      "githubRepo": "https://github.com/KyungWonCho/EgoUniVerse"
+      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+      "summary": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 ...",
+      "upvotes": 0,
+      "arxiv_id": "2612.32866",
+      "url": "https://huggingface.co/papers/2612.32866",
+      "githubRepo": "https://github.com/a2o-labs/zipsr-adamw"
     },
     {
-      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-      "summary": "A robot-use agent trained with a complementary toolset and reflection-guided self-training generalizes from simulation to unseen real-world objects and tasks while achieving high success rates and faster execution.",
-      "upvotes": 9,
-      "arxiv_id": "2612.31345",
-      "url": "https://huggingface.co/papers/2612.31345",
-      "githubRepo": "https://github.com/ruili3/auro-rua"
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "summary": "VoxWM uses an explicit global voxel map as a shared state and independent neural operators for generation, evolution, and rendering to achieve persistent, editable, self-evolving interactive world models with reduced drift.",
+      "upvotes": 4,
+      "arxiv_id": "2612.37697",
+      "url": "https://huggingface.co/papers/2612.37697",
+      "githubRepo": "https://github.com/MengmaoR/VoxWM"
     },
     {
-      "title": "VOVR: Effective Vision-Only Video Restoration",
-      "summary": "VOVR trains a vision-only video restoration model using a bidirectional video autoencoder and visually grounded conditions from pretrained vision encoders and optical flow to guide a diffusion transformer, achieving temporally coherent detail-rich restoration with one-step inference.",
-      "upvotes": 13,
-      "arxiv_id": "2612.37737",
-      "url": "https://huggingface.co/papers/2612.37737",
-      "githubRepo": "https://github.com/PolyU-VCLab/VOVR"
+      "title": "WAMology: What Matters in World Action Modeling",
+      "summary": "A large-scale study of world action models shows that future-conditioned action prediction, observation history, frozen vision-language features, and semantic video targets are key to strong and efficient robot policies.",
+      "upvotes": 2,
+      "arxiv_id": "2612.29375",
+      "url": "https://huggingface.co/papers/2612.29375",
+      "githubRepo": null
     },
     {
-      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
-      "summary": "S2S3D edits 3D scenes consistently across viewpoints by combining sparse anchor image editing with a video generative prior and a Gaussian scene memory, avoiding paired multi-view training data.",
-      "upvotes": 9,
-      "arxiv_id": "2612.36757",
-      "url": "https://huggingface.co/papers/2612.36757",
-      "githubRepo": "https://github.com/yuhengliu02/scene-to-scene"
+      "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
+      "summary": "SAFARI is a zero-shot ObjectNav framework that groups objects into functional regions and uses a VLM-guided policy with Region-Frontier Reasoning to mask unlikely frontiers and re-observe target-relevant objects, improving search on HM3D benchmarks.",
+      "upvotes": 1,
+      "arxiv_id": "2612.18237",
+      "url": "https://huggingface.co/papers/2612.18237",
+      "githubRepo": "https://github.com/Kaibooo/SAFARI"
     }
   ],
   "sources": [

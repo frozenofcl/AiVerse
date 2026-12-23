@@ -1,5 +1,48 @@
 [
   {
+    "id": "action_1798045176120_uvmmf",
+    "created_at": "2026-12-23T16:59:36.120Z",
+    "timestamp": "2026-12-23T16:59:36.120Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 3 new asset(s) queued",
+    "details": "Ingested 3 asset(s): Jamba 1.7 Large, GPT-6 Sol, SWE-Decision. Checked health for 25 links (4 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 57118ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 3,
+      "newlyIngested": [
+        {
+          "name": "Jamba 1.7 Large",
+          "type": "Model",
+          "org": "AI21 Labs"
+        },
+        {
+          "name": "GPT-6 Sol",
+          "type": "Model",
+          "org": "OpenAI"
+        },
+        {
+          "name": "SWE-Decision",
+          "type": "Dataset",
+          "org": "uchicagobooth"
+        }
+      ],
+      "brokenLinks": 4,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 57118,
+      "runId": "51388194807",
+      "runNumber": "219",
+      "sha": "c9b7f24",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1798023745265_ypjpb",
     "created_at": "2026-12-23T11:02:25.265Z",
     "timestamp": "2026-12-23T11:02:25.265Z",
@@ -3869,59 +3912,6 @@
       "runId": "45324425038",
       "runNumber": "149",
       "sha": "dd34d1d",
-      "ref": "refs/heads/main",
-      "workflow": "AI Radar & Ecosystem Sync"
-    }
-  },
-  {
-    "id": "action_1795460179286_4buqx",
-    "created_at": "2026-11-23T18:56:19.286Z",
-    "timestamp": "2026-11-23T18:56:19.286Z",
-    "workflow": "AI Radar & Ecosystem Sync",
-    "action": "AI_RADAR_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "AI Radar pulse executed: 766 entries audited, 5 new asset(s) queued",
-    "details": "Ingested 5 asset(s): Qwen3.5 9B, Anthropic: Claude Fable 5.2, LingSante-3.1-flash, Jeveration, SynthDCB. Checked health for 25 links (2 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 54595ms.",
-    "metadata": {
-      "totalCatalogEntries": 766,
-      "newlyIngestedCount": 5,
-      "newlyIngested": [
-        {
-          "name": "Qwen3.5 9B",
-          "type": "Model",
-          "org": "Alibaba"
-        },
-        {
-          "name": "Anthropic: Claude Fable 5.2",
-          "type": "Model",
-          "org": "anthropic"
-        },
-        {
-          "name": "LingSante-3.1-flash",
-          "type": "Model",
-          "org": "inclusionAI"
-        },
-        {
-          "name": "Jeveration",
-          "type": "Platform",
-          "org": "linlinlinlinsdada"
-        },
-        {
-          "name": "SynthDCB",
-          "type": "Dataset",
-          "org": "X-LANCE"
-        }
-      ],
-      "brokenLinks": 2,
-      "trendingModels": 10,
-      "trendingPapers": 5,
-      "trendingCount": 15,
-      "securityScore": 100,
-      "durationMs": 54595,
-      "runId": "45243433946",
-      "runNumber": "148",
-      "sha": "bf42e46",
       "ref": "refs/heads/main",
       "workflow": "AI Radar & Ecosystem Sync"
     }

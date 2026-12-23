@@ -1,5 +1,87 @@
 [
   {
+    "name": "SWE-Decision",
+    "type": "Dataset",
+    "summary": "SWE-Decision is the largest-ever decision model dataset (17M+ examples). Most \"decision models\" are not trained on decisions—they are simply classifiers. Decision data should contain not only the direction of an outcome (e.g., true vs false), but also the probability of that outcome. This is extremely hard to find: the 2nd largest decision model dataset is an order of magnitude smaller than SWE-Decision. SWE-Decision tackles this problem by focusing on mecha-decisions… See the full description on the dataset page:.",
+    "task": "NLP",
+    "license": "Apache-2.0",
+    "year": 2026,
+    "org": "uchicagobooth",
+    "size": "10M<n<100M",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"uchicagobooth/SWE-Decision\")",
+    "benchmarks": "Hugging Face Likes: 33, Downloads: 957",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/uchicagobooth/SWE-Decision",
+    "citations": [
+      {
+        "text": "uchicagobooth/SWE-Decision on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/uchicagobooth/SWE-Decision"
+      }
+    ],
+    "description": "SWE-Decision is the largest-ever decision model dataset (17M+ examples). Most \"decision models\" are not trained on decisions—they are simply classifiers. Decision data should contain not only the direction of an outcome (e.g., true vs false), but also the probability of that outcome. This is extremely hard to find: the 2nd largest decision model dataset is an order of magnitude smaller than SWE-Decision. SWE-Decision tackles this problem by focusing on mecha-decisions… See the full description on the dataset page:.",
+    "created_at": "2026-12-23T16:58:40.655Z"
+  },
+  {
+    "name": "GPT-6 Sol",
+    "type": "Model",
+    "summary": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier.",
+    "task": "NLP",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "OpenAI",
+    "size": "1050k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1050k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"openai/gpt-6-sol\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1050k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/openai/gpt-6-sol",
+    "citations": [
+      {
+        "text": "GPT-6 Sol on OpenRouter",
+        "url": "https://openrouter.ai/openai/gpt-6-sol"
+      }
+    ],
+    "description": "GPT-6 Sol is the cost-efficient high-end model in OpenAI's GPT-6 series, positioned below the flagship GPT-6 Astra and above the fast GPT-6 Luna tier.",
+    "created_at": "2026-12-23T16:58:40.655Z"
+  },
+  {
+    "name": "Jamba 1.7 Large",
+    "type": "Model",
+    "summary": "Frontier NLP model by AI21 Labs benchmarked on Artificial Analysis and a verified 256k Context window.",
+    "task": "NLP",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "AI21 Labs",
+    "size": "256k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by AI21 Labs, featuring native 256k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/jamba-1-7-large",
+    "benchmarks": "Context Window: 256k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/jamba-1-7-large",
+    "citations": [
+      {
+        "text": "Jamba 1.7 Large on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/jamba-1-7-large"
+      },
+      {
+        "text": "Jamba 1.7 Large Inference Providers",
+        "url": "https://artificialanalysis.ai/models/jamba-1-7-large/providers"
+      }
+    ],
+    "description": "Frontier NLP model by AI21 Labs benchmarked on Artificial Analysis and a verified 256k Context window.",
+    "created_at": "2026-12-23T16:58:40.655Z"
+  },
+  {
     "name": "ObviousQA",
     "type": "Dataset",
     "summary": "ObviousQA Objectively obvious questions that stump small language models.Marissa Tanner · Heronetic LLC Leaderboard · Sample quiz · Evaluation · Licenses ObviousQA consists of 800 test questions and 2,476 training questions across 8 subsets and 15 topics. The questions are designed to be simple enough that the average adult can answer them without looking anything up. In each case, the correct answer should be exceedingly clear. The expected score is 100%. Most questions… See the full description on the dataset page:.",

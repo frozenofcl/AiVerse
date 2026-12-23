@@ -1,1 +1,1 @@
-MiniCPM5-1B
+Jamba 1.7 Large
