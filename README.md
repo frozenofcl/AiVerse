@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-23)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Jamba 1.7 Large** (`Model`), **GPT-6 Sol** (`Model`), **SWE-Decision** (`Dataset`) |
+| 📥 **Queued for Review** | **Nemotron 3.5 Bolt 74B-A9B** (`Model`), **MiMo-V2.6-Pro-UltraSpeed** (`Model`), **sabi-noema-1.5** (`Model`), **annas_archive_index_2026-02-08_raw** (`Dataset`) |
 | 🌟 **Tool of the Day** | **DeepSpeed** (Microsoft) — [Explore](https://github.com/microsoft/DeepSpeed) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [A Gated MLP Is a Mixture of Rank-1 Experts...](https://huggingface.co/papers/2612.23584) |
-| 🛡️ **Catalog Links Checked** | **21/25** operational |
-| 🕒 **Last Synchronized** | `Wed, 23 Dec 2026 16:59:36 GMT` |
+| 📜 **Top Daily Paper** | [Atlas: Persistent Spatial Memory for Map-Grounded ...](https://huggingface.co/papers/2612.35528) |
+| 🛡️ **Catalog Links Checked** | **24/25** operational |
+| 🕒 **Last Synchronized** | `Wed, 23 Dec 2026 21:52:18 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

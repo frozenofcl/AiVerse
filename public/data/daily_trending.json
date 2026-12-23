@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T16:58:40.683Z",
+  "timestamp": "2026-12-23T21:51:22.698Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 2492,
+      "likes": 2524,
       "downloads": 34632,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -67,7 +67,7 @@
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "author": "Meta AI",
-      "likes": 1599,
+      "likes": 1632,
       "downloads": 45627,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
@@ -76,7 +76,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 4804,
+      "likes": 4837,
       "downloads": 175509,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -85,7 +85,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 11398,
+      "likes": 11444,
       "downloads": 496288,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -94,9 +94,17 @@
   ],
   "papers": [
     {
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "summary": "Atlas learns an implicit map-grounded world memory by jointly generating first-person views and top-down maps, enabling consistent revisits and dynamic updates in video world models.",
+      "upvotes": 2,
+      "arxiv_id": "2612.35528",
+      "url": "https://huggingface.co/papers/2612.35528",
+      "githubRepo": "https://github.com/odysseyml/atlas"
+    },
+    {
       "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
       "summary": "A gated MLP is functionally equivalent to a mixture-of-experts layer with rank-1 experts and matching gating, and an MoE with gated-MLP experts can be computed by a single wide gated MLP plus a router, so the distinction is a design choice about expert expressiveness and gating sparsity.",
-      "upvotes": 1,
+      "upvotes": 4,
       "arxiv_id": "2612.23584",
       "url": "https://huggingface.co/papers/2612.23584",
       "githubRepo": null
@@ -124,14 +132,6 @@
       "arxiv_id": "2612.29375",
       "url": "https://huggingface.co/papers/2612.29375",
       "githubRepo": null
-    },
-    {
-      "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
-      "summary": "SAFARI is a zero-shot ObjectNav framework that groups objects into functional regions and uses a VLM-guided policy with Region-Frontier Reasoning to mask unlikely frontiers and re-observe target-relevant objects, improving search on HM3D benchmarks.",
-      "upvotes": 1,
-      "arxiv_id": "2612.18237",
-      "url": "https://huggingface.co/papers/2612.18237",
-      "githubRepo": "https://github.com/Kaibooo/SAFARI"
     }
   ],
   "sources": [
