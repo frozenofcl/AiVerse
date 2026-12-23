@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-22)
+### ⚡ AiVerse AI Radar (2026-12-23)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Sarvam 30B** (`Model`), **ScaleDown: Toolcall Fast** (`Model`), **Minimax-h3_Singularity_V3** (`Model`), **annas_archive_index_2026-02-08_parquet** (`Dataset`) |
-| 🌟 **Tool of the Day** | **DeepSeek-V4.1-Flash** (DeepSeek AI) — [Explore](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) |
+| 📥 **Queued for Review** | **Mercury 2.5** (`Model`), **MoonshotAI: Kimi K3.1 Pro (TEE)** (`Model`), **Comfy-Tatami** (`Model`), **GroundInstruct** (`Dataset`) |
+| 🌟 **Tool of the Day** | **DeepSpeed** (Microsoft) — [Explore](https://github.com/microsoft/DeepSpeed) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [What Formal and Natural-Language Representations o...](https://huggingface.co/papers/2612.31683) |
-| 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Tue, 22 Dec 2026 20:08:07 GMT` |
+| 📜 **Top Daily Paper** | [StrideKV: Accelerating Batched Long-Context Decodi...](https://huggingface.co/papers/2612.35527) |
+| 🛡️ **Catalog Links Checked** | **21/25** operational |
+| 🕒 **Last Synchronized** | `Wed, 23 Dec 2026 01:56:34 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

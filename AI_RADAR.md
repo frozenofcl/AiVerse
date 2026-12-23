@@ -1,8 +1,8 @@
-# ⚡ AiVerse AI Radar (2026-12-22)
+# ⚡ AiVerse AI Radar (2026-12-23)
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Tue, 22 Dec 2026 20:08:07 GMT`*
+*Last Synchronized: `Wed, 23 Dec 2026 01:56:34 GMT`*
 
 ---
 
@@ -10,44 +10,44 @@
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Sarvam 30B** (`Model` • *Sarvam*)
-> Frontier Research model by Sarvam benchmarked on Artificial Analysis and a verified 66k Context window.
+### **Mercury 2.5** (`Model` • *Inception*)
+> Frontier Research model by Inception benchmarked on Artificial Analysis and a verified 260k Context window.
 
-- 🏷️ **Domain & License**: `Research` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Context Window: 66k Context, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/sarvam-30b](https://artificialanalysis.ai/models/sarvam-30b)
+- 🏷️ **Domain & License**: `Research` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 260k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/mercury-2-5](https://artificialanalysis.ai/models/mercury-2-5)
 
-### **ScaleDown: Toolcall Fast** (`Model` • *scaledown*)
-> Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency.
+### **MoonshotAI: Kimi K3.1 Pro (TEE)** (`Model` • *Moonshot AI*)
+> Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window.
 
 - 🏷️ **Domain & License**: `AI Coding` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 100k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/scaledown/toolcall-fast](https://openrouter.ai/scaledown/toolcall-fast)
+- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee](https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee)
 
-### **Minimax-h3_Singularity_V3** (`Model` • *DataifyResearch*)
-> Open-weights Video Generation model developed by DataifyResearch.
+### **Comfy-Tatami** (`Model` • *Comfy-Org*)
+> Open-weights NLP model developed by Comfy-Org.
 
-- 🏷️ **Domain & License**: `Video Generation` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 271, Downloads: 387,899`
-- 🔗 **Resource Link**: [https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3](https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3)
+- 🏷️ **Domain & License**: `NLP` • `Apache-2.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 363, Downloads: 597,470`
+- 🔗 **Resource Link**: [https://huggingface.co/Comfy-Org/Comfy-Tatami](https://huggingface.co/Comfy-Org/Comfy-Tatami)
 
-### **annas_archive_index_2026-02-08_parquet** (`Dataset` • *maurienne-ai*)
-> Anna’s Archive Index — Parquet This is not a eulogy. On 16 December 2026, Anna’s Archive was locked out of its servers. The operators said it appeared to be an enforcement action. No agency or rights-holder has claimed responsibility. Anna's Archive is gone. This dataset is what remains of the index. Anna’s Archive was the largest free catalogue of books and academic papers ever assembled. The same material fed big labs AI training sets. Anthropic settled an… See the full description on the dataset page:.
+### **GroundInstruct** (`Dataset` • *TinyNX*)
+> GroundInstruct is a dataset of 17,451 training examples across 20 topics, training SLMs to use Web Search and Calculator tools to make a grounded output. Each user question leads to a search, a calculation, or both, followed by a complete answer. Sources and construction Article titles, links and passages come from Wikipedia, with a knowledge cutoff of April 2026(although the model will be able to search for any data if you give it the right tools). Search responses are… See the full description on the dataset page:.
 
-- 🏷️ **Domain & License**: `Computer Vision` • `Open Data` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 133, Downloads: 5,454`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet](https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet)
+- 🏷️ **Domain & License**: `NLP` • `CC-BY-SA-4.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 66, Downloads: 341`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/TinyNX/GroundInstruct](https://huggingface.co/datasets/TinyNX/GroundInstruct)
 
 ---
 
 ## 🌟 Featured AI Tool of the Day
-### **DeepSeek-V4.1-Flash** (`Model` • *DeepSeek AI*)
-> Open-weights Multimodal model developed by DeepSeek AI.
+### **DeepSpeed** (`Framework` • *Microsoft*)
+> Microsoft's deep learning optimization library that makes distributed training, parameter offloading (ZeRO-1/2/3/Infinity), and high-throughput inference scalable and efficient on commodity and enterprise hardware.
 
-- 🏛️ **Architecture**: DeepSeek image text to text architecture with community-tuned weights.
-- ⚡ **Benchmarks**: `Trending Score: 1336, Likes: 1,394, Downloads: 6`
-- 🏷️ **Domain & License**: `Multimodal` • `MIT` (Released: 2026)
-- 🔗 **Resource Link**: [https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
+- 🏛️ **Architecture**: Distributed memory optimization engine featuring Zero Redundancy Optimizer (ZeRO), ZeRO-Offload, 3D parallelism (data, tensor, pipeline), and DeepSpeed-MoE.
+- ⚡ **Benchmarks**: `Powers trillion-parameter distributed training runs (BLOOM, Megatron-Turing NLG); reduces memory footprint up to 10x via ZeRO-3.`
+- 🏷️ **Domain & License**: `MLOps` • `Apache-2.0` (Released: 2020)
+- 🔗 **Resource Link**: [https://github.com/microsoft/DeepSpeed](https://github.com/microsoft/DeepSpeed)
 
 ---
 ## 🔥 Multi-Platform AI Model Radar
@@ -61,10 +61,10 @@
 | **GPT-6.2 Cyber** | `OpenRouter` | OpenAI (Cloud Model API) | ❤️ 120 · 📥 1,050,000 | [View](https://openrouter.ai/openai/gpt-6.2-cyber) |
 | **Claude Opus 5.6** | `OpenRouter` | Anthropic (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/anthropic/claude-opus-5.6) |
 | **Claude Sonnet 5.6** | `OpenRouter` | Anthropic (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/anthropic/claude-sonnet-5.6) |
-| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 2,362 · 📥 29,753 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| **meta-models/Muse-Glimmer-1.5-30B** | `Hugging Face` | Meta AI (image-text-to-text) | ❤️ 1,450 · 📥 36,579 | [View](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
-| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 4,667 · 📥 152,991 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 11,255 · 📥 475,674 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 2,407 · 📥 29,753 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| **meta-models/Muse-Glimmer-1.5-30B** | `Hugging Face` | Meta AI (image-text-to-text) | ❤️ 1,515 · 📥 36,579 | [View](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 4,721 · 📥 152,991 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 11,311 · 📥 475,674 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 
 
 ---
@@ -74,11 +74,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis** | 👍 0 | Frozen encoders show moderate linear alignment between Lean and English theorem representations, but this alignment is mostly driven by non-logical constant names rather than logical structure. | [Read](https://huggingface.co/papers/2612.31683) |
-| **HistoDelta: Forecasting Serial Histology by Learning Only What Changes** | 👍 1 | Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forec... | [Read](https://huggingface.co/papers/2612.31846) |
-| **ITDRBench: An Agent in a China Shop** | 👍 1 | In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change ... | [Read](https://huggingface.co/papers/2612.18871) |
-| **Don't Restart the Loop: Carrying State in Looped Diffusion Language Models** | 👍 1 | Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same bl... | [Read](https://huggingface.co/papers/2612.24815) |
-| **OmegaLoop: Towards Scalable Deep Looping in Language Models** | 👍 2 | A unified training recipe for looped large language models improves accuracy with additional loops while accelerating decoding through cross-loop residual updates, stochastic loop training, and parallel speculative decoding. | [Read](https://huggingface.co/papers/2612.35519) |
+| **StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache** | 👍 0 | Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per qu... | [Read](https://huggingface.co/papers/2612.35527) |
+| **Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes** | 👍 0 | AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of ... | [Read](https://huggingface.co/papers/2612.29884) |
+| **Experience Prompting: In-context Adaptation to Object Physics in Video Models** | 👍 1 | A video generative model is adapted in context to object physics using reference videos, enabling physics-consistent generation and generalization to real-world and robotic scenarios. | [Read](https://huggingface.co/papers/2612.34022) |
+| **Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing** | 👍 1 | Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to... | [Read](https://huggingface.co/papers/2612.32299) |
+| **The Cost of Sounding Different: Accent Bias in Audio Language Models** | 👍 5 | Audio language models show accent bias, assigning lower speech delivery scores to Chinese- and Nigerian-accented English speakers and scoring speech against an implicit American acoustic norm. | [Read](https://huggingface.co/papers/2612.35377) |
 
 
 ---
@@ -91,7 +91,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `24/25` healthy verified (`1` flagged / timed out)
+- **Sample Link Health Check**: `21/25` healthy verified (`4` flagged / timed out)
 - **Dependency Security**: `44` advisories flagged across `578` dependencies (`3` critical, `26` high)
 
 ---

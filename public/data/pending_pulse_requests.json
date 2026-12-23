@@ -1,5 +1,113 @@
 [
   {
+    "name": "GroundInstruct",
+    "type": "Dataset",
+    "summary": "GroundInstruct is a dataset of 17,451 training examples across 20 topics, training SLMs to use Web Search and Calculator tools to make a grounded output. Each user question leads to a search, a calculation, or both, followed by a complete answer. Sources and construction Article titles, links and passages come from Wikipedia, with a knowledge cutoff of April 2026(although the model will be able to search for any data if you give it the right tools). Search responses are… See the full description on the dataset page:.",
+    "task": "NLP",
+    "license": "CC-BY-SA-4.0",
+    "year": 2026,
+    "org": "TinyNX",
+    "size": "10K<n<100K",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"TinyNX/GroundInstruct\")",
+    "benchmarks": "Hugging Face Likes: 66, Downloads: 341",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/TinyNX/GroundInstruct",
+    "citations": [
+      {
+        "text": "TinyNX/GroundInstruct on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/TinyNX/GroundInstruct"
+      }
+    ],
+    "description": "GroundInstruct is a dataset of 17,451 training examples across 20 topics, training SLMs to use Web Search and Calculator tools to make a grounded output. Each user question leads to a search, a calculation, or both, followed by a complete answer. Sources and construction Article titles, links and passages come from Wikipedia, with a knowledge cutoff of April 2026(although the model will be able to search for any data if you give it the right tools). Search responses are… See the full description on the dataset page:.",
+    "created_at": "2026-12-23T01:55:32.683Z"
+  },
+  {
+    "name": "Comfy-Tatami",
+    "type": "Model",
+    "summary": "Open-weights NLP model developed by Comfy-Org.",
+    "task": "NLP",
+    "license": "Apache-2.0",
+    "year": 2026,
+    "org": "Comfy-Org",
+    "size": "Open Weights",
+    "architecture": "Comfy-Org image to image architecture with open weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"Comfy-Org/Comfy-Tatami\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"Comfy-Org/Comfy-Tatami\")",
+    "benchmarks": "Hugging Face Likes: 363, Downloads: 597,470",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami",
+    "citations": [
+      {
+        "text": "Comfy-Org/Comfy-Tatami on Hugging Face",
+        "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami"
+      }
+    ],
+    "description": "Open-weights NLP model developed by Comfy-Org.",
+    "created_at": "2026-12-23T01:55:32.683Z"
+  },
+  {
+    "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+    "type": "Model",
+    "summary": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window.",
+    "task": "AI Coding",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Moonshot AI",
+    "size": "1049k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"moonshotai/kimi-k3.1-pro:tee\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee",
+    "citations": [
+      {
+        "text": "MoonshotAI: Kimi K3.1 Pro (TEE) on OpenRouter",
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee"
+      }
+    ],
+    "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window.",
+    "created_at": "2026-12-23T01:55:32.683Z"
+  },
+  {
+    "name": "Mercury 2.5",
+    "type": "Model",
+    "summary": "Frontier Research model by Inception benchmarked on Artificial Analysis and a verified 260k Context window.",
+    "task": "Research",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Inception",
+    "size": "260k Context · Proprietary Model",
+    "architecture": "Proprietary frontier neural architecture developed by Inception, featuring native 260k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/mercury-2-5",
+    "benchmarks": "Context Window: 260k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/mercury-2-5",
+    "citations": [
+      {
+        "text": "Mercury 2.5 on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/mercury-2-5"
+      },
+      {
+        "text": "Mercury 2.5 Inference Providers",
+        "url": "https://artificialanalysis.ai/models/mercury-2-5/providers"
+      }
+    ],
+    "description": "Frontier Research model by Inception benchmarked on Artificial Analysis and a verified 260k Context window.",
+    "created_at": "2026-12-23T01:55:32.683Z"
+  },
+  {
     "name": "annas_archive_index_2026-02-08_parquet",
     "type": "Dataset",
     "summary": "Anna’s Archive Index — Parquet This is not a eulogy. On 16 December 2026, Anna’s Archive was locked out of its servers. The operators said it appeared to be an enforcement action. No agency or rights-holder has claimed responsibility. Anna's Archive is gone. This dataset is what remains of the index. Anna’s Archive was the largest free catalogue of books and academic papers ever assembled. The same material fed big labs AI training sets. Anthropic settled an… See the full description on the dataset page:.",

@@ -1,27 +1,31 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "tool": {
-    "name": "DeepSeek-V4.1-Flash",
-    "org": "DeepSeek AI",
-    "type": "Model",
-    "task": "Multimodal",
-    "license": "MIT",
-    "year": 2026,
-    "size": "Open Weights",
-    "summary": "Open-weights Multimodal model developed by DeepSeek AI.",
-    "architecture": "DeepSeek image text to text architecture with community-tuned weights.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/DeepSeek-V4.1-Flash\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"deepseek-ai/DeepSeek-V4.1-Flash\")",
-    "benchmarks": "Trending Score: 1336, Likes: 1,394, Downloads: 6",
-    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+    "name": "DeepSpeed",
+    "org": "Microsoft",
+    "type": "Framework",
+    "task": "MLOps",
+    "license": "Apache-2.0",
+    "year": 2020,
+    "size": "N/A",
+    "summary": "Microsoft's deep learning optimization library that makes distributed training, parameter offloading (ZeRO-1/2/3/Infinity), and high-throughput inference scalable and efficient on commodity and enterprise hardware.",
+    "architecture": "Distributed memory optimization engine featuring Zero Redundancy Optimizer (ZeRO), ZeRO-Offload, 3D parallelism (data, tensor, pipeline), and DeepSpeed-MoE.",
+    "usage": "deepspeed --num_gpus=8 train.py --deepspeed deepspeed_config.json",
+    "benchmarks": "Powers trillion-parameter distributed training runs (BLOOM, Megatron-Turing NLG); reduces memory footprint up to 10x via ZeRO-3.",
+    "limitations": "Configuration complexity with multi-node networking and custom CUDA kernel compilation requirements across varying driver environments.",
+    "url": "https://github.com/microsoft/DeepSpeed",
     "citations": [
       {
-        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-        "text": "deepseek-ai/DeepSeek-V4.1-Flash on Hugging Face"
+        "url": "https://github.com/microsoft/DeepSpeed",
+        "text": "Microsoft DeepSpeed GitHub Repository"
+      },
+      {
+        "url": "https://www.deepspeed.ai/",
+        "text": "DeepSpeed Official Documentation"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "Open-weights Multimodal model developed by DeepSeek AI."
+    "description": "Microsoft's deep learning optimization library that makes distributed training, parameter offloading (ZeRO-1/2/3/Infinity), and high-throughput inference scalable and efficient on commodity and enterprise hardware."
   }
 }

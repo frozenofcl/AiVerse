@@ -1,13 +1,28 @@
 {
-  "timestamp": "2026-12-22T20:07:31.683Z",
+  "timestamp": "2026-12-23T01:55:33.009Z",
   "checked": 25,
-  "healthy": 24,
-  "broken": 1,
+  "healthy": 21,
+  "broken": 4,
   "issues": [
     {
       "name": "LMSYS Chatbot Arena Conversations",
       "url": "https://chat.lmsys.org",
       "status": "Network Error"
+    },
+    {
+      "name": "GPT-3.5 Turbo",
+      "url": "https://platform.openai.com/docs/models/gpt-3-5-turbo",
+      "status": 404
+    },
+    {
+      "name": "GPT-3",
+      "url": "https://openai.com/research/language-models-are-few-shot-learners",
+      "status": 404
+    },
+    {
+      "name": "MMLU",
+      "url": "https://github.com/hendrycks/test",
+      "status": "Timeout"
     }
   ]
 }
