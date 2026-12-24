@@ -1,5 +1,26 @@
 [
   {
+    "id": "action_1798110102253_x6zze",
+    "created_at": "2026-12-24T11:01:42.253Z",
+    "timestamp": "2026-12-24T11:01:42.253Z",
+    "workflow": "Leaderboard Sync",
+    "action": "LEADERBOARD_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "Leaderboard Sync completed: 313 benchmarked frontier models active",
+    "details": "Ingested live flight data from Artificial Analysis and OpenRouter. Compiled into src/data/leaderboardData.ts in 491ms.",
+    "metadata": {
+      "totalModels": 313,
+      "durationMs": 491,
+      "targetFile": "src/data/leaderboardData.ts",
+      "runId": "51571040722",
+      "runNumber": "40",
+      "sha": "0d83c9d",
+      "ref": "refs/heads/main",
+      "workflow": "Leaderboard Sync"
+    }
+  },
+  {
     "id": "action_1798078239707_llmhp",
     "created_at": "2026-12-24T02:10:39.707Z",
     "timestamp": "2026-12-24T02:10:39.707Z",
@@ -3881,59 +3902,6 @@
       "runId": "45524146763",
       "runNumber": "151",
       "sha": "9caafb5",
-      "ref": "refs/heads/main",
-      "workflow": "AI Radar & Ecosystem Sync"
-    }
-  },
-  {
-    "id": "action_1795534128095_d7lel",
-    "created_at": "2026-11-24T15:28:48.095Z",
-    "timestamp": "2026-11-24T15:28:48.095Z",
-    "workflow": "AI Radar & Ecosystem Sync",
-    "action": "AI_RADAR_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "AI Radar pulse executed: 766 entries audited, 5 new asset(s) queued",
-    "details": "Ingested 5 asset(s): NVIDIA Nemotron 3 Nano 30B A3B, Meta: Muse Ember, OCRia-nano-1, wan222, brazilian-portuguese-medicine-corpus. Checked health for 25 links (3 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 52980ms.",
-    "metadata": {
-      "totalCatalogEntries": 766,
-      "newlyIngestedCount": 5,
-      "newlyIngested": [
-        {
-          "name": "NVIDIA Nemotron 3 Nano 30B A3B",
-          "type": "Model",
-          "org": "NVIDIA"
-        },
-        {
-          "name": "Meta: Muse Ember",
-          "type": "Model",
-          "org": "meta"
-        },
-        {
-          "name": "OCRia-nano-1",
-          "type": "Model",
-          "org": "llamaindex"
-        },
-        {
-          "name": "wan222",
-          "type": "Platform",
-          "org": "kulkas2pintu"
-        },
-        {
-          "name": "brazilian-portuguese-medicine-corpus",
-          "type": "Dataset",
-          "org": "RodrigoFlorencio"
-        }
-      ],
-      "brokenLinks": 3,
-      "trendingModels": 10,
-      "trendingPapers": 5,
-      "trendingCount": 15,
-      "securityScore": 100,
-      "durationMs": 52980,
-      "runId": "45425778360",
-      "runNumber": "150",
-      "sha": "381da3e",
       "ref": "refs/heads/main",
       "workflow": "AI Radar & Ecosystem Sync"
     }
