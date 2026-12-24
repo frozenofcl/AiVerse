@@ -20,7 +20,7 @@ import {
   Undo2,
   Users,
 } from "lucide-react";
-import { getOAuthAvatarUrl, supabase } from "../lib/supabase";
+import { fetchEntries, getOAuthAvatarUrl, supabase } from "../lib/supabase";
 import {
   canonicalEntryKey,
   isUnnecessaryOrSpamEntry,
@@ -141,7 +141,7 @@ function loadInitialAnnouncement(): SiteAnnouncement {
     const stored = localStorage.getItem("aiverse_site_announcement");
     if (stored) {
       const parsed = JSON.parse(stored) as SiteAnnouncement;
-      const count = defaultEntries.length || 538;
+      const count = defaultEntries.length || 1047;
       if (
         parsed?.message &&
         (parsed.message.includes("228+") || parsed.message.includes("238+"))
@@ -338,24 +338,18 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
   const loadData = useCallback(async () => {
     try {
-      const [pendingResult, approvedResult] = await Promise.all([
+      const [pendingResult, loadedApproved] = await Promise.all([
         supabase
           .from("entries")
           .select("*")
           .eq("approved", false)
           .order("created_at", { ascending: false }),
-        supabase
-          .from("entries")
-          .select("*")
-          .eq("approved", true)
-          .order("created_at", { ascending: false }),
+        fetchEntries(),
       ]);
 
       if (pendingResult.error) throw pendingResult.error;
-      if (approvedResult.error) throw approvedResult.error;
 
       const loadedPendingRaw = (pendingResult.data as Entry[]) || [];
-      const loadedApproved = (approvedResult.data as Entry[]) || [];
 
       const mergedMap = new Map<string, Entry>();
       defaultEntries.forEach((e) => {

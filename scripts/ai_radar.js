@@ -1,3 +1,5 @@
+import { collectEntryPages } from '../src/lib/approvedEntries.mjs';
+import { syncApprovedCatalog } from './syncApprovedCatalog.js';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -258,17 +260,25 @@ async function fetchOpenRouterModels() {
     });
     if (!res.ok) return [];
     const data = await res.json();
-    return (data.data || []).map(m => ({
-      id: m.id,
-      name: m.name || m.id,
-      org: m.id.includes('/') ? m.id.split('/')[0] : 'OpenRouter',
-      description: m.description || '',
-      context_length: m.context_length || 128000,
-      pricing: m.pricing || {},
-      architecture: m.architecture || {},
-      url: `https://openrouter.ai/${m.id}`,
-      source: 'OpenRouter'
-    }));
+    return (data.data || [])
+      .filter(m => {
+        const id = String(m.id || '');
+        if (!id || /:(?:free|tee|extended|beta|floor|nitro|online|exacto)$/i.test(id)) return false;
+        if (/^(?:~|stealth\/|openrouter\/)/i.test(id)) return false;
+        if (/always redirects to the latest model/i.test(m.description || '')) return false;
+        return true;
+      })
+      .map(m => ({
+        id: m.id,
+        name: m.name || m.id,
+        org: m.id.includes('/') ? m.id.split('/')[0] : 'OpenRouter',
+        description: m.description || '',
+        context_length: m.context_length || 128000,
+        pricing: m.pricing || {},
+        architecture: m.architecture || {},
+        url: `https://openrouter.ai/${m.id}`,
+        source: 'OpenRouter'
+      }));
   } catch (err) {
     console.warn('[OpenRouter] Error fetching models:', err.message);
     return [];
@@ -283,30 +293,27 @@ async function ingestNewAssets({ maxModels = 1, maxPlatforms = 1, maxFrameworks 
   const existingCanonicalKeys = new Set(existingEntries.map(e => canonicalEntryKey(e.name || '')).filter(Boolean));
   const existingUrls = new Set(existingEntries.map(e => (e.url || '').toLowerCase().trim()));
 
-  // Fetch Supabase approved entries so we never duplicate or re-queue approved models
   if (supabaseUrl && (serviceRoleKey || anonKey)) {
-    const keyToUse = serviceRoleKey || anonKey;
-    try {
-      const cleanUrl = supabaseUrl.replace(/\/+$/, '');
-      const sRes = await fetch(`${cleanUrl}/rest/v1/entries?select=name,url,approved`, {
-        headers: { apikey: keyToUse, Authorization: `Bearer ${keyToUse}` }
+    const key = serviceRoleKey || anonKey;
+    const approved = await collectEntryPages(async (offset, limit) => {
+      const url = new URL('/rest/v1/entries', supabaseUrl);
+      url.search = new URLSearchParams({
+        approved: 'eq.true', order: 'created_at.desc,id.asc', offset, limit,
       });
-      if (sRes.ok) {
-        const dbEntries = await sRes.json();
-        if (Array.isArray(dbEntries)) {
-          dbEntries.forEach(e => {
-            if (e.approved !== false) {
-              if (e.name) {
-                existingNames.add(e.name.toLowerCase().trim());
-                existingCanonicalKeys.add(canonicalEntryKey(e.name));
-              }
-              if (e.url) existingUrls.add(e.url.toLowerCase().trim());
-            }
-          });
-        }
+      const response = await fetch(url, {
+        headers: { apikey: key, Authorization: `Bearer ${key}` },
+      });
+      if (!response.ok) throw new Error(`Approved catalog fetch failed: ${response.status}`);
+      return response.json();
+    });
+    const additions = syncApprovedCatalog(rootDir, existingEntries, approved);
+    console.log('[Ingest] Added %d approved entries to the static catalog.', additions);
+    for (const entry of approved) {
+      if (entry.name) {
+        existingNames.add(entry.name.toLowerCase().trim());
+        existingCanonicalKeys.add(canonicalEntryKey(entry.name));
       }
-    } catch (err) {
-      console.warn('[Ingest] Remote entries fetch warning:', err.message);
+      if (entry.url) existingUrls.add(entry.url.toLowerCase().trim());
     }
   }
 

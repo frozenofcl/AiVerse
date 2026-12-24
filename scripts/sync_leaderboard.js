@@ -74,6 +74,8 @@ async function main() {
     console.warn('[Artificial Analysis] Warning during fetch:', err.message);
   }
 
+  if (!rawModels.length) throw new Error('No benchmark models found. Keeping existing leaderboard.');
+
   // 2. Fetch OpenRouter for additional pricing enrichment
   let orData = [];
   try {

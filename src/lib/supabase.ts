@@ -1,3 +1,4 @@
+import { collectEntryPages } from './approvedEntries.mjs';
 import { createClient } from '@supabase/supabase-js';
 import type { Entry } from '../types';
 import type { OnboardingProfile } from './onboarding';
@@ -26,16 +27,16 @@ export const insertEntry = async (entry: Partial<Entry>, userKey?: string) => {
 };
 
 // Helper function to fetch all entries
-export const fetchEntries = async () => {
-  const { data, error } = await supabase
-    .from('entries')
+export const fetchEntries = () => collectEntryPages(async (offset, limit) => {
+  const { data, error } = await supabase.from('entries')
     .select('*')
     .eq('approved', true)
-    .order('created_at', { ascending: false });
-    
+    .order('created_at', { ascending: false })
+    .order('id')
+    .range(offset, offset + limit - 1);
   if (error) throw error;
   return data as Entry[];
-};
+});
 
 type PreferencesRow = {
   user_key: string;

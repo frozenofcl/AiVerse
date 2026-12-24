@@ -28,12 +28,18 @@ describe("catalogCleanup utilities", () => {
     expect(normalizeOrgName("thinkingmachines")).toBe("Thinking Machines");
     expect(normalizeOrgName("meta-models")).toBe("Meta AI");
     expect(normalizeOrgName("zai-org")).toBe("Zhipu AI (THUDM)");
+    expect(normalizeOrgName("z-ai")).toBe("Zhipu AI (THUDM)");
+    expect(normalizeOrgName("~google")).toBe("Google DeepMind");
+    expect(normalizeOrgName("spacexsi")).toBe("xAI");
   });
 
   it("strips provider prefixes and wrapper suffixes cleanly", () => {
     expect(stripProviderPrefix("Anthropic: Claude Fable 5.2")).toBe("Claude Fable 5.2");
+    expect(stripProviderPrefix("Z.ai: GLM 5.4")).toBe("GLM 5.4");
+    expect(stripProviderPrefix("MoonshotAI: Kimi K3.1 Pro")).toBe("Kimi K3.1 Pro");
     expect(cleanEntryDisplayName("Anthropic: Claude Fable 5.2 (batch)")).toBe("Claude Fable 5.2");
     expect(cleanEntryDisplayName("inclusionAI: Ling 3.2 Flash (free)")).toBe("Ling 3.2 Flash");
+    expect(cleanEntryDisplayName("DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)")).toBe("DeepSeek V4.1 Flash 1214");
     expect(cleanEntryDisplayName("Claude Opus 5.5 (xhigh with fallback)")).toBe("Claude Opus 5.5");
     expect(cleanEntryDisplayName("DeepSeek V4.1 Flash 1017 (non-reasoning)")).toBe(
       "DeepSeek V4.1 Flash 1017",

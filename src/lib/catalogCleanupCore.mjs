@@ -255,7 +255,88 @@ const ORG_ALIASES = {
     "hexabot-ai": "Hexabot",
     "libgdx": "libGDX",
     "operand": "Operand",
-    "edtechre": "PyBroker"
+    "edtechre": "PyBroker",
+    "z-ai": "Zhipu AI (THUDM)",
+    "zai": "Zhipu AI (THUDM)",
+    "z.ai": "Zhipu AI (THUDM)",
+    "~google": "Google DeepMind",
+    "~moonshotai": "Moonshot AI",
+    "spacexsi": "xAI",
+    "x-ai": "xAI",
+    "bytedance-seed": "ByteDance",
+    "amazon-fmr": "Amazon Web Services",
+    "amazon": "Amazon Web Services",
+    "prime-intellect": "Prime Intellect",
+    "primeintellect": "Prime Intellect",
+    "particle-ai": "Particle AI",
+    "motif-technologies": "Motif Technologies",
+    "aion-labs": "AionLabs",
+    "aionlabs": "AionLabs",
+    "rekaai": "Reka AI",
+    "reka ai": "Reka AI",
+    "ai21": "AI21 Labs",
+    "ai21 labs": "AI21 Labs",
+    "arcee-ai": "Arcee AI",
+    "arcee ai": "Arcee AI",
+    "paddlepaddle": "Baidu",
+    "kwaikat": "KwaiKAT",
+    "trillion labs": "Trillion Labs",
+    "lumineresearch": "LumineResearch",
+    "shanghai innovation institute": "Shanghai Innovation Institute",
+    "swiss ai initiative": "Swiss AI Initiative",
+    "magicpath": "MagicPath",
+    "juice": "MagicPath",
+    "elorian": "Elorian",
+    "scaledown": "ScaleDown",
+    "writer": "Writer",
+    "perceptron": "Perceptron",
+    "sakana": "Sakana AI",
+    "sakana ai": "Sakana AI",
+    "prism-ml": "PrismML",
+    "prismml": "PrismML",
+    "inference-net": "Inference.net",
+    "meta-llama": "Meta AI",
+    "lgai-exaone": "LG AI Research",
+    "allenai": "Allen Institute for AI",
+    "qwenlm": "Alibaba (Qwen)",
+    "run-llama": "LlamaIndex",
+    "langchain-ai": "LangChain",
+    "pydantic": "Pydantic",
+    "browser-use": "Browser Use",
+    "deepset-ai": "deepset",
+    "infiniflow": "InfiniFlow",
+    "mintplex-labs": "Mintplex Labs",
+    "flowiseai": "FlowiseAI",
+    "huggingfacecode": "Hugging Face",
+    "hkuds": "HKUDS",
+    "fireworks": "Fireworks AI",
+    "ricursive": "Ricursive AI",
+    "modal": "Modal Labs",
+    "langgenius": "LangGenius",
+    "sapiens ai": "Sapiens AI",
+    "celeris": "Celeris",
+    "deep cogito": "Deep Cogito",
+    "dair-ai": "DAIR.AI",
+    "datawhalechina": "Datawhale",
+    "datatalksclub": "DataTalksClub",
+    "humansignal": "HumanSignal",
+    "milvus-io": "Milvus",
+    "weaviate": "Weaviate",
+    "ray-project": "Ray",
+    "kubeflow": "Kubeflow",
+    "treeverse": "DVC",
+    "bentoml": "BentoML",
+    "mlflow": "MLflow",
+    "dagster-io": "Dagster",
+    "meilisearch": "Meilisearch",
+    "significant-gravitas": "Significant Gravitas",
+    "bilgem-ai": "BILGEM-AI",
+    "ideogram-ai": "Ideogram",
+    "ai4bharat": "AI4Bharat",
+    "relace": "Relace",
+    "morph": "Morph",
+    "tngtech": "TNG Tech",
+    "generalreasoning": "GeneralReasoning"
 };
 const PROVIDER_PREFIXES = [
     "OpenAI",
@@ -273,7 +354,39 @@ const PROVIDER_PREFIXES = [
     "Thinking Machines",
     "Nex AGI",
     "RadixArk",
-    "KT"
+    "KT",
+    "Z.ai",
+    "MoonshotAI",
+    "DeepSeek",
+    "StepFun",
+    "MiniMax",
+    "NVIDIA",
+    "Prime Intellect",
+    "Particle AI",
+    "Motif Technologies",
+    "Ricursive",
+    "Reflection",
+    "ByteDance Seed",
+    "ByteDance",
+    "Amazon",
+    "Nous",
+    "Relace",
+    "Perplexity",
+    "Morph",
+    "TNG",
+    "AionLabs",
+    "Writer",
+    "Perceptron",
+    "Sakana",
+    "PrismML",
+    "Inference.net",
+    "SpaceXSI",
+    "IBM",
+    "Cohere",
+    "Fireworks",
+    "ScaleDown",
+    "MagicPath",
+    "Elorian"
 ];
 const PROVIDER_PREFIX_RE = new RegExp(`^(?:${PROVIDER_PREFIXES.map((p)=>p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")}):\\s+`, "i");
 const KNOWN_SPAM_ORGS = new Set([
@@ -432,7 +545,17 @@ const KNOWN_SPAM_ORGS = new Set([
     "datapointai",
     "n4ze3m",
     "zefancai",
-    "fineenvs"
+    "fineenvs",
+    "shinmegamiboson",
+    "jesdga",
+    "loyalai",
+    "dsffgfg456",
+    "~unbiased",
+    "stealth",
+    "thedrummer",
+    "sao10k",
+    "gryphe",
+    "typesafe"
 ]);
 const REDUNDANT_EXACT_NAMES = new Set([
     "midjourney (platform)",
@@ -473,7 +596,26 @@ const REDUNDANT_EXACT_NAMES = new Set([
     "scaled-swarms",
     "scaling-swarms",
     "underdog-woof",
-    "matterseek-enables.inverse.design.of.novel.material"
+    "matterseek-enables.inverse.design.of.novel.material",
+    "ergo",
+    "loyal-6gb",
+    "gpt chat latest",
+    "llama 3.1 instruct 405b",
+    "llama 3.2 instruct 11b (vision)",
+    "llama 3.3 instruct 70b",
+    "llama 3.2 instruct 90b (vision)",
+    "nemotron 3.5 bolt e4b 4gb",
+    "nemotron 3.5 bolt e4b (q4_k_m)",
+    "qwen4-35b-a3b-fp8",
+    "qwen4-35b-a3b-basalt",
+    "gemini helium latest",
+    "gemini hydrogen latest",
+    "gemini neon latest",
+    "gemini carbon latest",
+    "kimi pro latest",
+    "pareto latest",
+    "tinsel alpha",
+    "nemotron 3 ultra 550b a55b"
 ]);
 export function normalizeOrgName(rawOrg) {
     const trimmed = (rawOrg || "").replace(/\s+/g, " ").trim();
@@ -487,7 +629,7 @@ export function stripProviderPrefix(name) {
 }
 export function cleanEntryDisplayName(name) {
     let out = stripProviderPrefix((name || "").trim());
-    out = out.replace(/\s*\((?:high|low|medium|max|xhigh)(?:\s+with\s+fallback)?\)\s*$/i, "").replace(/\s*\(non-reasoning\)\s*$/i, "").replace(/\s*\((?:batch|free)\)\s*$/i, "").trim();
+    out = out.replace(/\s*\((?:high|low|medium|max|xhigh)(?:\s+with\s+fallback)?\)\s*$/i, "").replace(/\s*\(non-reasoning\)\s*$/i, "").replace(/\s*\((?:batch|free|tee)\)\s*$/i, "").trim();
     return out || name.trim();
 }
 export function canonicalEntryKey(name) {
@@ -590,13 +732,16 @@ export function isUnnecessaryOrSpamEntry(entry) {
     if (/porn|cockdaddy|wank3r|mrddick|faceswap|face-swap|headswap/i.test(`${lowerName} ${rawOrgLower} ${urlLower}`)) {
         return true;
     }
-    if (REDUNDANT_EXACT_NAMES.has(lowerName)) {
+    if (REDUNDANT_EXACT_NAMES.has(lowerName) || REDUNDANT_EXACT_NAMES.has(cleanEntryDisplayName(name).toLowerCase())) {
         return true;
     }
-    if (/\((?:batch|free|non-reasoning)\)$/i.test(name) || /is the same underlying model as|is the same solar pro 4/i.test(summaryLower)) {
+    if (/\((?:batch|free|non-reasoning|tee|q4_k_m)\)$/i.test(name) || /:(?:free|tee|beta|extended|floor|nitro|online|exacto)$/i.test(urlLower) || /is the same underlying model as|is the same solar pro 4|always redirects to the latest model/i.test(summaryLower)) {
         return true;
     }
-    if (/(?:^|[-_\s])(?:gguf|imatrix|abliterated|uncensored|heretic|obliterated|gsq-rco)(?:$|[-_\s])/i.test(name) || /-(?:nvfp4|fp4-local|quantized|comfy|b16)$/i.test(name)) {
+    if (/(?:^|[-_\s])(?:gguf|imatrix|abliterated|uncensored|heretic|obliterated|gsq-rco|lookatmyquant|q4_k_m)(?:$|[-_\s])/i.test(name) || /-(?:nvfp4|fp4-local|quantized|comfy|b16|basalt)$/i.test(name)) {
+        return true;
+    }
+    if (/^~|openrouter\.ai\/(?:~|stealth\/|openrouter\/)/i.test(`${rawOrgLower} ${urlLower}`)) {
         return true;
     }
     if (KNOWN_SPAM_ORGS.has(rawOrgLower)) {

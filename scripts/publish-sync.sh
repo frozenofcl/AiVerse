@@ -3,7 +3,7 @@ set -euo pipefail
 
 case "$1" in
   radar)
-    git add -- src/data.ts public/data/ AI_RADAR.md README.md supabase/seed_entries.sql
+    git add -- src/data.ts public/data.json public/data/ AI_RADAR.md README.md supabase/seed_entries.sql
     message="sync AI trends, catalog metrics & ecosystem health"
     model_file=public/data/latest_added_model.txt
     if [[ -s "$model_file" ]] && ! git diff --cached --quiet -- "$model_file"; then
