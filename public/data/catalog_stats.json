@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-24T12:03:24.238Z",
+  "timestamp": "2026-12-24T19:44:47.050Z",
   "totalEntries": 1047,
   "popularEntries": 378,
   "totalUsers": 10,
   "averageRating": 4.38,
   "totalRatings": 8,
-  "newEntriesCount": 743,
+  "newEntriesCount": 704,
   "byType": {
     "Dataset": 144,
     "AI": 103,
@@ -90,27 +90,31 @@
     "Source Available": 2
   },
   "toolOfTheDay": {
-    "name": "Descript",
-    "org": "Descript",
-    "type": "AI",
-    "task": "Audio",
-    "license": "Proprietary",
-    "year": 2017,
-    "size": "N/A",
-    "summary": "An AI-powered audio and video editing tool that lets users edit media by editing the transcript, with features like voice cloning, filler word removal, and overdub.",
-    "architecture": "Desktop / Web Application (Proprietary ASR + TTS + video editing pipeline)",
-    "usage": "Download Descript from descript.com; import audio or video and edit by modifying the transcript.",
-    "benchmarks": "N/A",
-    "limitations": "Overdub voice cloning requires recording samples; some AI features are in paid tiers only.",
-    "url": "https://www.descript.com",
+    "name": "WeKnora",
+    "org": "Tencent",
+    "type": "Platform",
+    "task": "NLP",
+    "license": "MIT",
+    "year": 2025,
+    "size": "Knowledge Platform",
+    "summary": "Open-source LLM knowledge platform by Tencent turning complex documents into queryable hybrid-RAG databases and reasoning agents.",
+    "architecture": "Go/Python microservices with multimodal document parsing, hybrid retrieval, and MCP endpoints.",
+    "usage": "git clone https://github.com/Tencent/WeKnora && docker compose up -d",
+    "benchmarks": "GitHub Stars: 39,707, Forks: 5,691",
+    "limitations": "Full multi-container deployment requires Docker host resources.",
+    "url": "https://weknora.weixin.qq.com",
+    "popular": true,
     "citations": [
       {
-        "url": "https://www.descript.com",
-        "text": "Descript"
+        "text": "WeKnora Official Site",
+        "url": "https://weknora.weixin.qq.com"
+      },
+      {
+        "text": "Tencent/WeKnora on GitHub",
+        "url": "https://github.com/Tencent/WeKnora"
       }
     ],
-    "popular": true,
     "approved": true,
-    "description": "An AI-powered audio and video editing tool that lets users edit media by editing the transcript, with features like voice cloning, filler word removal, and overdub."
+    "description": "Open-source LLM knowledge platform by Tencent turning complex documents into queryable hybrid-RAG databases and reasoning agents."
   }
 }

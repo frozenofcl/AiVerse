@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T12:03:24.248Z",
+  "timestamp": "2026-12-24T19:44:47.060Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,8 +58,8 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 2604,
-      "downloads": 34632,
+      "likes": 2640,
+      "downloads": 38728,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face"
@@ -67,8 +67,8 @@
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "author": "Meta AI",
-      "likes": 1722,
-      "downloads": 45627,
+      "likes": 1759,
+      "downloads": 54301,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "source": "Hugging Face"
@@ -76,8 +76,8 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 4926,
-      "downloads": 175509,
+      "likes": 4956,
+      "downloads": 195267,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face"
@@ -85,8 +85,8 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 11557,
-      "downloads": 496288,
+      "likes": 11583,
+      "downloads": 516189,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "Meta-Learning Adaptations for Pretrained Language Models",
-      "summary": "A 7.9-million-parameter Experience Updater uses ridge regression to turn 32 examples into a single layer update for a frozen language model, reaching 74.9% accuracy across 53 tasks but risking accuracy loss when one update strength is applied to all tasks.",
+      "title": "Polyphase Looped Language Models",
+      "summary": "Polyphase looped language models estimate a distribution over latent states by computing multiple neighboring states in one forward pass, improving validation loss, benchmark accuracy, and reasoning performance over Parcae while training stably and generating faster.",
+      "upvotes": 4,
+      "arxiv_id": "2612.39608",
+      "url": "https://huggingface.co/papers/2612.39608",
+      "githubRepo": "https://github.com/ndrsn0208/Polyphase-Looped-Language-Models"
+    },
+    {
+      "title": "Neural Cellular Automata for Combinatorial Optimization",
+      "summary": "A neural cellular automaton with a shared local neural rule trained via multi-step rollouts matches or exceeds traditional and neural solvers on graph combinatorial optimization and transfers better to unseen graph families.",
       "upvotes": 1,
-      "arxiv_id": "2612.23287",
-      "url": "https://huggingface.co/papers/2612.23287",
+      "arxiv_id": "2612.37874",
+      "url": "https://huggingface.co/papers/2612.37874",
+      "githubRepo": "https://github.com/Idriss-Malek/NCACO"
+    },
+    {
+      "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
+      "summary": "OmniSpeak jointly localizes visible speakers and predicts speaking activity directly from full-frame video using audio-visual synchronization pretraining and a query-based decoder, outperforming multi-stage pipelines and dataset-specific specialists across multiple benchmarks.",
+      "upvotes": 1,
+      "arxiv_id": "2612.35372",
+      "url": "https://huggingface.co/papers/2612.35372",
+      "githubRepo": "https://github.com/zhrgui/OmniSpeak"
+    },
+    {
+      "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+      "summary": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a Ch...",
+      "upvotes": 2,
+      "arxiv_id": "2612.28568",
+      "url": "https://huggingface.co/papers/2612.28568",
       "githubRepo": null
     },
     {
-      "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
-      "summary": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, w...",
-      "upvotes": 0,
-      "arxiv_id": "2612.37769",
-      "url": "https://huggingface.co/papers/2612.37769",
-      "githubRepo": "https://github.com/andreyshelopugin/WhoIsOnThePitch"
-    },
-    {
-      "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
-      "summary": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpreta...",
-      "upvotes": 0,
-      "arxiv_id": "2612.39004",
-      "url": "https://huggingface.co/papers/2612.39004",
-      "githubRepo": "https://github.com/hichamelkaissi/effo"
-    },
-    {
-      "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
-      "summary": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applicatio...",
-      "upvotes": 1,
-      "arxiv_id": "2612.33904",
-      "url": "https://huggingface.co/papers/2612.33904",
-      "githubRepo": "https://github.com/SaintExup3ry/GAIN-GS"
-    },
-    {
-      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
-      "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later req...",
-      "upvotes": 1,
-      "arxiv_id": "2612.39690",
-      "url": "https://huggingface.co/papers/2612.39690",
-      "githubRepo": "https://github.com/lsliwko/session-master-kit"
+      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+      "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-...",
+      "upvotes": 15,
+      "arxiv_id": "2612.38888",
+      "url": "https://huggingface.co/papers/2612.38888",
+      "githubRepo": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting"
     }
   ],
   "sources": [

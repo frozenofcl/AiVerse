@@ -1,27 +1,5 @@
--- =============================================================================
--- AiVerse: Complete Catalog Seed & Admin Policy Migration (1047 entries)
--- Run this script in Supabase Dashboard -> SQL Editor
--- =============================================================================
-
--- 1. Ensure platform administrator authorization includes both platform owner emails
-CREATE OR REPLACE FUNCTION private.is_admin()
-RETURNS boolean
-LANGUAGE sql
-STABLE
-SECURITY INVOKER
-SET search_path = ''
-AS $$
-  SELECT COALESCE(
-    lower(coalesce(auth.jwt() ->> 'email', '')) IN ('frozennheart47@gmail.com', 'sabareeshgm47@gmail.com')
-    OR auth.jwt() ->> 'sub' = '20f48b0a-737d-4b78-9098-847a8ba450e8'
-    OR auth.jwt() -> 'app_metadata' ->> 'role' = 'admin',
-    false
-  );
-$$;
-
-GRANT EXECUTE ON FUNCTION private.is_admin() TO anon, authenticated;
-
--- 2. Upsert 1047 entries into public.entries
+-- Seed / Upsert all 1047 AiVerse entries into Supabase
+-- Generated automatically by daily pulse
 
 INSERT INTO entries (name, org, type, task, license, year, size, summary, architecture, usage, benchmarks, limitations, url, citations, popular, approved)
 VALUES ('3d-collection', 'Scenario Labs', 'Dataset', 'Computer Vision', 'CC-BY-4.0', 2026, '1K<n<10K', 'Curated dataset of 1,342 AI-generated 3D assets by Scenario Labs with multi-format meshes and PBR textures.', 'Parquet / Arrow structured tabular & tokenized dataset.', 'from datasets import load_dataset

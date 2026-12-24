@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-24)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Ling 3.0 Tiny** (`Model`), **Hy4.1 flash** (`Model`), **ActionMeshV2** (`Model`), **tinkerbench** (`Dataset`) |
-| 🌟 **Tool of the Day** | **Descript** (Descript) — [Explore](https://www.descript.com) |
-| 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
+| 📥 **Queued for Review** | **dfs-flash1** (`Model`), **Gemini 3.1 Flash Lite Preview** (`Model`), **Neutrino-2** (`Model`), **OpenFrontier-10K** (`Dataset`) |
+| 🌟 **Tool of the Day** | **WeKnora** (Tencent) — [Explore](https://weknora.weixin.qq.com) |
+| 🗄️ **Catalog Entries** | **1047** AI assets tracked (378 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Meta-Learning Adaptations for Pretrained Language ...](https://huggingface.co/papers/2612.23287) |
-| 🛡️ **Catalog Links Checked** | **23/25** operational |
-| 🕒 **Last Synchronized** | `Thu, 24 Dec 2026 12:04:14 GMT` |
+| 📜 **Top Daily Paper** | [Polyphase Looped Language Models...](https://huggingface.co/papers/2612.39608) |
+| 🛡️ **Catalog Links Checked** | **25/25** operational |
+| 🕒 **Last Synchronized** | `Thu, 24 Dec 2026 19:45:44 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

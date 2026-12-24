@@ -1,5 +1,113 @@
 [
   {
+    "name": "OpenFrontier-10K",
+    "type": "Dataset",
+    "summary": "OpenFrontier-10K is an open, verified, multi-teacher reasoning and reinforcement-learning dataset built specifically for open AI research and post-training of small, open-weights AI models — and for researchers who want to inspect how frontier models think, reason, verify, and abstain across hard technical domains. Examples in the main split pair frontier-hard tasks with programmatically verified final solutions — 97.4% (9,791 / 10,051) include a full… See the full description on the dataset page:.",
+    "task": "NLP",
+    "license": "MIT",
+    "year": 2026,
+    "org": "aimar00",
+    "size": "10K<n<100K",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"aimar00/OpenFrontier-10K\")",
+    "benchmarks": "Hugging Face Likes: 255, Downloads: 562",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/aimar00/OpenFrontier-10K",
+    "citations": [
+      {
+        "text": "aimar00/OpenFrontier-10K on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/aimar00/OpenFrontier-10K"
+      }
+    ],
+    "description": "OpenFrontier-10K is an open, verified, multi-teacher reasoning and reinforcement-learning dataset built specifically for open AI research and post-training of small, open-weights AI models — and for researchers who want to inspect how frontier models think, reason, verify, and abstain across hard technical domains. Examples in the main split pair frontier-hard tasks with programmatically verified final solutions — 97.4% (9,791 / 10,051) include a full… See the full description on the dataset page:.",
+    "created_at": "2026-12-24T19:44:47.012Z"
+  },
+  {
+    "name": "Neutrino-2",
+    "type": "Model",
+    "summary": "Open-weights NLP model developed by FermionResearch.",
+    "task": "NLP",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "FermionResearch",
+    "size": "Open Weights",
+    "architecture": "FermionResearch text generation architecture with open weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"FermionResearch/Neutrino-2\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"FermionResearch/Neutrino-2\")",
+    "benchmarks": "Hugging Face Likes: 207, Downloads: 802",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+    "citations": [
+      {
+        "text": "FermionResearch/Neutrino-2 on Hugging Face",
+        "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+      }
+    ],
+    "description": "Open-weights NLP model developed by FermionResearch.",
+    "created_at": "2026-12-24T19:44:47.012Z"
+  },
+  {
+    "name": "Gemini 3.1 Flash Lite Preview",
+    "type": "Model",
+    "summary": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases.",
+    "task": "NLP",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Google DeepMind",
+    "size": "1049k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"google/gemini-3.1-flash-lite-preview\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/google/gemini-3.1-flash-lite-preview",
+    "citations": [
+      {
+        "text": "Gemini 3.1 Flash Lite Preview on OpenRouter",
+        "url": "https://openrouter.ai/google/gemini-3.1-flash-lite-preview"
+      }
+    ],
+    "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases.",
+    "created_at": "2026-12-24T19:44:47.012Z"
+  },
+  {
+    "name": "dfs-flash1",
+    "type": "Model",
+    "summary": "Frontier Research model by depthfirst benchmarked on Artificial Analysis and a verified 1000k Context window.",
+    "task": "Research",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "depthfirst",
+    "size": "1000k Context · Proprietary Model",
+    "architecture": "Proprietary frontier neural architecture developed by depthfirst, featuring native 1000k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/dfs-flash1",
+    "benchmarks": "Context Window: 1000k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/dfs-flash1",
+    "citations": [
+      {
+        "text": "dfs-flash1 on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/dfs-flash1"
+      },
+      {
+        "text": "dfs-flash1 Inference Providers",
+        "url": "https://artificialanalysis.ai/models/dfs-flash1/providers"
+      }
+    ],
+    "description": "Frontier Research model by depthfirst benchmarked on Artificial Analysis and a verified 1000k Context window.",
+    "created_at": "2026-12-24T19:44:47.012Z"
+  },
+  {
     "name": "tinkerbench",
     "type": "Dataset",
     "summary": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks Fine-tuning models used to require ML experience. Now, agents can do it for you. How can you know which agents do it best? TinkerBench measures how well an agent can fine-tune a model end-to-end on Tinker. Every task describes a use case, provides raw data, and asks an agent to fine-tune a model with a fixed budget in Tinker credits. The agent picks an open-weight model from a list… See the full description on the dataset page:.",
@@ -364,32 +472,6 @@
     "created_at": "2026-12-22T12:21:39.890Z"
   },
   {
-    "name": "MoonshotAI: Kimi Pro Latest (TEE)",
-    "type": "Model",
-    "summary": "This model always redirects to the latest model in the Kimi Pro family.",
-    "task": "NLP",
-    "license": "Proprietary",
-    "year": 2026,
-    "org": "~moonshotai",
-    "size": "1049k Context · Available via API",
-    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
-    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"~moonshotai/kimi-pro-latest:tee\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
-    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
-    "limitations": "Requires OpenRouter API key and token credits.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee",
-    "citations": [
-      {
-        "text": "MoonshotAI: Kimi Pro Latest (TEE) on OpenRouter",
-        "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee"
-      }
-    ],
-    "description": "This model always redirects to the latest model in the Kimi Pro family.",
-    "created_at": "2026-12-22T12:21:39.890Z"
-  },
-  {
     "name": "Claude Opus 5.6",
     "type": "Model",
     "summary": "Frontier Research model by Anthropic benchmarked on Artificial Analysis with an Intelligence Index of 58.9 and a verified 1000k Context window.",
@@ -558,32 +640,6 @@
     "created_at": "2026-12-21T19:38:19.468Z"
   },
   {
-    "name": "Mistral-5-Nano-Basalt",
-    "type": "Model",
-    "summary": "Open-weights NLP model developed by jesdga.",
-    "task": "NLP",
-    "license": "Open Weights",
-    "year": 2026,
-    "org": "jesdga",
-    "size": "Open Weights",
-    "architecture": "jesdga transformer architecture with open weights.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"jesdga/Mistral-5-Nano-Basalt\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"jesdga/Mistral-5-Nano-Basalt\")",
-    "benchmarks": "Hugging Face Likes: 245, Downloads: 437,163",
-    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
-    "citations": [
-      {
-        "text": "jesdga/Mistral-5-Nano-Basalt on Hugging Face",
-        "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt"
-      }
-    ],
-    "description": "Open-weights NLP model developed by jesdga.",
-    "created_at": "2026-12-20T20:23:41.066Z"
-  },
-  {
     "name": "nexustrade-aurora-executor-v1",
     "type": "Dataset",
     "summary": "Aurora-R1 Multi-Role Trading Agent & Offline GRPO Dataset Complete open training, rollout, and out-of-sample evaluation bundle behind Aurora-R1 — including redistributable CC-BY-4.0 market data and the MIT nexustrade Python SDK so anyone can reproduce every benchmark on a laptop. Contents What is in this dataset? Dataset structure Reproduce every benchmark using this dataset Leakage audit, disclosures & privacy gates Market data provenance &… See the full description on the dataset page:.",
@@ -692,226 +748,6 @@
     "created_at": "2026-12-19T16:24:01.121Z"
   },
   {
-    "name": "Gemini Helium Latest",
-    "type": "Model",
-    "summary": "This model always redirects to the latest model in the Gemini Helium family.",
-    "task": "NLP",
-    "license": "Proprietary",
-    "year": 2026,
-    "org": "~google",
-    "size": "1049k Context · Available via API",
-    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
-    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"~google/gemini-helium-latest\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
-    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
-    "limitations": "Requires OpenRouter API key and token credits.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://openrouter.ai/~google/gemini-helium-latest",
-    "citations": [
-      {
-        "text": "Gemini Helium Latest on OpenRouter",
-        "url": "https://openrouter.ai/~google/gemini-helium-latest"
-      }
-    ],
-    "description": "This model always redirects to the latest model in the Gemini Helium family.",
-    "created_at": "2026-12-18T17:15:09.549Z"
-  },
-  {
-    "name": "Nemotron 3.5 Bolt E4B 4GB",
-    "type": "Model",
-    "summary": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis and a verified 131k Context window.",
-    "task": "Research",
-    "license": "Open Weights",
-    "year": 2026,
-    "org": "NVIDIA",
-    "size": "131k Context · Open Model",
-    "architecture": "Open-weights frontier neural architecture developed by NVIDIA, featuring native 131k Context token window support and optimized reasoning chains.",
-    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-4gb",
-    "benchmarks": "Context Window: 131k Context, Benchmarked on Artificial Analysis Leaderboard",
-    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-4gb",
-    "citations": [
-      {
-        "text": "Nemotron 3.5 Bolt E4B 4GB on Artificial Analysis Benchmark",
-        "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-4gb"
-      },
-      {
-        "text": "Nemotron 3.5 Bolt E4B 4GB Inference Providers",
-        "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-4gb/providers"
-      }
-    ],
-    "description": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis and a verified 131k Context window.",
-    "created_at": "2026-12-18T10:54:19.163Z"
-  },
-  {
-    "name": "Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-    "type": "Model",
-    "summary": "Open-weights NLP model developed by shinmegamiboson (35B params).",
-    "task": "NLP",
-    "license": "Open Weights",
-    "year": 2026,
-    "org": "shinmegamiboson",
-    "size": "35B params",
-    "architecture": "shinmegamiboson text generation architecture with open weights.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB\")",
-    "benchmarks": "Hugging Face Likes: 469, Downloads: 119,805",
-    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-    "citations": [
-      {
-        "text": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB on Hugging Face",
-        "url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB"
-      }
-    ],
-    "description": "Open-weights NLP model developed by shinmegamiboson (35B params).",
-    "created_at": "2026-12-17T17:31:08.324Z"
-  },
-  {
-    "name": "Llama 3.2 Instruct 11B (Vision)",
-    "type": "Model",
-    "summary": "Frontier Multimodal model by Meta AI benchmarked on Artificial Analysis and a verified 128k Context window.",
-    "task": "Multimodal",
-    "license": "Open Weights",
-    "year": 2026,
-    "org": "Meta AI",
-    "size": "128k Context · Open Model",
-    "architecture": "Open-weights frontier neural architecture developed by Meta AI, featuring native 128k Context token window support and optimized reasoning chains.",
-    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/llama-3-2-instruct-11b-vision",
-    "benchmarks": "Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard",
-    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://artificialanalysis.ai/models/llama-3-2-instruct-11b-vision",
-    "citations": [
-      {
-        "text": "Llama 3.2 Instruct 11B (Vision) on Artificial Analysis Benchmark",
-        "url": "https://artificialanalysis.ai/models/llama-3-2-instruct-11b-vision"
-      },
-      {
-        "text": "Llama 3.2 Instruct 11B (Vision) Inference Providers",
-        "url": "https://artificialanalysis.ai/models/llama-3-2-instruct-11b-vision/providers"
-      }
-    ],
-    "description": "Frontier Multimodal model by Meta AI benchmarked on Artificial Analysis and a verified 128k Context window.",
-    "created_at": "2026-12-17T17:31:08.324Z"
-  },
-  {
-    "name": "Pareto Latest",
-    "type": "Model",
-    "summary": "This model always redirects to the latest model in the Pareto family.",
-    "task": "NLP",
-    "license": "Proprietary",
-    "year": 2026,
-    "org": "~unbiased",
-    "size": "262k Context · Available via API",
-    "architecture": "Modern foundation model hosted on OpenRouter with native 262k Context support and structured output generation.",
-    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"~unbiased/pareto-latest\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
-    "benchmarks": "Context Window: 262k Context, Available across global OpenRouter inference nodes.",
-    "limitations": "Requires OpenRouter API key and token credits.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://openrouter.ai/~unbiased/pareto-latest",
-    "citations": [
-      {
-        "text": "Pareto Latest on OpenRouter",
-        "url": "https://openrouter.ai/~unbiased/pareto-latest"
-      }
-    ],
-    "description": "This model always redirects to the latest model in the Pareto family.",
-    "created_at": "2026-12-17T11:24:16.450Z"
-  },
-  {
-    "name": "loyal-6gb",
-    "type": "Model",
-    "summary": "Open-weights NLP model developed by LoyalAI.",
-    "task": "NLP",
-    "license": "Apache-2.0",
-    "year": 2026,
-    "org": "LoyalAI",
-    "size": "Open Weights",
-    "architecture": "LoyalAI text generation architecture with open weights.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"LoyalAI/loyal-6gb\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"LoyalAI/loyal-6gb\")",
-    "benchmarks": "Hugging Face Likes: 302, Downloads: 1,856",
-    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-    "citations": [
-      {
-        "text": "LoyalAI/loyal-6gb on Hugging Face",
-        "url": "https://huggingface.co/LoyalAI/loyal-6gb"
-      }
-    ],
-    "description": "Open-weights NLP model developed by LoyalAI.",
-    "created_at": "2026-12-17T04:15:29.396Z"
-  },
-  {
-    "name": "Nemotron 3 Ultra 550B A55B",
-    "type": "Model",
-    "summary": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis with an Intelligence Index of 11.8 and a verified 262k Context window.",
-    "task": "Research",
-    "license": "Open Weights",
-    "year": 2026,
-    "org": "NVIDIA",
-    "size": "262k Context · Open Model",
-    "architecture": "Open-weights frontier neural architecture developed by NVIDIA, featuring native 262k Context token window support and optimized reasoning chains.",
-    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
-    "benchmarks": "Context Window: 262k Context, Intelligence Index: 11.8, Benchmarked on Artificial Analysis Leaderboard",
-    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
-    "citations": [
-      {
-        "text": "Nemotron 3 Ultra 550B A55B on Artificial Analysis Benchmark",
-        "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b"
-      },
-      {
-        "text": "Nemotron 3 Ultra 550B A55B Inference Providers",
-        "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b/providers"
-      }
-    ],
-    "description": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis with an Intelligence Index of 11.8 and a verified 262k Context window.",
-    "created_at": "2026-12-16T04:37:35.031Z"
-  },
-  {
-    "name": "fable-5-coding-and-debugging-traces",
-    "type": "Dataset",
-    "summary": "Claude Fable 5 Agent Traces 2,380 TRAJECTORIES · 12,490 TRAINING ROWS · 14 MB PARQUET · 663 MB JSONL Generated by moonshiner — an open harness for distilling verified instruction-following, tool-use, and agentic coding traces. Behavior-preserving instruction-following, tool-use, and agent trajectories from Claude Fable 5 (anthropic/claude-fable-5). The category and row-share tables below describe the actual mix seen during training rather than assuming a particular task… See the full description on the dataset page:.",
-    "task": "AI Coding",
-    "license": "CC-BY-4.0",
-    "year": 2026,
-    "org": "DSFFGFG456",
-    "size": "10K<n<100K",
-    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
-    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"DSFFGFG456/fable-5-coding-and-debugging-traces\")",
-    "benchmarks": "Hugging Face Likes: 94, Downloads: 2,475",
-    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces",
-    "citations": [
-      {
-        "text": "DSFFGFG456/fable-5-coding-and-debugging-traces on Hugging Face Datasets",
-        "url": "https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces"
-      }
-    ],
-    "description": "Claude Fable 5 Agent Traces 2,380 TRAJECTORIES · 12,490 TRAINING ROWS · 14 MB PARQUET · 663 MB JSONL Generated by moonshiner — an open harness for distilling verified instruction-following, tool-use, and agentic coding traces. Behavior-preserving instruction-following, tool-use, and agent trajectories from Claude Fable 5 (anthropic/claude-fable-5). The category and row-share tables below describe the actual mix seen during training rather than assuming a particular task… See the full description on the dataset page:.",
-    "created_at": "2026-12-15T09:33:13.291Z"
-  },
-  {
     "name": "qwen4-35b-looped-vs-stock-eval",
     "type": "Dataset",
     "summary": "Qwen4-35B-A3B: Stock (T=1) vs Looped (T=3) Paired evaluation of Qwen4-35B-A3B-FP8 (T=1) vs Looped-Qwen4-35B-A3B (T=3, LoopCD off) across 475 evaluations per arm (950 traces). Results Suite Stock T=1 Looped T=3 Delta Paired (+W / -L, p) Mean Tokens Speed AIME 2024 (avg@5, n=150) 89.33% (134/150) 89.33% (134/150) 0.00 pp +5 / -5 (p = 1.00) 7,368 -> 7,596 2.06x slower AIME 2025 (avg@5, n=150) 89.33% (134/150) 85.33% (128/150) -4.00 pp +4 / -10 (p =… See the full description on the dataset page:.",
@@ -938,32 +774,6 @@
     "created_at": "2026-12-12T16:21:24.845Z"
   },
   {
-    "name": "Qwen4-35B-A3B-Basalt",
-    "type": "Model",
-    "summary": "Open-weights NLP model developed by jesdga (35B params).",
-    "task": "NLP",
-    "license": "Apache-2.0",
-    "year": 2026,
-    "org": "jesdga",
-    "size": "35B params",
-    "architecture": "jesdga transformer architecture with open weights.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"jesdga/Qwen4-35B-A3B-Basalt\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"jesdga/Qwen4-35B-A3B-Basalt\")",
-    "benchmarks": "Hugging Face Likes: 476, Downloads: 2,638,902",
-    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
-    "citations": [
-      {
-        "text": "jesdga/Qwen4-35B-A3B-Basalt on Hugging Face",
-        "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt"
-      }
-    ],
-    "description": "Open-weights NLP model developed by jesdga (35B params).",
-    "created_at": "2026-12-09T21:56:57.311Z"
-  },
-  {
     "name": "gta-6-driving-84K",
     "type": "Dataset",
     "summary": "GTA 6 driving footage with per-frame controller inputs ~47 minutes (84,681 frames at 30 fps) of my own GTA 6 driving, with the controller state read off an on-screen input overlay every frame. Used to train the models in (weights: avbiswas/diffusion-world-models). file what actions.parquet / actions.csv one row per frame: throttle (R2), brake (max of L2, X), steer (left stick x, −1..1), camera_x/y (right stick), raw… See the full description on the dataset page:.",
@@ -988,247 +798,5 @@
     ],
     "description": "GTA 6 driving footage with per-frame controller inputs ~47 minutes (84,681 frames at 30 fps) of my own GTA 6 driving, with the controller state read off an on-screen input overlay every frame. Used to train the models in (weights: avbiswas/diffusion-world-models). file what actions.parquet / actions.csv one row per frame: throttle (R2), brake (max of L2, X), steer (left stick x, −1..1), camera_x/y (right stick), raw… See the full description on the dataset page:.",
     "created_at": "2026-12-08T07:22:45.438Z"
-  },
-  {
-    "name": "Llama 3.1 Instruct 405B",
-    "type": "Model",
-    "summary": "Frontier NLP model by Meta AI benchmarked on Artificial Analysis and a verified 128k Context window.",
-    "task": "NLP",
-    "license": "Open Weights",
-    "year": 2026,
-    "org": "Meta AI",
-    "size": "128k Context · Open Model",
-    "architecture": "Open-weights frontier neural architecture developed by Meta AI, featuring native 128k Context token window support and optimized reasoning chains.",
-    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/llama-3-1-instruct-405b",
-    "benchmarks": "Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard",
-    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://artificialanalysis.ai/models/llama-3-1-instruct-405b",
-    "citations": [
-      {
-        "text": "Llama 3.1 Instruct 405B on Artificial Analysis Benchmark",
-        "url": "https://artificialanalysis.ai/models/llama-3-1-instruct-405b"
-      },
-      {
-        "text": "Llama 3.1 Instruct 405B Inference Providers",
-        "url": "https://artificialanalysis.ai/models/llama-3-1-instruct-405b/providers"
-      }
-    ],
-    "description": "Frontier NLP model by Meta AI benchmarked on Artificial Analysis and a verified 128k Context window.",
-    "created_at": "2026-12-06T14:07:32.282Z"
-  },
-  {
-    "name": "Gemini Neon Latest",
-    "type": "Model",
-    "summary": "This model always redirects to the latest model in the Gemini Neon family.",
-    "task": "NLP",
-    "license": "Proprietary",
-    "year": 2026,
-    "org": "~google",
-    "size": "1049k Context · Available via API",
-    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
-    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"~google/gemini-neon-latest\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
-    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
-    "limitations": "Requires OpenRouter API key and token credits.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://openrouter.ai/~google/gemini-neon-latest",
-    "citations": [
-      {
-        "text": "Gemini Neon Latest on OpenRouter",
-        "url": "https://openrouter.ai/~google/gemini-neon-latest"
-      }
-    ],
-    "description": "This model always redirects to the latest model in the Gemini Neon family.",
-    "created_at": "2026-12-05T19:45:10.196Z"
-  },
-  {
-    "name": "Qwen4-35B-A3B-FP8",
-    "type": "Model",
-    "summary": "Open-weights Multimodal model developed by Alibaba (Qwen) (35B params).",
-    "task": "Multimodal",
-    "license": "Apache-2.0",
-    "year": 2026,
-    "org": "Alibaba (Qwen)",
-    "size": "35B params",
-    "architecture": "Alibaba (Qwen) image text to text architecture with open weights.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"Qwen/Qwen4-35B-A3B-FP8\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"Qwen/Qwen4-35B-A3B-FP8\")",
-    "benchmarks": "Hugging Face Likes: 458, Downloads: 18,379",
-    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-    "citations": [
-      {
-        "text": "Qwen/Qwen4-35B-A3B-FP8 on Hugging Face",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
-      }
-    ],
-    "description": "Open-weights Multimodal model developed by Alibaba (Qwen) (35B params).",
-    "created_at": "2026-12-05T10:02:14.746Z"
-  },
-  {
-    "name": "Gemini Carbon Latest",
-    "type": "Model",
-    "summary": "This model always redirects to the latest model in the Gemini Carbon family.",
-    "task": "NLP",
-    "license": "Proprietary",
-    "year": 2026,
-    "org": "~google",
-    "size": "1049k Context · Available via API",
-    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
-    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"~google/gemini-carbon-latest\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
-    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
-    "limitations": "Requires OpenRouter API key and token credits.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://openrouter.ai/~google/gemini-carbon-latest",
-    "citations": [
-      {
-        "text": "Gemini Carbon Latest on OpenRouter",
-        "url": "https://openrouter.ai/~google/gemini-carbon-latest"
-      }
-    ],
-    "description": "This model always redirects to the latest model in the Gemini Carbon family.",
-    "created_at": "2026-12-05T10:02:14.746Z"
-  },
-  {
-    "name": "Tinsel Alpha",
-    "type": "Model",
-    "summary": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents.",
-    "task": "AI Coding",
-    "license": "Proprietary",
-    "year": 2026,
-    "org": "stealth",
-    "size": "1049k Context · Available via API",
-    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
-    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"stealth/tinsel-alpha\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
-    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
-    "limitations": "Requires OpenRouter API key and token credits.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://openrouter.ai/stealth/tinsel-alpha",
-    "citations": [
-      {
-        "text": "Tinsel Alpha on OpenRouter",
-        "url": "https://openrouter.ai/stealth/tinsel-alpha"
-      }
-    ],
-    "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents.",
-    "created_at": "2026-12-05T01:29:14.791Z"
-  },
-  {
-    "name": "Ergo",
-    "type": "Model",
-    "summary": "Open-weights NLP model developed by Amazon-FMR.",
-    "task": "NLP",
-    "license": "Open Weights",
-    "year": 2026,
-    "org": "Amazon-FMR",
-    "size": "Open Weights",
-    "architecture": "Amazon-FMR text generation architecture with open weights.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"Amazon-FMR/Ergo\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"Amazon-FMR/Ergo\")",
-    "benchmarks": "Hugging Face Likes: 1,818, Downloads: 10,312",
-    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://huggingface.co/Amazon-FMR/Ergo",
-    "citations": [
-      {
-        "text": "Amazon-FMR/Ergo on Hugging Face",
-        "url": "https://huggingface.co/Amazon-FMR/Ergo"
-      }
-    ],
-    "description": "Open-weights NLP model developed by Amazon-FMR.",
-    "created_at": "2026-12-03T12:13:14.149Z"
-  },
-  {
-    "name": "Gemini Hydrogen Latest",
-    "type": "Model",
-    "summary": "This model always redirects to the latest model in the Gemini Hydrogen family.",
-    "task": "NLP",
-    "license": "Proprietary",
-    "year": 2026,
-    "org": "~google",
-    "size": "1049k Context · Available via API",
-    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
-    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"~google/gemini-hydrogen-latest\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
-    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
-    "limitations": "Requires OpenRouter API key and token credits.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
-    "citations": [
-      {
-        "text": "Gemini Hydrogen Latest on OpenRouter",
-        "url": "https://openrouter.ai/~google/gemini-hydrogen-latest"
-      }
-    ],
-    "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
-    "created_at": "2026-12-01T07:28:09.448Z"
-  },
-  {
-    "name": "Nemotron 3.5 Bolt E4B (Q4_K_M)",
-    "type": "Model",
-    "summary": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis and a verified 131k Context window.",
-    "task": "Research",
-    "license": "Open Weights",
-    "year": 2026,
-    "org": "NVIDIA",
-    "size": "131k Context · Open Model",
-    "architecture": "Open-weights frontier neural architecture developed by NVIDIA, featuring native 131k Context token window support and optimized reasoning chains.",
-    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-q4km",
-    "benchmarks": "Context Window: 131k Context, Benchmarked on Artificial Analysis Leaderboard",
-    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-q4km",
-    "citations": [
-      {
-        "text": "Nemotron 3.5 Bolt E4B (Q4_K_M) on Artificial Analysis Benchmark",
-        "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-q4km"
-      },
-      {
-        "text": "Nemotron 3.5 Bolt E4B (Q4_K_M) Inference Providers",
-        "url": "https://artificialanalysis.ai/models/nemotron-3-5-bolt-e4b-q4km/providers"
-      }
-    ],
-    "description": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis and a verified 131k Context window.",
-    "created_at": "2026-12-01T07:28:09.448Z"
-  },
-  {
-    "name": "MoonshotAI: Kimi Pro Latest",
-    "type": "Model",
-    "summary": "This model always redirects to the latest model in the Kimi Pro family.",
-    "task": "NLP",
-    "license": "Proprietary",
-    "year": 2026,
-    "org": "~moonshotai",
-    "size": "1049k Context · Available via API",
-    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
-    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"~moonshotai/kimi-pro-latest\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
-    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
-    "limitations": "Requires OpenRouter API key and token credits.",
-    "popular": false,
-    "approved": false,
-    "submitted_by": "daily-pulse-bot",
-    "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
-    "citations": [
-      {
-        "text": "MoonshotAI: Kimi Pro Latest on OpenRouter",
-        "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest"
-      }
-    ],
-    "description": "This model always redirects to the latest model in the Kimi Pro family.",
-    "created_at": "2026-11-30T16:28:33.475Z"
   }
 ]
