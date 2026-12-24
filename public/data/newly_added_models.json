@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-24",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
+        "name": "Solar Open2 250B",
+        "type": "Model",
+        "summary": "Frontier Research model by Upstage benchmarked on Artificial Analysis and a verified 1049k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Upstage",
+        "size": "1049k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Upstage, featuring native 1049k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/solar-open2-250b",
+        "benchmarks": "Context Window: 1049k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/solar-open2-250b",
+        "citations": [
+          {
+            "text": "Solar Open2 250B on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/solar-open2-250b"
+          },
+          {
+            "text": "Solar Open2 250B Inference Providers",
+            "url": "https://artificialanalysis.ai/models/solar-open2-250b/providers"
+          }
+        ],
+        "description": "Frontier Research model by Upstage benchmarked on Artificial Analysis and a verified 1049k Context window."
+      },
+      {
+        "name": "SpaceXSI: Grok 4.7",
+        "type": "Model",
+        "summary": "Grok 4.7 is SpaceXSI's flagship model for coding, agentic tasks, and knowledge work, succeeding Grok 4.6.",
+        "task": "AI Coding",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "x-ai",
+        "size": "500k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 500k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"x-ai/grok-4.7\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 500k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/x-ai/grok-4.7",
+        "citations": [
+          {
+            "text": "SpaceXSI: Grok 4.7 on OpenRouter",
+            "url": "https://openrouter.ai/x-ai/grok-4.7"
+          }
+        ],
+        "description": "Grok 4.7 is SpaceXSI's flagship model for coding, agentic tasks, and knowledge work, succeeding Grok 4.6."
+      },
+      {
+        "name": "embeddinggemma-biomed",
+        "type": "Model",
+        "summary": "Open-weights NLP model developed by Google DeepMind.",
+        "task": "NLP",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Google DeepMind",
+        "size": "Open Weights",
+        "architecture": "Google DeepMind feature extraction architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"google/embeddinggemma-biomed\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"google/embeddinggemma-biomed\")",
+        "benchmarks": "Hugging Face Likes: 364, Downloads: 2,017",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/google/embeddinggemma-biomed",
+        "citations": [
+          {
+            "text": "google/embeddinggemma-biomed on Hugging Face",
+            "url": "https://huggingface.co/google/embeddinggemma-biomed"
+          }
+        ],
+        "description": "Open-weights NLP model developed by Google DeepMind."
+      },
+      {
+        "name": "LLScenes",
+        "type": "Dataset",
+        "summary": "2,000 editable Blender scenes modeled by coding agents from real-world scans. Yuheng Liu1,4, Yuelin Xin1,4, Baihan Yang2,4 Chen Wang3,4 Xin Lin2,4 Tiexin Li4 Xinke Li4 1UC Irvine 2UC San Diego 3University of Pennsylvania 4LLLab Denotes equal contribution. Build With Us We’d love your help growing LLScenes. We plan… See the full description on the dataset page:.",
+        "task": "NLP",
+        "license": "Open Data",
+        "year": 2026,
+        "org": "lllab",
+        "size": "Curated Dataset",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"lllab/LLScenes\")",
+        "benchmarks": "Hugging Face Likes: 79, Downloads: 6,030",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/lllab/LLScenes",
+        "citations": [
+          {
+            "text": "lllab/LLScenes on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/lllab/LLScenes"
+          }
+        ],
+        "description": "2,000 editable Blender scenes modeled by coding agents from real-world scans. Yuheng Liu1,4, Yuelin Xin1,4, Baihan Yang2,4 Chen Wang3,4 Xin Lin2,4 Tiexin Li4 Xinke Li4 1UC Irvine 2UC San Diego 3University of Pennsylvania 4LLLab Denotes equal contribution. Build With Us We’d love your help growing LLScenes. We plan… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "status": "queued_in_review_list",
     "assets": [
@@ -9572,37 +9682,6 @@
         "popular": false,
         "approved": true,
         "description": "Open-weights Multimodal model developed by Meituan (LongCat).",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-14",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "Haru-4B",
-        "org": "Higurashi AI",
-        "type": "Model",
-        "task": "Audio",
-        "license": "Apache-2.0",
-        "year": 2026,
-        "size": "4B params",
-        "summary": "Open-weights Audio model developed by Higurashi AI.",
-        "architecture": "higurashi-ai audio to audio architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"higurashi-ai/Haru-4B\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"higurashi-ai/Haru-4B\")",
-        "benchmarks": "Trending Score: 203, Likes: 217, Downloads: 1,262",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/higurashi-ai/Haru-4B",
-        "citations": [
-          {
-            "url": "https://huggingface.co/higurashi-ai/Haru-4B",
-            "text": "higurashi-ai/Haru-4B on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights Audio model developed by Higurashi AI.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

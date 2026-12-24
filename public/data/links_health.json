@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-23T21:51:22.893Z",
+  "timestamp": "2026-12-24T02:09:57.869Z",
   "checked": 25,
   "healthy": 24,
   "broken": 1,
   "issues": [
     {
-      "name": "GPT-3",
-      "url": "https://openai.com/research/language-models-are-few-shot-learners",
+      "name": "ERNIE Bot",
+      "url": "https://yiyan.baidu.com",
       "status": 404
     }
   ]

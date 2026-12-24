@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-23)
+### ⚡ AiVerse AI Radar (2026-12-24)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Nemotron 3.5 Bolt 74B-A9B** (`Model`), **MiMo-V2.6-Pro-UltraSpeed** (`Model`), **sabi-noema-1.5** (`Model`), **annas_archive_index_2026-02-08_raw** (`Dataset`) |
-| 🌟 **Tool of the Day** | **DeepSpeed** (Microsoft) — [Explore](https://github.com/microsoft/DeepSpeed) |
+| 📥 **Queued for Review** | **Solar Open2 250B** (`Model`), **SpaceXSI: Grok 4.7** (`Model`), **embeddinggemma-biomed** (`Model`), **LLScenes** (`Dataset`) |
+| 🌟 **Tool of the Day** | **Descript** (Descript) — [Explore](https://www.descript.com) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Atlas: Persistent Spatial Memory for Map-Grounded ...](https://huggingface.co/papers/2612.35528) |
+| 📜 **Top Daily Paper** | [med-e1: Towards Building Action Infrastructure for...](https://huggingface.co/papers/2612.35112) |
 | 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Wed, 23 Dec 2026 21:52:18 GMT` |
+| 🕒 **Last Synchronized** | `Thu, 24 Dec 2026 02:10:39 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

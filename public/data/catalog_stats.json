@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T21:51:22.690Z",
+  "timestamp": "2026-12-24T02:09:57.567Z",
   "totalEntries": 569,
   "popularEntries": 300,
   "totalUsers": 10,
@@ -85,31 +85,27 @@
     "Sustainable Use License": 1
   },
   "toolOfTheDay": {
-    "name": "DeepSpeed",
-    "org": "Microsoft",
-    "type": "Framework",
-    "task": "MLOps",
-    "license": "Apache-2.0",
-    "year": 2020,
+    "name": "Descript",
+    "org": "Descript",
+    "type": "AI",
+    "task": "Audio",
+    "license": "Proprietary",
+    "year": 2017,
     "size": "N/A",
-    "summary": "Microsoft's deep learning optimization library that makes distributed training, parameter offloading (ZeRO-1/2/3/Infinity), and high-throughput inference scalable and efficient on commodity and enterprise hardware.",
-    "architecture": "Distributed memory optimization engine featuring Zero Redundancy Optimizer (ZeRO), ZeRO-Offload, 3D parallelism (data, tensor, pipeline), and DeepSpeed-MoE.",
-    "usage": "deepspeed --num_gpus=8 train.py --deepspeed deepspeed_config.json",
-    "benchmarks": "Powers trillion-parameter distributed training runs (BLOOM, Megatron-Turing NLG); reduces memory footprint up to 10x via ZeRO-3.",
-    "limitations": "Configuration complexity with multi-node networking and custom CUDA kernel compilation requirements across varying driver environments.",
-    "url": "https://github.com/microsoft/DeepSpeed",
+    "summary": "An AI-powered audio and video editing tool that lets users edit media by editing the transcript, with features like voice cloning, filler word removal, and overdub.",
+    "architecture": "Desktop / Web Application (Proprietary ASR + TTS + video editing pipeline)",
+    "usage": "Download Descript from descript.com; import audio or video and edit by modifying the transcript.",
+    "benchmarks": "N/A",
+    "limitations": "Overdub voice cloning requires recording samples; some AI features are in paid tiers only.",
+    "url": "https://www.descript.com",
     "citations": [
       {
-        "url": "https://github.com/microsoft/DeepSpeed",
-        "text": "Microsoft DeepSpeed GitHub Repository"
-      },
-      {
-        "url": "https://www.deepspeed.ai/",
-        "text": "DeepSpeed Official Documentation"
+        "url": "https://www.descript.com",
+        "text": "Descript"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "Microsoft's deep learning optimization library that makes distributed training, parameter offloading (ZeRO-1/2/3/Infinity), and high-throughput inference scalable and efficient on commodity and enterprise hardware."
+    "description": "An AI-powered audio and video editing tool that lets users edit media by editing the transcript, with features like voice cloning, filler word removal, and overdub."
   }
 }
