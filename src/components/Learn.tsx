@@ -1,6 +1,9 @@
 import { useState, useRef } from "react";
 import {
   ArrowRight,
+  ArrowLeft,
+  MousePointerClick,
+  ChevronRight,
   Check,
   GraduationCap,
   RotateCcw,
@@ -16,6 +19,8 @@ import {
 } from "lucide-react";
 import { course, sources } from "./learnCourse";
 import "./learn.css";
+import Tutor from "../academy/Tutor";
+import { sequence as lessonOrder, lessonLink, lessonTitle, phases, phaseOf } from "../academy/curriculum";
 
 const training = [1, 2, 3];
 function Trainer() {
@@ -148,17 +153,13 @@ function Demo({ index }: { index: number }) {
       return (
         <>
           {options(["Text", "Image", "Speech"])}
-          <Flow parts={examples[n]} />
-          <p>
-            Switch the task to see how the input, model and prediction change.
-          </p>
+          <Flow labels={["Input", "Model", "Output"]} parts={examples[n]} />
         </>
       );
     }
     case 1:
       return (
         <>
-          <p>Choose a token from this example vocabulary.</p>
           <div className="learn-options">
             {tokens.map((t, i) => (
               <button key={t} aria-pressed={n === i} onClick={() => set(i)}>
@@ -167,9 +168,10 @@ function Demo({ index }: { index: number }) {
             ))}
           </div>
           <Flow
+            labels={["Token", "Token ID", "Embedding"]}
             parts={[
-              tokens[n],
-              "ID " + (n + 1),
+              tokens[n].replace(" ", "·"),
+              String(n + 1),
               [
                 "[0.1, 0.2]",
                 "[0.7, 0.8]",
@@ -200,6 +202,7 @@ function Demo({ index }: { index: number }) {
             />
           </label>
           <Flow
+            labels={["Inputs × weights", "Sum", "Output"]}
             parts={[
               `${n} × 1 + 1 × (−2)`,
               `Total = ${n - 2}`,
@@ -207,7 +210,8 @@ function Demo({ index }: { index: number }) {
             ]}
           />
           <p>
-            Bias is zero. Move the slider until the output becomes positive.
+            The bias is zero. ReLU keeps the output at zero until the sum is
+            positive.
           </p>
         </>
       );
@@ -358,7 +362,13 @@ function Demo({ index }: { index: number }) {
       );
   }
 }
-function Flow({ parts }: { parts: readonly string[] }) {
+function Flow({
+  parts,
+  labels,
+}: {
+  parts: readonly string[];
+  labels: string[];
+}) {
   const icons = [MessagesSquare, Network, ScanText];
   return (
     <div className="learn-flow">
@@ -366,7 +376,8 @@ function Flow({ parts }: { parts: readonly string[] }) {
         const Icon = icons[i];
         return (
           <div key={i}>
-            <Icon size={26} />
+            <Icon size={24} />
+            <small>{labels[i]}</small>
             {part}
             {i < 2 && <ArrowRight className="learn-arrow" size={18} />}
           </div>
@@ -375,6 +386,12 @@ function Flow({ parts }: { parts: readonly string[] }) {
     </div>
   );
 }
+const groups: Record<number, string> = {
+  0: "Foundations",
+  3: "Language models",
+  5: "Training",
+  8: "Real-world use",
+};
 const key = "aiverse.learn.v1";
 const icons = [
   BookOpen,
@@ -399,9 +416,11 @@ function readProgress(): number[] {
   }
 }
 export default function Learn() {
+  const query = new URLSearchParams(location.search).get("lesson");
+  const mapped = query !== null && Boolean(course[Number(query)]);
   const [done, save] = useState(readProgress);
   const [index, select] = useState(() =>
-    Math.max(
+    mapped ? Number(query) : Math.max(
       0,
       course.findIndex((_, i) => !done.includes(i)),
     ),
@@ -409,9 +428,39 @@ export default function Learn() {
   const [answer, choose] = useState<number | null>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const lesson = course[index];
+  const position = lessonOrder.indexOf(index + 8);
+  const finished = mapped ? lessonOrder.filter(id => {
+    if (id >= 8) return done.includes(id - 8);
+    try { return JSON.parse(localStorage.getItem("done") || "[]").includes(id); }
+    catch { return false; }
+  }) : done;
+  const total = mapped ? lessonOrder.length : course.length;
+  function curriculumLink(offset: number) {
+    const id = lessonOrder[position + offset];
+    if (id === undefined) return "/academy/#topics";
+    const link = lessonLink(id);
+    return link.startsWith("#") ? "/academy/" + link : link;
+  }
   const [source, url] = sources[lesson.source];
+  const last = index === course.length - 1;
+  const unfinished = course.findIndex((_, i) => !done.includes(i));
+  const nextIndex = last ? Math.max(0, unfinished) : index + 1;
+  const nextLabel = !last
+    ? "Next lesson"
+    : unfinished === -1
+      ? "Review course"
+      : unfinished === index
+        ? "Retry quiz"
+        : "Review unfinished lessons";
+
   function go(i: number) {
+    if (i === index) {
+      choose(null);
+      document.querySelector<HTMLButtonElement>(".learn-check button")?.focus();
+      return;
+    }
     select(i);
+    if (mapped) history.replaceState(history.state, "", "/learn?lesson=" + i);
     choose(null);
     requestAnimationFrame(() => {
       heading.current?.focus({ preventScroll: true });
@@ -433,41 +482,58 @@ export default function Learn() {
     <div className="learn">
       <header>
         <div>
-          <span className="learn-label">
-            <GraduationCap size={18} /> AiVerse Academy
-          </span>
+          <a className="learn-label" href={mapped ? "/academy/#phase/" + phaseOf(index + 8) : "/academy/"}>
+            <GraduationCap size={18} /> {mapped ? "Back to curriculum" : "AiVerse Academy"}
+          </a>
           <h1>Learn AI</h1>
         </div>
         <div className="learn-progress">
-          {done.length === course.length
+          {finished.length === total
             ? "Course complete"
-            : done.length + " of " + course.length + " lessons passed"}
-          <progress value={done.length} max={course.length} />
+            : finished.length + " of " + total + " lessons passed"}
+          <progress
+            aria-label="Lessons passed"
+            value={finished.length}
+            max={total}
+          />
         </div>
       </header>
       <div className="learn-layout">
         <nav aria-label="AI lessons">
-          {course.map((item, i) => {
+          {mapped ? phases.map(phase => <div key={phase.title}>
+            <h3>{phase.title}</h3>
+            {phase.ids.map(id => <button key={id} aria-current={id === index+8 ? "step" : undefined}
+              onClick={()=>{if(id!==index+8) location.href=curriculumLink(lessonOrder.indexOf(id)-position)}}>
+              {finished.includes(id) ? <Check size={17} className="passed"/> : <BookOpen size={17}/>}
+              {id<8 ? lessonTitle(id) : course[id-8].name}
+            </button>)}
+          </div>) : course.map((item, i) => {
             const Icon = done.includes(i) ? Check : icons[i];
             return (
-              <button
-                key={item.name}
-                aria-current={i === index ? "step" : undefined}
-                onClick={() => go(i)}
-              >
-                <Icon size={17} />
-                {item.name}
-              </button>
+              <div key={item.name}>
+                {groups[i] && <h3>{groups[i]}</h3>}
+                <button
+                  aria-current={i === index ? "step" : undefined}
+                  onClick={() => i !== index && go(i)}
+                >
+                  <Icon
+                    className={done.includes(i) ? "passed" : ""}
+                    size={17}
+                  />
+                  {item.name}
+                  {index === i && <ChevronRight size={15} />}
+                </button>
+              </div>
             );
           })}
         </nav>
         <article>
           <select
             aria-label="Choose a lesson"
-            value={index}
-            onChange={(e) => go(+e.target.value)}
+            value={mapped ? position : index}
+            onChange={(e) => {if(mapped) location.href=curriculumLink(+e.target.value-position); else go(+e.target.value)}}
           >
-            {course.map((l, i) => (
+            {mapped ? lessonOrder.map((id,i)=><option key={id} value={i}>{i+1}. {lessonTitle(id)}{finished.includes(id) ? " ✓" : ""}</option>) : course.map((l, i) => (
               <option key={l.name} value={i}>
                 {i + 1}. {l.name}
                 {done.includes(i) ? " ✓" : ""}
@@ -475,25 +541,45 @@ export default function Learn() {
             ))}
           </select>
           <div className="learn-label">
-            Lesson {index + 1} / {course.length}
+            Lesson {mapped ? position + 1 : index + 1} of {mapped ? lessonOrder.length : course.length} <span>·</span> {lesson.name}
           </div>
           <h2 tabIndex={-1} ref={heading}>
             {lesson.title}
           </h2>
           <p>{lesson.intro}</p>
           <section className="learn-demo" aria-label="Interactive example">
+            <div className="learn-task">
+              <MousePointerClick size={19} />
+              {lesson.task}
+            </div>
             <Demo index={index} key={index} />
           </section>
-          <p>{lesson.detail}</p>
+          <section className="learn-notes">
+            <h3>Key takeaways</h3>
+            {lesson.points.map(([term, explanation]) => (
+              <p key={term}>
+                <strong>{term}</strong> {explanation}
+              </p>
+            ))}
+          </section>
+          <Tutor key={index} context={[lesson.title, lesson.intro, lesson.points.flat().join(" ")].join("\n")} />
           <section className="learn-check">
             <div className="learn-label">Check your understanding</div>
             <h3>{lesson.question}</h3>
             {lesson.answers.map((a, i) => (
               <button
                 key={a}
+                data-result={
+                  answer === i
+                    ? i === lesson.correct
+                      ? "right"
+                      : "wrong"
+                    : undefined
+                }
                 aria-pressed={answer === i}
                 onClick={() => check(i)}
               >
+                <span>{String.fromCharCode(65 + i)}</span>
                 {a}
               </button>
             ))}
@@ -508,29 +594,24 @@ export default function Learn() {
               )}
             </div>
           </section>
+          <a href={url} target="_blank" rel="noreferrer">
+            {source} <ExternalLink size={13} />
+          </a>
           <footer>
-            <a href={url} target="_blank" rel="noreferrer">
-              {source} <ExternalLink size={13} />
-            </a>
-            <button
-              onClick={() =>
-                go(
-                  index === course.length - 1
-                    ? Math.max(
-                        0,
-                        course.findIndex((_, i) => !done.includes(i)),
-                      )
-                    : index + 1,
-                )
-              }
-            >
-              {index === course.length - 1
-                ? done.length === course.length
-                  ? "Review course"
-                  : "Review unfinished lessons"
-                : "Next lesson"}
+            {mapped ? <>
+              <a href={curriculumLink(-1)}><ArrowLeft size={16}/> Previous</a>
+              <a className="learn-next" href={curriculumLink(1)}>{position === lessonOrder.length - 1 ? "Curriculum" : "Next lesson"} <ArrowRight size={16}/></a>
+            </> : <>
+            {index > 0 && (
+              <button onClick={() => go(index - 1)}>
+                <ArrowLeft size={16} /> Previous
+              </button>
+            )}
+            <button className="learn-next" onClick={() => go(nextIndex)}>
+              {nextLabel}
               <ArrowRight size={16} />
             </button>
+            </>}
           </footer>
         </article>
       </div>

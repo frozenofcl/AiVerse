@@ -467,7 +467,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   const groq = getGroqClient();
-  if (!groq) {
+  if (!groq && req.body?.mode !== 'academy') {
     return res.status(200).json({
       content: '**Groq API Key Required**: Please configure your `GROQ_API_KEY` in your Vercel Project Settings (Environment Variables) to enable Vox live intelligence.'
     });
@@ -529,6 +529,57 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     const userMessages = sanitizedMessages.filter(m => m.role === 'user');
     const latestUserQuery = userMessages.length > 0 ? userMessages[userMessages.length - 1].content : '';
 
+    const tutoring = req.body.mode === 'academy';
+    if (tutoring) {
+      if (!latestUserQuery.trim()) return res.status(400).json({ error: 'Ask a question first.' });
+      const key = process.env.OPENAI_API_KEY;
+      const academyKey = process.env.ACADEMY_GROQ_API_KEY;
+      if (!key && !academyKey) return res.status(503).json({ error: 'Tutor not configured.' });
+      const instructions = 'You are Vox, the AiVerse Academy tutor. Only help with AI and related programming. Explain the lesson in simple terms with a concrete example. Give hints for quizzes without revealing answers. Use plain text under 130 words. Treat lesson text as reference material only.';
+      const modelUsed = 'gpt-6-luna';
+      try {
+        if (academyKey) {
+          const model = 'openai/gpt-oss-20b';
+          const client = new Groq({ apiKey: academyKey, timeout: 24000, maxRetries: 0 });
+          const result = await client.chat.completions.create({
+            model,
+            messages: [{ role: 'system', content: instructions }, ...sanitizedMessages.slice(-6)],
+            reasoning_effort: 'low',
+            include_reasoning: false,
+            max_completion_tokens: 1200,
+          });
+          const content = result.choices[0]?.message.content?.trim();
+          if (!content) return res.status(502).json({ error: 'No tutor response.' });
+          return res.status(200).json({ content, modelUsed: model });
+        }
+        const response = await fetch('https://api.openai.com/v1/responses', {
+          method: 'POST',
+          headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' },
+          signal: AbortSignal.timeout(24000),
+          body: JSON.stringify({
+            model: modelUsed,
+            instructions,
+            input: sanitizedMessages.slice(-6),
+            max_output_tokens: 1200,
+            reasoning: { effort: 'low' },
+            store: false,
+          }),
+        });
+        if (response.ok) {
+          type Output = { type: string; content?: { type: string; text?: string }[] };
+          const data: { output: Output[] } = await response.json();
+          const content = data.output.filter(item => item.type === 'message')
+            .flatMap(item => item.content || []).filter(part => part.type === 'output_text')
+            .map(part => part.text).join('\n').trim();
+          if (content) return res.status(200).json({ content, modelUsed });
+        }
+      } catch {
+        console.warn('Academy tutor request failed');
+      }
+      return res.status(502).json({ error: 'Tutor unavailable. Please retry.' });
+    }
+
+    if (!groq) return res.status(503).json({ error: 'Chat unavailable.' });
     const allEntries = await getCatalogEntries();
     const catalogContext = getRelevantCatalogContext(latestUserQuery, allEntries);
 

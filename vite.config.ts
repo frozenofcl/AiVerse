@@ -4,6 +4,8 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
+  if (env.OPENAI_API_KEY) process.env.OPENAI_API_KEY = env.OPENAI_API_KEY;
+  if (env.ACADEMY_GROQ_API_KEY) process.env.ACADEMY_GROQ_API_KEY = env.ACADEMY_GROQ_API_KEY;
 
   // Populate process.env for local serverless SSR environment compatibility
   process.env.GROQ_API_KEY = env.GROQ_API_KEY || process.env.GROQ_API_KEY;
@@ -73,6 +75,7 @@ export default defineConfig(({ mode }) => {
     build: {
       chunkSizeWarningLimit: 1200,
       rollupOptions: {
+        input: { main: 'index.html', academy: 'academy/index.html' },
         output: {
           manualChunks(id) {
             if (id.includes('node_modules')) {

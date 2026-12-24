@@ -8,7 +8,7 @@
   max-width: 1160px;
   width: 100%;
   margin: 0 auto;
-  padding: 38px 28px 110px;
+  padding: 26px 28px 110px;
   color: var(--ink);
 }
 .dark .learn {
@@ -77,10 +77,12 @@
 }
 .learn-layout {
   display: grid;
-  grid-template-columns: 245px minmax(0, 1fr);
+  grid-template-columns: 270px minmax(0, 1fr);
   gap: clamp(24px, 5vw, 74px);
 }
 .learn nav {
+  padding-right: 18px;
+  border-right: 1px solid var(--line);
   position: sticky;
   top: 90px;
   align-self: start;
@@ -101,7 +103,8 @@
   width: 100%;
   background: none;
   border-color: transparent;
-  margin-bottom: 3px;
+  padding: 10px 8px;
+  margin-bottom: 2px;
   color: var(--sub);
   font-size: 13px;
 }
@@ -195,7 +198,7 @@
   padding: 10px;
 }
 .learn-flow > div:nth-child(2),
-.learn footer button {
+.learn footer .learn-next {
   background: linear-gradient(125deg, #5045d8, #694ce9);
   color: white;
   border-color: transparent;
@@ -216,10 +219,7 @@
 .learn-stats {
   flex-wrap: wrap;
 }
-.learn footer a {
-  font-size: 13px;
-  color: var(--accent);
-}
+
 .learn a:hover {
   text-decoration: underline;
 }
@@ -278,6 +278,115 @@
   border-radius: 6px;
   padding: 0 4px;
 }
+.learn nav h3 {
+  margin: 18px 10px 7px;
+  color: var(--sub);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.learn nav > div:first-child h3 {
+  margin-top: 4px;
+}
+.learn nav button svg + svg {
+  margin-left: auto;
+}
+.learn nav button[aria-current] {
+  font-weight: 650;
+}
+.learn button {
+  cursor: pointer;
+}
+.learn button svg,
+.learn-task svg {
+  flex-shrink: 0;
+}
+.learn :is(button, a, select):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.learn-progress {
+  width: min(210px, 44%);
+}
+.learn-task {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.learn-task svg {
+  color: var(--accent);
+}
+.learn-flow small {
+  opacity: 0.85;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.learn-flow > div {
+  gap: 6px;
+  min-height: 132px;
+}
+.learn-flow > div svg:first-child {
+  margin-bottom: 5px;
+}
+.learn-notes p {
+  margin: 12px 0;
+}
+.learn-notes strong {
+  color: var(--ink);
+  font-weight: 600;
+  display: block;
+}
+.learn-check {
+  background: var(--paper);
+}
+.learn-check button span {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: var(--tint);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 650;
+}
+.learn-check button[data-result] {
+  border-color: var(--result);
+  color: var(--ink);
+  background: color-mix(in srgb, var(--result) 9%, var(--paper));
+}
+.learn-check [data-result="right"] {
+  --result: #10b981;
+}
+.learn-check [data-result="wrong"] {
+  --result: #f97316;
+}
+.learn-check [data-result] span {
+  background: var(--result);
+  color: #111827;
+}
+.learn .passed {
+  color: #0d9488;
+}
+.learn article > a {
+  color: var(--accent);
+  font-size: 13px;
+  width: fit-content;
+}
+.learn footer {
+  margin-top: 24px;
+}
+.learn-next {
+  margin-left: auto;
+}
+.learn footer .learn-next:hover {
+  background: #4536bf;
+}
 @media (max-width: 850px) {
   .learn {
     padding: 22px 16px 110px;
@@ -317,5 +426,50 @@
   }
   .learn footer {
     gap: 20px;
+  }
+}
+
+@media (max-width: 550px) {
+  .learn-flow {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .learn-flow > div {
+    display: grid;
+    grid-template-columns: 32px 1fr;
+    text-align: left;
+    padding: 12px 18px;
+    font-size: 14px;
+    min-height: 0;
+    gap: 2px 12px;
+    border-radius: 14px;
+  }
+  .learn-flow > div svg:first-child {
+    grid-row: span 2;
+    margin: 0;
+  }
+  .learn-arrow {
+    right: calc(50% - 9px);
+    top: calc(100% + 3px);
+    transform: rotate(90deg);
+  }
+  .learn footer {
+    gap: 8px;
+  }
+  .learn footer button {
+    font-size: 13px;
+    padding: 11px;
+    gap: 6px;
+  }
+  .learn article > .learn-label {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .learn-task {
+    text-align: left;
+    font-size: 14px;
+  }
+  .learn-demo {
+    gap: 16px;
   }
 }
