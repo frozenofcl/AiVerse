@@ -4,6 +4,116 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "Ling 3.0 Tiny",
+        "type": "Model",
+        "summary": "Frontier Research model by InclusionAI benchmarked on Artificial Analysis and a verified 262k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "InclusionAI",
+        "size": "262k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by InclusionAI, featuring native 262k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/ling-3-0-tiny",
+        "benchmarks": "Context Window: 262k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/ling-3-0-tiny",
+        "citations": [
+          {
+            "text": "Ling 3.0 Tiny on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/ling-3-0-tiny"
+          },
+          {
+            "text": "Ling 3.0 Tiny Inference Providers",
+            "url": "https://artificialanalysis.ai/models/ling-3-0-tiny/providers"
+          }
+        ],
+        "description": "Frontier Research model by InclusionAI benchmarked on Artificial Analysis and a verified 262k Context window."
+      },
+      {
+        "name": "Hy4.1 flash",
+        "type": "Model",
+        "summary": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship Hy4.",
+        "task": "Multimodal",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "Tencent",
+        "size": "1049k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"tencent/hy4.1-flash\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/tencent/hy4.1-flash",
+        "citations": [
+          {
+            "text": "Hy4.1 flash on OpenRouter",
+            "url": "https://openrouter.ai/tencent/hy4.1-flash"
+          }
+        ],
+        "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship Hy4."
+      },
+      {
+        "name": "ActionMeshV2",
+        "type": "Model",
+        "summary": "Open-weights NLP model developed by Meta AI.",
+        "task": "NLP",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Meta AI",
+        "size": "Open Weights",
+        "architecture": "Meta AI image to 3d architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"facebook/ActionMeshV2\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"facebook/ActionMeshV2\")",
+        "benchmarks": "Hugging Face Likes: 250, Downloads: 1,635",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/facebook/ActionMeshV2",
+        "citations": [
+          {
+            "text": "facebook/ActionMeshV2 on Hugging Face",
+            "url": "https://huggingface.co/facebook/ActionMeshV2"
+          }
+        ],
+        "description": "Open-weights NLP model developed by Meta AI."
+      },
+      {
+        "name": "tinkerbench",
+        "type": "Dataset",
+        "summary": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks Fine-tuning models used to require ML experience. Now, agents can do it for you. How can you know which agents do it best? TinkerBench measures how well an agent can fine-tune a model end-to-end on Tinker. Every task describes a use case, provides raw data, and asks an agent to fine-tune a model with a fixed budget in Tinker credits. The agent picks an open-weight model from a list… See the full description on the dataset page:.",
+        "task": "NLP",
+        "license": "Open Data",
+        "year": 2026,
+        "org": "Thinking Machines",
+        "size": "n<1K",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"thinkingmachines/tinkerbench\")",
+        "benchmarks": "Hugging Face Likes: 161, Downloads: 1,705",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/thinkingmachines/tinkerbench",
+        "citations": [
+          {
+            "text": "thinkingmachines/tinkerbench on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/thinkingmachines/tinkerbench"
+          }
+        ],
+        "description": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks Fine-tuning models used to require ML experience. Now, agents can do it for you. How can you know which agents do it best? TinkerBench measures how well an agent can fine-tune a model end-to-end on Tinker. Every task describes a use case, provides raw data, and asks an agent to fine-tune a model with a fixed budget in Tinker credits. The agent picks an open-weight model from a list… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "Solar Open2 250B",
         "type": "Model",
         "summary": "Frontier Research model by Upstage benchmarked on Artificial Analysis and a verified 1049k Context window.",
@@ -9651,37 +9761,6 @@
         "popular": false,
         "approved": true,
         "description": "Frontier NLP model by China Mobile benchmarked on Artificial Analysis and a verified 256k Context window.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-15",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "LongCat-2.5",
-        "org": "Meituan (LongCat)",
-        "type": "Model",
-        "task": "Multimodal",
-        "license": "MIT",
-        "year": 2026,
-        "size": "Open Weights",
-        "summary": "Open-weights Multimodal model developed by Meituan (LongCat).",
-        "architecture": "meituan-longcat image text to text architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"meituan-longcat/LongCat-2.5\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"meituan-longcat/LongCat-2.5\")",
-        "benchmarks": "Trending Score: 203, Likes: 268, Downloads: 1,573",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/meituan-longcat/LongCat-2.5",
-        "citations": [
-          {
-            "url": "https://huggingface.co/meituan-longcat/LongCat-2.5",
-            "text": "meituan-longcat/LongCat-2.5 on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights Multimodal model developed by Meituan (LongCat).",
         "submitted_by": "daily-pulse-bot"
       }
     ]

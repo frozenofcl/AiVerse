@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T02:09:57.573Z",
+  "timestamp": "2026-12-24T12:03:24.248Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -29,6 +29,15 @@
       "source": "Artificial Analysis"
     },
     {
+      "id": "Hy4.1 flash",
+      "author": "Tencent",
+      "likes": 120,
+      "downloads": 1048576,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/tencent/hy4.1-flash",
+      "source": "OpenRouter"
+    },
+    {
       "id": "GPT-6.2 Cyber",
       "author": "OpenAI",
       "likes": 120,
@@ -47,18 +56,9 @@
       "source": "OpenRouter"
     },
     {
-      "id": "Claude Sonnet 5.6",
-      "author": "Anthropic",
-      "likes": 120,
-      "downloads": 1000000,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
-      "source": "OpenRouter"
-    },
-    {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 2547,
+      "likes": 2604,
       "downloads": 34632,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -67,7 +67,7 @@
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "author": "Meta AI",
-      "likes": 1658,
+      "likes": 1722,
       "downloads": 45627,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
@@ -76,7 +76,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 4868,
+      "likes": 4926,
       "downloads": 175509,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -85,7 +85,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 11477,
+      "likes": 11557,
       "downloads": 496288,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-      "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. Th...",
-      "upvotes": 8,
-      "arxiv_id": "2612.35112",
-      "url": "https://huggingface.co/papers/2612.35112",
-      "githubRepo": "https://github.com/uni-medical/med-e1"
-    },
-    {
-      "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
-      "summary": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting do...",
+      "title": "Meta-Learning Adaptations for Pretrained Language Models",
+      "summary": "A 7.9-million-parameter Experience Updater uses ridge regression to turn 32 examples into a single layer update for a frozen language model, reaching 74.9% accuracy across 53 tasks but risking accuracy loss when one update strength is applied to all tasks.",
       "upvotes": 1,
-      "arxiv_id": "2605.10764",
-      "url": "https://huggingface.co/papers/2605.10764",
+      "arxiv_id": "2612.23287",
+      "url": "https://huggingface.co/papers/2612.23287",
       "githubRepo": null
     },
     {
-      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
-      "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks ...",
-      "upvotes": 5,
-      "arxiv_id": "2612.30987",
-      "url": "https://huggingface.co/papers/2612.30987",
-      "githubRepo": null
+      "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+      "summary": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, w...",
+      "upvotes": 0,
+      "arxiv_id": "2612.37769",
+      "url": "https://huggingface.co/papers/2612.37769",
+      "githubRepo": "https://github.com/andreyshelopugin/WhoIsOnThePitch"
     },
     {
-      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
-      "summary": "A training-free framework represents multiple modalities as executable programs written by a coding agent and read by a reasoning agent, enabling perception and cross-modal fusion without dedicated modality encoders.",
-      "upvotes": 4,
-      "arxiv_id": "2612.15424",
-      "url": "https://huggingface.co/papers/2612.15424",
-      "githubRepo": null
+      "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+      "summary": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpreta...",
+      "upvotes": 0,
+      "arxiv_id": "2612.39004",
+      "url": "https://huggingface.co/papers/2612.39004",
+      "githubRepo": "https://github.com/hichamelkaissi/effo"
     },
     {
-      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
-      "summary": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can special...",
+      "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+      "summary": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applicatio...",
       "upvotes": 1,
-      "arxiv_id": "2612.37124",
-      "url": "https://huggingface.co/papers/2612.37124",
-      "githubRepo": "https://github.com/deeplethe/mag"
+      "arxiv_id": "2612.33904",
+      "url": "https://huggingface.co/papers/2612.33904",
+      "githubRepo": "https://github.com/SaintExup3ry/GAIN-GS"
+    },
+    {
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later req...",
+      "upvotes": 1,
+      "arxiv_id": "2612.39690",
+      "url": "https://huggingface.co/papers/2612.39690",
+      "githubRepo": "https://github.com/lsliwko/session-master-kit"
     }
   ],
   "sources": [

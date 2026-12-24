@@ -2,7 +2,7 @@
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Thu, 24 Dec 2026 02:10:39 GMT`*
+*Last Synchronized: `Thu, 24 Dec 2026 12:04:14 GMT`*
 
 ---
 
@@ -10,33 +10,33 @@
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Solar Open2 250B** (`Model` • *Upstage*)
-> Frontier Research model by Upstage benchmarked on Artificial Analysis and a verified 1049k Context window.
+### **Ling 3.0 Tiny** (`Model` • *InclusionAI*)
+> Frontier Research model by InclusionAI benchmarked on Artificial Analysis and a verified 262k Context window.
 
 - 🏷️ **Domain & License**: `Research` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Context Window: 1049k Context, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/solar-open2-250b](https://artificialanalysis.ai/models/solar-open2-250b)
+- ⚡ **Metrics**: `Context Window: 262k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/ling-3-0-tiny](https://artificialanalysis.ai/models/ling-3-0-tiny)
 
-### **SpaceXSI: Grok 4.7** (`Model` • *x-ai*)
-> Grok 4.7 is SpaceXSI's flagship model for coding, agentic tasks, and knowledge work, succeeding Grok 4.6.
+### **Hy4.1 flash** (`Model` • *Tencent*)
+> Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship Hy4.
 
-- 🏷️ **Domain & License**: `AI Coding` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 500k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/x-ai/grok-4.7](https://openrouter.ai/x-ai/grok-4.7)
+- 🏷️ **Domain & License**: `Multimodal` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/tencent/hy4.1-flash](https://openrouter.ai/tencent/hy4.1-flash)
 
-### **embeddinggemma-biomed** (`Model` • *Google DeepMind*)
-> Open-weights NLP model developed by Google DeepMind.
+### **ActionMeshV2** (`Model` • *Meta AI*)
+> Open-weights NLP model developed by Meta AI.
 
 - 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 364, Downloads: 2,017`
-- 🔗 **Resource Link**: [https://huggingface.co/google/embeddinggemma-biomed](https://huggingface.co/google/embeddinggemma-biomed)
+- ⚡ **Metrics**: `Hugging Face Likes: 250, Downloads: 1,635`
+- 🔗 **Resource Link**: [https://huggingface.co/facebook/ActionMeshV2](https://huggingface.co/facebook/ActionMeshV2)
 
-### **LLScenes** (`Dataset` • *lllab*)
-> 2,000 editable Blender scenes modeled by coding agents from real-world scans. Yuheng Liu1,4, Yuelin Xin1,4, Baihan Yang2,4 Chen Wang3,4 Xin Lin2,4 Tiexin Li4 Xinke Li4 1UC Irvine 2UC San Diego 3University of Pennsylvania 4LLLab Denotes equal contribution. Build With Us We’d love your help growing LLScenes. We plan… See the full description on the dataset page:.
+### **tinkerbench** (`Dataset` • *Thinking Machines*)
+> TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks Fine-tuning models used to require ML experience. Now, agents can do it for you. How can you know which agents do it best? TinkerBench measures how well an agent can fine-tune a model end-to-end on Tinker. Every task describes a use case, provides raw data, and asks an agent to fine-tune a model with a fixed budget in Tinker credits. The agent picks an open-weight model from a list… See the full description on the dataset page:.
 
 - 🏷️ **Domain & License**: `NLP` • `Open Data` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 79, Downloads: 6,030`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/lllab/LLScenes](https://huggingface.co/datasets/lllab/LLScenes)
+- ⚡ **Metrics**: `Hugging Face Likes: 161, Downloads: 1,705`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/thinkingmachines/tinkerbench](https://huggingface.co/datasets/thinkingmachines/tinkerbench)
 
 ---
 
@@ -58,13 +58,13 @@
 | **JT-35B-Flash** | `Artificial Analysis` | China Mobile (Frontier Leaderboard) | ❤️ 95 · 📥 256,000 | [View](https://artificialanalysis.ai/models/jt-35b-flash) |
 | **Muse Ember 1.1** | `Artificial Analysis` | Meta AI (Reasoning Frontier) | ❤️ 338 · 📥 1,048,576 | [View](https://artificialanalysis.ai/models/muse-ember-1-1) |
 | **MiniMax-M4** | `Artificial Analysis` | MiniMax (Reasoning Frontier) | ❤️ 434 · 📥 1,000,000 | [View](https://artificialanalysis.ai/models/minimax-m4) |
+| **Hy4.1 flash** | `OpenRouter` | Tencent (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/tencent/hy4.1-flash) |
 | **GPT-6.2 Cyber** | `OpenRouter` | OpenAI (Cloud Model API) | ❤️ 120 · 📥 1,050,000 | [View](https://openrouter.ai/openai/gpt-6.2-cyber) |
 | **Claude Opus 5.6** | `OpenRouter` | Anthropic (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/anthropic/claude-opus-5.6) |
-| **Claude Sonnet 5.6** | `OpenRouter` | Anthropic (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/anthropic/claude-sonnet-5.6) |
-| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 2,547 · 📥 34,632 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| **meta-models/Muse-Glimmer-1.5-30B** | `Hugging Face` | Meta AI (image-text-to-text) | ❤️ 1,658 · 📥 45,627 | [View](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
-| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 4,868 · 📥 175,509 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 11,477 · 📥 496,288 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 2,604 · 📥 34,632 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| **meta-models/Muse-Glimmer-1.5-30B** | `Hugging Face` | Meta AI (image-text-to-text) | ❤️ 1,722 · 📥 45,627 | [View](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 4,926 · 📥 175,509 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 11,557 · 📥 496,288 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 
 
 ---
@@ -74,11 +74,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement** | 👍 8 | Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. Th... | [Read](https://huggingface.co/papers/2612.35112) |
-| **Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization** | 👍 1 | Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting do... | [Read](https://huggingface.co/papers/2605.10764) |
-| **One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates** | 👍 5 | Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks ... | [Read](https://huggingface.co/papers/2612.30987) |
-| **OmniSyntax: Code as a Unified Multimodal Representation for Agents** | 👍 4 | A training-free framework represents multiple modalities as executable programs written by a coding agent and read by a reasoning agent, enabling perception and cross-modal fusion without dedicated modality encoders. | [Read](https://huggingface.co/papers/2612.15424) |
-| **MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters** | 👍 1 | Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can special... | [Read](https://huggingface.co/papers/2612.37124) |
+| **Meta-Learning Adaptations for Pretrained Language Models** | 👍 1 | A 7.9-million-parameter Experience Updater uses ridge regression to turn 32 examples into a single layer update for a frozen language model, reaching 74.9% accuracy across 53 tasks but risking accuracy loss when one update strength is applied to all tasks. | [Read](https://huggingface.co/papers/2612.23287) |
+| **Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer** | 👍 0 | Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, w... | [Read](https://huggingface.co/papers/2612.37769) |
+| **The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions** | 👍 0 | Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpreta... | [Read](https://huggingface.co/papers/2612.39004) |
+| **The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian** | 👍 1 | 3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applicatio... | [Read](https://huggingface.co/papers/2612.33904) |
+| **Session Master Kit: Running a Long-Lived Autonomous Loop** | 👍 1 | Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later req... | [Read](https://huggingface.co/papers/2612.39690) |
 
 
 ---
@@ -91,7 +91,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `24/25` healthy verified (`1` flagged / timed out)
+- **Sample Link Health Check**: `23/25` healthy verified (`2` flagged / timed out)
 - **Dependency Security**: `44` advisories flagged across `578` dependencies (`3` critical, `26` high)
 
 ---
