@@ -1,7 +1,13 @@
 {
-  "timestamp": "2026-12-25T11:54:20.863Z",
+  "timestamp": "2026-12-25T18:12:31.936Z",
   "checked": 25,
-  "healthy": 25,
-  "broken": 0,
-  "issues": []
+  "healthy": 24,
+  "broken": 1,
+  "issues": [
+    {
+      "name": "DeepSeek Chat",
+      "url": "https://chat.deepseek.com",
+      "status": 403
+    }
+  ]
 }

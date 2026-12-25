@@ -1,5 +1,48 @@
 [
   {
+    "id": "action_1798222387159_ysk0c",
+    "created_at": "2026-12-25T18:13:07.159Z",
+    "timestamp": "2026-12-25T18:13:07.159Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 1047 entries audited, 3 new asset(s) queued",
+    "details": "Ingested 3 asset(s): Ling 3.3 Flash, Qwen3.5 Plus 2026-02-15, soccertrack-v2. Checked health for 25 links (1 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 37034ms.",
+    "metadata": {
+      "totalCatalogEntries": 1047,
+      "newlyIngestedCount": 3,
+      "newlyIngested": [
+        {
+          "name": "Ling 3.3 Flash",
+          "type": "Model",
+          "org": "InclusionAI"
+        },
+        {
+          "name": "Qwen3.5 Plus 2026-02-15",
+          "type": "Model",
+          "org": "Alibaba (Qwen)"
+        },
+        {
+          "name": "soccertrack-v2",
+          "type": "Dataset",
+          "org": "atomscott"
+        }
+      ],
+      "brokenLinks": 1,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 37034,
+      "runId": "51827263943",
+      "runNumber": "226",
+      "sha": "44190c6",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1798199716602_0y8yn",
     "created_at": "2026-12-25T11:55:16.602Z",
     "timestamp": "2026-12-25T11:55:16.602Z",
@@ -3863,27 +3906,6 @@
       "sha": "4753402",
       "ref": "refs/heads/main",
       "workflow": "AI Radar & Ecosystem Sync"
-    }
-  },
-  {
-    "id": "action_1795699173257_6yg3w",
-    "created_at": "2026-11-26T13:19:33.257Z",
-    "timestamp": "2026-11-26T13:19:33.257Z",
-    "workflow": "Leaderboard Sync",
-    "action": "LEADERBOARD_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "Leaderboard Sync completed: 290 benchmarked frontier models active",
-    "details": "Ingested live flight data from Artificial Analysis and OpenRouter. Compiled into src/data/leaderboardData.ts in 444ms.",
-    "metadata": {
-      "totalModels": 290,
-      "durationMs": 444,
-      "targetFile": "src/data/leaderboardData.ts",
-      "runId": "45827913276",
-      "runNumber": "13",
-      "sha": "d868d65",
-      "ref": "refs/heads/main",
-      "workflow": "Leaderboard Sync"
     }
   }
 ]

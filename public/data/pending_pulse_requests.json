@@ -1,5 +1,87 @@
 [
   {
+    "name": "soccertrack-v2",
+    "type": "Dataset",
+    "summary": "SoccerTrack v2 Ten university-level soccer matches (934 minutes) recorded by fixed panoramic camera systems whose field of view spans the entire pitch, released together with frame-level game state annotations and player-linked ball action events on the same footage. Contents Folder Contents videos/ 20 panoramic half-match videos (two 45-minute periods per match) gsr/ Game state annotations: one JSON per half (pitch coordinates, jersey numbers and… See the full description on the dataset page:.",
+    "task": "NLP",
+    "license": "CC-BY-4.0",
+    "year": 2026,
+    "org": "atomscott",
+    "size": "Curated Dataset",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"atomscott/soccertrack-v2\")",
+    "benchmarks": "Hugging Face Likes: 438, Downloads: 12,744",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/atomscott/soccertrack-v2",
+    "citations": [
+      {
+        "text": "atomscott/soccertrack-v2 on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/atomscott/soccertrack-v2"
+      }
+    ],
+    "description": "SoccerTrack v2 Ten university-level soccer matches (934 minutes) recorded by fixed panoramic camera systems whose field of view spans the entire pitch, released together with frame-level game state annotations and player-linked ball action events on the same footage. Contents Folder Contents videos/ 20 panoramic half-match videos (two 45-minute periods per match) gsr/ Game state annotations: one JSON per half (pitch coordinates, jersey numbers and… See the full description on the dataset page:.",
+    "created_at": "2026-12-25T18:12:31.687Z"
+  },
+  {
+    "name": "Qwen3.5 Plus 2026-02-15",
+    "type": "Model",
+    "summary": "The Qwen3.5 native vision-language series Plus models are built on a hybrid architecture that integrates linear attention mechanisms with sparse mixture-of-experts models, achieving higher inference efficiency.",
+    "task": "NLP",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Alibaba (Qwen)",
+    "size": "1000k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1000k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"qwen/qwen3.5-plus-02-15\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1000k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/qwen/qwen3.5-plus-02-15",
+    "citations": [
+      {
+        "text": "Qwen3.5 Plus 2026-02-15 on OpenRouter",
+        "url": "https://openrouter.ai/qwen/qwen3.5-plus-02-15"
+      }
+    ],
+    "description": "The Qwen3.5 native vision-language series Plus models are built on a hybrid architecture that integrates linear attention mechanisms with sparse mixture-of-experts models, achieving higher inference efficiency.",
+    "created_at": "2026-12-25T18:12:31.687Z"
+  },
+  {
+    "name": "Ling 3.3 Flash",
+    "type": "Model",
+    "summary": "Frontier Research model by InclusionAI benchmarked on Artificial Analysis with an Intelligence Index of 41.1 and a verified 1049k Context window.",
+    "task": "Research",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "InclusionAI",
+    "size": "1049k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by InclusionAI, featuring native 1049k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/ling-3-3-flash",
+    "benchmarks": "Context Window: 1049k Context, Intelligence Index: 41.1, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/ling-3-3-flash",
+    "citations": [
+      {
+        "text": "Ling 3.3 Flash on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/ling-3-3-flash"
+      },
+      {
+        "text": "Ling 3.3 Flash Inference Providers",
+        "url": "https://artificialanalysis.ai/models/ling-3-3-flash/providers"
+      }
+    ],
+    "description": "Frontier Research model by InclusionAI benchmarked on Artificial Analysis with an Intelligence Index of 41.1 and a verified 1049k Context window.",
+    "created_at": "2026-12-25T18:12:31.687Z"
+  },
+  {
     "name": "ATLAS-Mechanical-Engineering",
     "type": "Dataset",
     "summary": "ATLAS - Mechanical Engineering The public set of ATLAS - Mechanical Engineering: 10 expert-written tasks, one from each of ten everyday mechanical engineering workflows, packaged as Harbor tasks. Each task gives an AI agent the inputs an engineer would get (PDF drawings, STEP models, briefs, material sheets) in a Linux workstation with standard tools engineers use on the job (CAD, FEA, and CFD), and asks for a deliverable that would be. An expert rubric grades the result. Code to… See the full description on the dataset page:.",
