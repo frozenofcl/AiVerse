@@ -1,5 +1,53 @@
 [
   {
+    "id": "action_1798199716602_0y8yn",
+    "created_at": "2026-12-25T11:55:16.602Z",
+    "timestamp": "2026-12-25T11:55:16.602Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 1047 entries audited, 4 new asset(s) queued",
+    "details": "Ingested 4 asset(s): Tencent Hy4 Flash, Gemini 3.1 Pro Preview Custom Tools, neutts-mini-1, ATLAS-Mechanical-Engineering. Checked health for 25 links (0 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 57173ms.",
+    "metadata": {
+      "totalCatalogEntries": 1047,
+      "newlyIngestedCount": 4,
+      "newlyIngested": [
+        {
+          "name": "Tencent Hy4 Flash",
+          "type": "Model",
+          "org": "Tencent"
+        },
+        {
+          "name": "Gemini 3.1 Pro Preview Custom Tools",
+          "type": "Model",
+          "org": "Google DeepMind"
+        },
+        {
+          "name": "neutts-mini-1",
+          "type": "Model",
+          "org": "neuphonic"
+        },
+        {
+          "name": "ATLAS-Mechanical-Engineering",
+          "type": "Dataset",
+          "org": "handshake-ai-research"
+        }
+      ],
+      "brokenLinks": 0,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 57173,
+      "runId": "51780918039",
+      "runNumber": "225",
+      "sha": "897d723",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1798197161473_yilm9",
     "created_at": "2026-12-25T11:12:41.473Z",
     "timestamp": "2026-12-25T11:12:41.473Z",
@@ -3836,59 +3884,6 @@
       "sha": "d868d65",
       "ref": "refs/heads/main",
       "workflow": "Leaderboard Sync"
-    }
-  },
-  {
-    "id": "action_1795665258569_m2rof",
-    "created_at": "2026-11-26T03:54:18.569Z",
-    "timestamp": "2026-11-26T03:54:18.569Z",
-    "workflow": "AI Radar & Ecosystem Sync",
-    "action": "AI_RADAR_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "AI Radar pulse executed: 766 entries audited, 5 new asset(s) queued",
-    "details": "Ingested 5 asset(s): Nemotron 3.5 Lightning, LiquidAI: LFM3-1.7B, Nemotron-Labs-Image-30B-A3B, scaling-swarms, multilingual-tts-ad-human-preferences-270k. Checked health for 25 links (0 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 54840ms.",
-    "metadata": {
-      "totalCatalogEntries": 766,
-      "newlyIngestedCount": 5,
-      "newlyIngested": [
-        {
-          "name": "Nemotron 3.5 Lightning",
-          "type": "Model",
-          "org": "NVIDIA"
-        },
-        {
-          "name": "LiquidAI: LFM3-1.7B",
-          "type": "Model",
-          "org": "liquid"
-        },
-        {
-          "name": "Nemotron-Labs-Image-30B-A3B",
-          "type": "Model",
-          "org": "nvidia"
-        },
-        {
-          "name": "scaling-swarms",
-          "type": "Platform",
-          "org": "HuggingFaceSwarms"
-        },
-        {
-          "name": "multilingual-tts-ad-human-preferences-270k",
-          "type": "Dataset",
-          "org": "datapointai"
-        }
-      ],
-      "brokenLinks": 0,
-      "trendingModels": 10,
-      "trendingPapers": 5,
-      "trendingCount": 15,
-      "securityScore": 100,
-      "durationMs": 54840,
-      "runId": "45751719668",
-      "runNumber": "154",
-      "sha": "4ffa204",
-      "ref": "refs/heads/main",
-      "workflow": "AI Radar & Ecosystem Sync"
     }
   }
 ]
