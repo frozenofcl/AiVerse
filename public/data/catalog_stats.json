@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T19:44:47.050Z",
+  "timestamp": "2026-12-25T02:03:41.185Z",
   "totalEntries": 1047,
   "popularEntries": 378,
   "totalUsers": 10,
@@ -90,31 +90,31 @@
     "Source Available": 2
   },
   "toolOfTheDay": {
-    "name": "WeKnora",
-    "org": "Tencent",
+    "name": "OpenMontage",
+    "org": "OpenMontage",
     "type": "Platform",
-    "task": "NLP",
-    "license": "MIT",
-    "year": 2025,
-    "size": "Knowledge Platform",
-    "summary": "Open-source LLM knowledge platform by Tencent turning complex documents into queryable hybrid-RAG databases and reasoning agents.",
-    "architecture": "Go/Python microservices with multimodal document parsing, hybrid retrieval, and MCP endpoints.",
-    "usage": "git clone https://github.com/Tencent/WeKnora && docker compose up -d",
-    "benchmarks": "GitHub Stars: 39,707, Forks: 5,691",
-    "limitations": "Full multi-container deployment requires Docker host resources.",
-    "url": "https://weknora.weixin.qq.com",
+    "task": "Video Generation",
+    "license": "AGPL-3.0",
+    "year": 2026,
+    "size": "Agentic Video Studio",
+    "summary": "Open-source agentic video production platform enabling AI agents to script, generate, assemble, and edit full multi-track videos.",
+    "architecture": "Timeline-driven video composition engine controlled by AI agents and generative media tools.",
+    "usage": "git clone https://github.com/OpenMontageInc/OpenMontage",
+    "benchmarks": "GitHub Stars: 89,679, Forks: 12,290",
+    "limitations": "Video generation steps rely on external media model APIs or local GPUs.",
+    "url": "https://openmontage.video/",
     "popular": true,
     "citations": [
       {
-        "text": "WeKnora Official Site",
-        "url": "https://weknora.weixin.qq.com"
+        "text": "OpenMontage Official Site",
+        "url": "https://openmontage.video/"
       },
       {
-        "text": "Tencent/WeKnora on GitHub",
-        "url": "https://github.com/Tencent/WeKnora"
+        "text": "OpenMontageInc/OpenMontage on GitHub",
+        "url": "https://github.com/OpenMontageInc/OpenMontage"
       }
     ],
     "approved": true,
-    "description": "Open-source LLM knowledge platform by Tencent turning complex documents into queryable hybrid-RAG databases and reasoning agents."
+    "description": "Open-source agentic video production platform enabling AI agents to script, generate, assemble, and edit full multi-track videos."
   }
 }

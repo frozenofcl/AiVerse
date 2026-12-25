@@ -1,53 +1,46 @@
-# ⚡ AiVerse AI Radar (2026-12-24)
+# ⚡ AiVerse AI Radar (2026-12-25)
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Thu, 24 Dec 2026 19:45:44 GMT`*
+*Last Synchronized: `Fri, 25 Dec 2026 02:04:16 GMT`*
 
 ---
 
-## 📥 Newly Queued Assets for Review (4)
+## 📥 Newly Queued Assets for Review (3)
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **dfs-flash1** (`Model` • *depthfirst*)
-> Frontier Research model by depthfirst benchmarked on Artificial Analysis and a verified 1000k Context window.
+### **Kimi K3.2 Flash** (`Model` • *Moonshot AI*)
+> Frontier Research model by Moonshot AI benchmarked on Artificial Analysis with an Intelligence Index of 43.7 and a verified 1049k Context window.
 
 - 🏷️ **Domain & License**: `Research` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1000k Context, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/dfs-flash1](https://artificialanalysis.ai/models/dfs-flash1)
+- ⚡ **Metrics**: `Context Window: 1049k Context, Intelligence Index: 43.7, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/kimi-k3-2-flash](https://artificialanalysis.ai/models/kimi-k3-2-flash)
 
-### **Gemini 3.1 Flash Lite Preview** (`Model` • *Google DeepMind*)
-> Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases.
+### **Nano Banana 2 (Gemini 3.1 Flash Image Preview)** (`Model` • *Google DeepMind*)
+> Gemini 3.1 Flash Image Preview, a.k.a. "Nano Banana 2," is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed.
 
-- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/google/gemini-3.1-flash-lite-preview](https://openrouter.ai/google/gemini-3.1-flash-lite-preview)
+- 🏷️ **Domain & License**: `Multimodal` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 66k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/google/gemini-3.1-flash-image-preview](https://openrouter.ai/google/gemini-3.1-flash-image-preview)
 
-### **Neutrino-2** (`Model` • *FermionResearch*)
-> Open-weights NLP model developed by FermionResearch.
+### **MUEcontent** (`Dataset` • *MUNightmare*)
+> Mirror of e-content published on the Marwadi University student portal, last updated on 22/12/2026, further e-content not added.
 
-- 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 207, Downloads: 802`
-- 🔗 **Resource Link**: [https://huggingface.co/FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)
-
-### **OpenFrontier-10K** (`Dataset` • *aimar00*)
-> OpenFrontier-10K is an open, verified, multi-teacher reasoning and reinforcement-learning dataset built specifically for open AI research and post-training of small, open-weights AI models — and for researchers who want to inspect how frontier models think, reason, verify, and abstain across hard technical domains. Examples in the main split pair frontier-hard tasks with programmatically verified final solutions — 97.4% (9,791 / 10,051) include a full… See the full description on the dataset page:.
-
-- 🏷️ **Domain & License**: `NLP` • `MIT` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 255, Downloads: 562`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K)
+- 🏷️ **Domain & License**: `Computer Vision` • `Open Data` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 36, Downloads: 717`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/MUNightmare/MUEcontent](https://huggingface.co/datasets/MUNightmare/MUEcontent)
 
 ---
 
 ## 🌟 Featured AI Tool of the Day
-### **WeKnora** (`Platform` • *Tencent*)
-> Open-source LLM knowledge platform by Tencent turning complex documents into queryable hybrid-RAG databases and reasoning agents.
+### **OpenMontage** (`Platform` • *OpenMontage*)
+> Open-source agentic video production platform enabling AI agents to script, generate, assemble, and edit full multi-track videos.
 
-- 🏛️ **Architecture**: Go/Python microservices with multimodal document parsing, hybrid retrieval, and MCP endpoints.
-- ⚡ **Benchmarks**: `GitHub Stars: 39,707, Forks: 5,691`
-- 🏷️ **Domain & License**: `NLP` • `MIT` (Released: 2025)
-- 🔗 **Resource Link**: [https://weknora.weixin.qq.com](https://weknora.weixin.qq.com)
+- 🏛️ **Architecture**: Timeline-driven video composition engine controlled by AI agents and generative media tools.
+- ⚡ **Benchmarks**: `GitHub Stars: 89,679, Forks: 12,290`
+- 🏷️ **Domain & License**: `Video Generation` • `AGPL-3.0` (Released: 2026)
+- 🔗 **Resource Link**: [https://openmontage.video/](https://openmontage.video/)
 
 ---
 ## 🔥 Multi-Platform AI Model Radar
@@ -61,10 +54,10 @@
 | **Hy4.1 flash** | `OpenRouter` | Tencent (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/tencent/hy4.1-flash) |
 | **GPT-6.2 Cyber** | `OpenRouter` | OpenAI (Cloud Model API) | ❤️ 120 · 📥 1,050,000 | [View](https://openrouter.ai/openai/gpt-6.2-cyber) |
 | **Claude Opus 5.6** | `OpenRouter` | Anthropic (Cloud Model API) | ❤️ 120 · 📥 1,000,000 | [View](https://openrouter.ai/anthropic/claude-opus-5.6) |
-| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 2,640 · 📥 38,728 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
-| **meta-models/Muse-Glimmer-1.5-30B** | `Hugging Face` | Meta AI (image-text-to-text) | ❤️ 1,759 · 📥 54,301 | [View](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
-| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 4,956 · 📥 195,267 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 11,583 · 📥 516,189 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **mistralai/NemoChonk-Nano-95B-A7B-Preview** | `Hugging Face` | Mistral AI (image-text-to-text) | ❤️ 2,695 · 📥 38,728 | [View](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) |
+| **meta-models/Muse-Glimmer-1.5-30B** | `Hugging Face` | Meta AI (image-text-to-text) | ❤️ 1,801 · 📥 54,301 | [View](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) |
+| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 5,018 · 📥 195,267 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 11,626 · 📥 516,189 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 
 
 ---
@@ -74,11 +67,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **Polyphase Looped Language Models** | 👍 4 | Polyphase looped language models estimate a distribution over latent states by computing multiple neighboring states in one forward pass, improving validation loss, benchmark accuracy, and reasoning performance over Parcae while training stably and generating faster. | [Read](https://huggingface.co/papers/2612.39608) |
-| **Neural Cellular Automata for Combinatorial Optimization** | 👍 1 | A neural cellular automaton with a shared local neural rule trained via multi-step rollouts matches or exceeds traditional and neural solvers on graph combinatorial optimization and transfers better to unseen graph families. | [Read](https://huggingface.co/papers/2612.37874) |
+| **Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness** | 👍 1 | Balancing the train-to-rollout node ratio in disaggregated asynchronous reinforcement learning improves throughput and stability, and maximum weight staleness should be tuned only after this balance. | [Read](https://huggingface.co/papers/2612.39594) |
+| **Polyphase Looped Language Models** | 👍 11 | Polyphase looped language models estimate a distribution over latent states by computing multiple neighboring states in one forward pass, improving validation loss, benchmark accuracy, and reasoning performance over Parcae while training stably and generating faster. | [Read](https://huggingface.co/papers/2612.39608) |
+| **Neural Cellular Automata for Combinatorial Optimization** | 👍 2 | A neural cellular automaton with a shared local neural rule trained via multi-step rollouts matches or exceeds traditional and neural solvers on graph combinatorial optimization and transfers better to unseen graph families. | [Read](https://huggingface.co/papers/2612.37874) |
 | **OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild** | 👍 1 | OmniSpeak jointly localizes visible speakers and predicts speaking activity directly from full-frame video using audio-visual synchronization pretraining and a query-based decoder, outperforming multi-stage pipelines and dataset-specific specialists across multiple benchmarks. | [Read](https://huggingface.co/papers/2612.35372) |
 | **What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026** | 👍 2 | Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a Ch... | [Read](https://huggingface.co/papers/2612.28568) |
-| **Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training** | 👍 15 | Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-... | [Read](https://huggingface.co/papers/2612.38888) |
 
 
 ---
@@ -91,7 +84,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `25/25` healthy verified (`0` flagged / timed out)
+- **Sample Link Health Check**: `24/25` healthy verified (`1` flagged / timed out)
 - **Dependency Security**: `44` advisories flagged across `579` dependencies (`3` critical, `26` high)
 
 ---

@@ -1,5 +1,90 @@
 [
   {
+    "date": "2026-12-25",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
+        "name": "Kimi K3.2 Flash",
+        "type": "Model",
+        "summary": "Frontier Research model by Moonshot AI benchmarked on Artificial Analysis with an Intelligence Index of 43.7 and a verified 1049k Context window.",
+        "task": "Research",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "Moonshot AI",
+        "size": "1049k Context · Proprietary Model",
+        "architecture": "Proprietary frontier neural architecture developed by Moonshot AI, featuring native 1049k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/kimi-k3-2-flash",
+        "benchmarks": "Context Window: 1049k Context, Intelligence Index: 43.7, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
+        "citations": [
+          {
+            "text": "Kimi K3.2 Flash on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash"
+          },
+          {
+            "text": "Kimi K3.2 Flash Inference Providers",
+            "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash/providers"
+          }
+        ],
+        "description": "Frontier Research model by Moonshot AI benchmarked on Artificial Analysis with an Intelligence Index of 43.7 and a verified 1049k Context window."
+      },
+      {
+        "name": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+        "type": "Model",
+        "summary": "Gemini 3.1 Flash Image Preview, a.k.a. \"Nano Banana 2,\" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed.",
+        "task": "Multimodal",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "Google DeepMind",
+        "size": "66k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 66k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"google/gemini-3.1-flash-image-preview\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 66k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/google/gemini-3.1-flash-image-preview",
+        "citations": [
+          {
+            "text": "Nano Banana 2 (Gemini 3.1 Flash Image Preview) on OpenRouter",
+            "url": "https://openrouter.ai/google/gemini-3.1-flash-image-preview"
+          }
+        ],
+        "description": "Gemini 3.1 Flash Image Preview, a.k.a. \"Nano Banana 2,\" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed."
+      },
+      {
+        "name": "MUEcontent",
+        "type": "Dataset",
+        "summary": "Mirror of e-content published on the Marwadi University student portal, last updated on 22/12/2026, further e-content not added.",
+        "task": "Computer Vision",
+        "license": "Open Data",
+        "year": 2026,
+        "org": "MUNightmare",
+        "size": "100K<n<1M",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"MUNightmare/MUEcontent\")",
+        "benchmarks": "Hugging Face Likes: 36, Downloads: 717",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/MUNightmare/MUEcontent",
+        "citations": [
+          {
+            "text": "MUNightmare/MUEcontent on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/MUNightmare/MUEcontent"
+          }
+        ],
+        "description": "Mirror of e-content published on the Marwadi University student portal, last updated on 22/12/2026, further e-content not added."
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "status": "queued_in_review_list",
     "assets": [
@@ -22437,116 +22522,6 @@
         "popular": false,
         "approved": true,
         "description": "Open-weights Multimodal model developed by Institute of Foundation Models.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "Nova 2.0 Omni",
-        "org": "Amazon Web Services",
-        "type": "Model",
-        "task": "Multimodal",
-        "license": "Proprietary",
-        "year": 2026,
-        "size": "1000k Context · Proprietary Model",
-        "summary": "Frontier Multimodal model by Amazon benchmarked on Artificial Analysis and a verified 1000k Context window.",
-        "architecture": "Proprietary frontier neural architecture developed by Amazon, featuring native 1000k Context token window support and optimized reasoning chains.",
-        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/nova-2-0-omni",
-        "benchmarks": "Context Window: 1000k Context, Benchmarked on Artificial Analysis Leaderboard",
-        "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
-        "url": "https://artificialanalysis.ai/models/nova-2-0-omni",
-        "citations": [
-          {
-            "url": "https://artificialanalysis.ai/models/nova-2-0-omni",
-            "text": "Nova 2.0 Omni on Artificial Analysis Benchmark"
-          },
-          {
-            "url": "https://artificialanalysis.ai/models/nova-2-0-omni/providers",
-            "text": "Nova 2.0 Omni Inference Providers"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Frontier Multimodal model by Amazon benchmarked on Artificial Analysis and a verified 1000k Context window.",
-        "submitted_by": "daily-pulse-bot"
-      },
-      {
-        "name": "Qwen4 Max",
-        "org": "Alibaba (Qwen)",
-        "type": "Model",
-        "task": "Multimodal",
-        "license": "Proprietary",
-        "year": 2026,
-        "size": "1000k Context · Available via API",
-        "summary": "Qwen4 Max is the flagship model in Alibaba's Qwen4 series. It accepts text, image, and video input and returns text, with a 1M-token context window and reasoning enabled by default.",
-        "architecture": "Modern foundation model hosted on OpenRouter with native 1000k Context support and structured output generation.",
-        "usage": "import OpenAI from \"openai\";\r\nconst openai = new OpenAI({\r\n  baseURL: \"https://openrouter.ai/api/v1\",\r\n  apiKey: process.env.OPENROUTER_API_KEY\r\n});\r\nconst response = await openai.chat.completions.create({\r\n  model: \"qwen/qwen4-max\",\r\n  messages: [{ role: \"user\", content: \"Hello!\" }]\r\n});",
-        "benchmarks": "Context Window: 1000k Context, Available across global OpenRouter inference nodes.",
-        "limitations": "Requires OpenRouter API key and token credits.",
-        "url": "https://openrouter.ai/qwen/qwen4-max",
-        "citations": [
-          {
-            "url": "https://openrouter.ai/qwen/qwen4-max",
-            "text": "Qwen: Qwen4 Max on OpenRouter"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Qwen4 Max is the flagship model in Alibaba's Qwen4 series. It accepts text, image, and video input and returns text, with a 1M-token context window and reasoning enabled by default.",
-        "submitted_by": "daily-pulse-bot"
-      },
-      {
-        "name": "speaker-diarization-community-1",
-        "org": "pyannote",
-        "type": "Model",
-        "task": "Audio",
-        "license": "CC-BY-4.0",
-        "year": 2026,
-        "size": "Open Weights",
-        "summary": "Open-weights Audio model developed by pyannote.",
-        "architecture": "pyannote automatic speech recognition architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"pyannote/speaker-diarization-community-1\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"pyannote/speaker-diarization-community-1\")",
-        "benchmarks": "Trending Score: 194, Likes: 4,449, Downloads: 4,871,288",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/pyannote/speaker-diarization-community-1",
-        "citations": [
-          {
-            "url": "https://huggingface.co/pyannote/speaker-diarization-community-1",
-            "text": "pyannote/speaker-diarization-community-1 on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights Audio model developed by pyannote.",
-        "submitted_by": "daily-pulse-bot"
-      },
-      {
-        "name": "USDCraft-10K",
-        "org": "NVIDIA",
-        "type": "Dataset",
-        "task": "Computer Vision",
-        "license": "Apache-2.0",
-        "year": 2026,
-        "size": "10K<n<100K",
-        "summary": "USDCraft-10K: Simulation-Ready Articulated 3D Assets in OpenUSD USDCraft-10K is a dataset of simulation-ready rigid and articulated 3D assets in OpenUSD,.",
-        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
-        "usage": "from datasets import load_dataset\r\n\r\ndataset = load_dataset(\"nvidia/USDCraft-10K\")",
-        "benchmarks": "Trending Score: 21, Likes: 26, Downloads: 3,674",
-        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
-        "url": "https://huggingface.co/datasets/nvidia/USDCraft-10K",
-        "citations": [
-          {
-            "url": "https://huggingface.co/datasets/nvidia/USDCraft-10K",
-            "text": "nvidia/USDCraft-10K on Hugging Face Datasets"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "USDCraft-10K: Simulation-Ready Articulated 3D Assets in OpenUSD USDCraft-10K is a dataset of simulation-ready rigid and articulated 3D assets in OpenUSD,.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T19:44:47.060Z",
+  "timestamp": "2026-12-25T02:03:41.194Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 2640,
+      "likes": 2695,
       "downloads": 38728,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -67,7 +67,7 @@
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "author": "Meta AI",
-      "likes": 1759,
+      "likes": 1801,
       "downloads": 54301,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
@@ -76,7 +76,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 4956,
+      "likes": 5018,
       "downloads": 195267,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -85,7 +85,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 11583,
+      "likes": 11626,
       "downloads": 516189,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -94,9 +94,17 @@
   ],
   "papers": [
     {
+      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "summary": "Balancing the train-to-rollout node ratio in disaggregated asynchronous reinforcement learning improves throughput and stability, and maximum weight staleness should be tuned only after this balance.",
+      "upvotes": 1,
+      "arxiv_id": "2612.39594",
+      "url": "https://huggingface.co/papers/2612.39594",
+      "githubRepo": null
+    },
+    {
       "title": "Polyphase Looped Language Models",
       "summary": "Polyphase looped language models estimate a distribution over latent states by computing multiple neighboring states in one forward pass, improving validation loss, benchmark accuracy, and reasoning performance over Parcae while training stably and generating faster.",
-      "upvotes": 4,
+      "upvotes": 11,
       "arxiv_id": "2612.39608",
       "url": "https://huggingface.co/papers/2612.39608",
       "githubRepo": "https://github.com/ndrsn0208/Polyphase-Looped-Language-Models"
@@ -104,7 +112,7 @@
     {
       "title": "Neural Cellular Automata for Combinatorial Optimization",
       "summary": "A neural cellular automaton with a shared local neural rule trained via multi-step rollouts matches or exceeds traditional and neural solvers on graph combinatorial optimization and transfers better to unseen graph families.",
-      "upvotes": 1,
+      "upvotes": 2,
       "arxiv_id": "2612.37874",
       "url": "https://huggingface.co/papers/2612.37874",
       "githubRepo": "https://github.com/Idriss-Malek/NCACO"
@@ -124,14 +132,6 @@
       "arxiv_id": "2612.28568",
       "url": "https://huggingface.co/papers/2612.28568",
       "githubRepo": null
-    },
-    {
-      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-      "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-...",
-      "upvotes": 15,
-      "arxiv_id": "2612.38888",
-      "url": "https://huggingface.co/papers/2612.38888",
-      "githubRepo": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting"
     }
   ],
   "sources": [

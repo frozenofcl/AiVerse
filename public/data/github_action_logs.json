@@ -1,5 +1,48 @@
 [
   {
+    "id": "action_1798164256966_psq0h",
+    "created_at": "2026-12-25T02:04:16.966Z",
+    "timestamp": "2026-12-25T02:04:16.966Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 1047 entries audited, 3 new asset(s) queued",
+    "details": "Ingested 3 asset(s): Kimi K3.2 Flash, Nano Banana 2 (Gemini 3.1 Flash Image Preview), MUEcontent. Checked health for 25 links (1 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 37124ms.",
+    "metadata": {
+      "totalCatalogEntries": 1047,
+      "newlyIngestedCount": 3,
+      "newlyIngested": [
+        {
+          "name": "Kimi K3.2 Flash",
+          "type": "Model",
+          "org": "Moonshot AI"
+        },
+        {
+          "name": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+          "type": "Model",
+          "org": "Google DeepMind"
+        },
+        {
+          "name": "MUEcontent",
+          "type": "Dataset",
+          "org": "MUNightmare"
+        }
+      ],
+      "brokenLinks": 1,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 37124,
+      "runId": "51706302401",
+      "runNumber": "224",
+      "sha": "9ae40f0",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1798141544241_g8yb8",
     "created_at": "2026-12-24T19:45:44.241Z",
     "timestamp": "2026-12-24T19:45:44.241Z",
@@ -3878,27 +3921,6 @@
       "sha": "bf2d06c",
       "ref": "refs/heads/main",
       "workflow": "AI Radar & Ecosystem Sync"
-    }
-  },
-  {
-    "id": "action_1795614113995_w9ptd",
-    "created_at": "2026-11-25T13:41:53.995Z",
-    "timestamp": "2026-11-25T13:41:53.995Z",
-    "workflow": "Leaderboard Sync",
-    "action": "LEADERBOARD_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "Leaderboard Sync completed: 290 benchmarked frontier models active",
-    "details": "Ingested live flight data from Artificial Analysis and OpenRouter. Compiled into src/data/leaderboardData.ts in 454ms.",
-    "metadata": {
-      "totalModels": 290,
-      "durationMs": 454,
-      "targetFile": "src/data/leaderboardData.ts",
-      "runId": "45626044830",
-      "runNumber": "12",
-      "sha": "74c1f56",
-      "ref": "refs/heads/main",
-      "workflow": "Leaderboard Sync"
     }
   }
 ]

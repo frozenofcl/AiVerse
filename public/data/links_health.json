@@ -1,7 +1,13 @@
 {
-  "timestamp": "2026-12-24T19:44:47.338Z",
+  "timestamp": "2026-12-25T02:03:41.378Z",
   "checked": 25,
-  "healthy": 25,
-  "broken": 0,
-  "issues": []
+  "healthy": 24,
+  "broken": 1,
+  "issues": [
+    {
+      "name": "Meta AI",
+      "url": "https://www.meta.ai",
+      "status": 403
+    }
+  ]
 }
