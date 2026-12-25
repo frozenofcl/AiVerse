@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-25)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Ling 3.3 Flash** (`Model`), **Qwen3.5 Plus 2026-02-15** (`Model`), **soccertrack-v2** (`Dataset`) |
+| 📥 **Queued for Review** | **Tencent Hy4** (`Model`), **Nova 2 Lite** (`Model`) |
 | 🌟 **Tool of the Day** | **OpenMontage** (OpenMontage) — [Explore](https://openmontage.video/) |
 | 🗄️ **Catalog Entries** | **1047** AI assets tracked (378 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
 | 📜 **Top Daily Paper** | [Knowledge Distillation as Conditional Generation...](https://huggingface.co/papers/2507.14503) |
 | 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Fri, 25 Dec 2026 18:13:07 GMT` |
+| 🕒 **Last Synchronized** | `Fri, 25 Dec 2026 23:16:53 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

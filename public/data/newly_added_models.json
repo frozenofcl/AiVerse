@@ -4,6 +4,66 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "Tencent Hy4",
+        "type": "Model",
+        "summary": "Frontier Research model by Tencent benchmarked on Artificial Analysis with an Intelligence Index of 32.2 and a verified 1049k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Tencent",
+        "size": "1049k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Tencent, featuring native 1049k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/tencent-hy4",
+        "benchmarks": "Context Window: 1049k Context, Intelligence Index: 32.2, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/tencent-hy4",
+        "citations": [
+          {
+            "text": "Tencent Hy4 on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/tencent-hy4"
+          },
+          {
+            "text": "Tencent Hy4 Inference Providers",
+            "url": "https://artificialanalysis.ai/models/tencent-hy4/providers"
+          }
+        ],
+        "description": "Frontier Research model by Tencent benchmarked on Artificial Analysis with an Intelligence Index of 32.2 and a verified 1049k Context window."
+      },
+      {
+        "name": "Nova 2 Lite",
+        "type": "Model",
+        "summary": "Nova 2 Lite is a fast, cost-effective reasoning model for everyday workloads that can process text, images, and videos to generate text.",
+        "task": "Multimodal",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "Amazon Web Services",
+        "size": "1000k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1000k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"amazon/nova-2-lite-v1\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1000k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/amazon/nova-2-lite-v1",
+        "citations": [
+          {
+            "text": "Nova 2 Lite on OpenRouter",
+            "url": "https://openrouter.ai/amazon/nova-2-lite-v1"
+          }
+        ],
+        "description": "Nova 2 Lite is a fast, cost-effective reasoning model for everyday workloads that can process text, images, and videos to generate text."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "Ling 3.3 Flash",
         "type": "Model",
         "summary": "Frontier Research model by InclusionAI benchmarked on Artificial Analysis with an Intelligence Index of 41.1 and a verified 1049k Context window.",
@@ -22512,91 +22572,6 @@
         "popular": false,
         "approved": true,
         "description": "🇰🇷 Ko-Online-Mind2Web A live Korean web-agent benchmark, built manually by native Korean annotators. 312 tasks · 104 websites · ️ ~480 annotator-hours · L.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-17",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "Gemma 3 270M",
-        "org": "Google DeepMind",
-        "type": "Model",
-        "task": "NLP",
-        "license": "Open Weights",
-        "year": 2026,
-        "size": "32k Context · Open Model",
-        "summary": "Frontier NLP model by Google benchmarked on Artificial Analysis and a verified 32k Context window.",
-        "architecture": "Open-weights frontier neural architecture developed by Google, featuring native 32k Context token window support and optimized reasoning chains.",
-        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/gemma-3-270m",
-        "benchmarks": "Context Window: 32k Context, Benchmarked on Artificial Analysis Leaderboard",
-        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
-        "url": "https://artificialanalysis.ai/models/gemma-3-270m",
-        "citations": [
-          {
-            "url": "https://artificialanalysis.ai/models/gemma-3-270m",
-            "text": "Gemma 3 270M on Artificial Analysis Benchmark"
-          },
-          {
-            "url": "https://artificialanalysis.ai/models/gemma-3-270m/providers",
-            "text": "Gemma 3 270M Inference Providers"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Frontier NLP model by Google benchmarked on Artificial Analysis and a verified 32k Context window.",
-        "submitted_by": "daily-pulse-bot"
-      },
-      {
-        "name": "LongCat-Video-Avatar-1.6",
-        "org": "Meituan (LongCat)",
-        "type": "Model",
-        "task": "Video Generation",
-        "license": "MIT",
-        "year": 2026,
-        "size": "Open Weights",
-        "summary": "Expressive talking-head and full-body video avatar synthesis model developed by Meituan (LongCat).",
-        "architecture": "meituan-longcat transformer architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"meituan-longcat/LongCat-Video-Avatar-1.6\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"meituan-longcat/LongCat-Video-Avatar-1.6\")",
-        "benchmarks": "Trending Score: 125, Likes: 169, Downloads: 489",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6",
-        "citations": [
-          {
-            "url": "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6",
-            "text": "meituan-longcat/LongCat-Video-Avatar-1.6 on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Expressive talking-head and full-body video avatar synthesis model developed by Meituan (LongCat).",
-        "submitted_by": "daily-pulse-bot"
-      },
-      {
-        "name": "EVIDENT",
-        "org": "KORMo-VL",
-        "type": "Dataset",
-        "task": "NLP",
-        "license": "Open Data",
-        "year": 2026,
-        "size": "n<1K",
-        "summary": "EVIDENT: Task Metadata for Evidence-Grounded GUI Evaluation This release contains 220 GUI/web agent task records for evidence-grounded trajectory evaluation: 150 Kore.",
-        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
-        "usage": "from datasets import load_dataset\r\n\r\ndataset = load_dataset(\"KORMo-VL/EVIDENT\")",
-        "benchmarks": "Trending Score: 22, Likes: 23, Downloads: 110",
-        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
-        "url": "https://huggingface.co/datasets/KORMo-VL/EVIDENT",
-        "citations": [
-          {
-            "url": "https://huggingface.co/datasets/KORMo-VL/EVIDENT",
-            "text": "KORMo-VL/EVIDENT on Hugging Face Datasets"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "EVIDENT: Task Metadata for Evidence-Grounded GUI Evaluation This release contains 220 GUI/web agent task records for evidence-grounded trajectory evaluation: 150 Kore.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

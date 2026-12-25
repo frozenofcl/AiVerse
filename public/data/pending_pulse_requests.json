@@ -1,5 +1,61 @@
 [
   {
+    "name": "Nova 2 Lite",
+    "type": "Model",
+    "summary": "Nova 2 Lite is a fast, cost-effective reasoning model for everyday workloads that can process text, images, and videos to generate text.",
+    "task": "Multimodal",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Amazon Web Services",
+    "size": "1000k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1000k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"amazon/nova-2-lite-v1\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1000k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/amazon/nova-2-lite-v1",
+    "citations": [
+      {
+        "text": "Nova 2 Lite on OpenRouter",
+        "url": "https://openrouter.ai/amazon/nova-2-lite-v1"
+      }
+    ],
+    "description": "Nova 2 Lite is a fast, cost-effective reasoning model for everyday workloads that can process text, images, and videos to generate text.",
+    "created_at": "2026-12-25T23:15:58.924Z"
+  },
+  {
+    "name": "Tencent Hy4",
+    "type": "Model",
+    "summary": "Frontier Research model by Tencent benchmarked on Artificial Analysis with an Intelligence Index of 32.2 and a verified 1049k Context window.",
+    "task": "Research",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "Tencent",
+    "size": "1049k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by Tencent, featuring native 1049k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/tencent-hy4",
+    "benchmarks": "Context Window: 1049k Context, Intelligence Index: 32.2, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/tencent-hy4",
+    "citations": [
+      {
+        "text": "Tencent Hy4 on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/tencent-hy4"
+      },
+      {
+        "text": "Tencent Hy4 Inference Providers",
+        "url": "https://artificialanalysis.ai/models/tencent-hy4/providers"
+      }
+    ],
+    "description": "Frontier Research model by Tencent benchmarked on Artificial Analysis with an Intelligence Index of 32.2 and a verified 1049k Context window.",
+    "created_at": "2026-12-25T23:15:58.924Z"
+  },
+  {
     "name": "soccertrack-v2",
     "type": "Dataset",
     "summary": "SoccerTrack v2 Ten university-level soccer matches (934 minutes) recorded by fixed panoramic camera systems whose field of view spans the entire pitch, released together with frame-level game state annotations and player-linked ball action events on the same footage. Contents Folder Contents videos/ 20 panoramic half-match videos (two 45-minute periods per match) gsr/ Game state annotations: one JSON per half (pitch coordinates, jersey numbers and… See the full description on the dataset page:.",

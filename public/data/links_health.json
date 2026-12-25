@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-25T18:12:31.936Z",
+  "timestamp": "2026-12-25T23:15:59.137Z",
   "checked": 25,
   "healthy": 24,
   "broken": 1,
   "issues": [
     {
-      "name": "DeepSeek Chat",
-      "url": "https://chat.deepseek.com",
-      "status": 403
+      "name": "GPT-3",
+      "url": "https://openai.com/research/language-models-are-few-shot-learners",
+      "status": 404
     }
   ]
 }
