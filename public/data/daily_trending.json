@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T04:10:05.235Z",
+  "timestamp": "2026-12-26T11:24:06.039Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "author": "Meta AI",
-      "likes": 1938,
+      "likes": 1963,
       "downloads": 64525,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
@@ -67,7 +67,7 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 2783,
+      "likes": 2798,
       "downloads": 47052,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -76,19 +76,19 @@
     {
       "id": "zai-org/GLM-5.4",
       "author": "Zhipu AI (THUDM)",
-      "likes": 863,
+      "likes": 885,
       "downloads": 9103,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "source": "Hugging Face"
     },
     {
-      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "author": "NVIDIA",
-      "likes": 1094,
-      "downloads": 18818,
-      "pipeline_tag": "text-generation",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "author": "DeepSeek AI",
+      "likes": 5135,
+      "downloads": 210061,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face"
     }
   ],
@@ -120,7 +120,7 @@
     {
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
-      "upvotes": 102,
+      "upvotes": 176,
       "arxiv_id": "2612.41450",
       "url": "https://huggingface.co/papers/2612.41450",
       "githubRepo": "https://github.com/AgentExams/RSIBench"

@@ -1,18 +1,13 @@
 {
-  "timestamp": "2026-12-26T04:10:05.536Z",
+  "timestamp": "2026-12-26T11:24:06.308Z",
   "checked": 25,
-  "healthy": 23,
-  "broken": 2,
+  "healthy": 24,
+  "broken": 1,
   "issues": [
     {
-      "name": "Quizlet AI",
-      "url": "https://quizlet.com/features/quizlet-ai",
-      "status": 403
-    },
-    {
-      "name": "LMSYS Chatbot Arena Conversations",
-      "url": "https://chat.lmsys.org",
-      "status": "Network Error"
+      "name": "ERNIE Bot",
+      "url": "https://yiyan.baidu.com",
+      "status": 404
     }
   ]
 }

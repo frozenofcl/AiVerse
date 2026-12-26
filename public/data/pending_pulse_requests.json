@@ -1,5 +1,83 @@
 [
   {
+    "name": "CyberSecurity-100B",
+    "type": "Dataset",
+    "summary": "CyberSecurity-100B A large-scale, quality-filtered cybersecurity corpus extracted from Nemotron-CC-v2, Ultra-FineWeb, Fineweb-Edu-Chinese-V2.1, StarCoderData, and curated seed sources, designed for continual pre-training (CPT) of large language models on cybersecurity domain knowledge. Contains ~4.6B English text tokens, ~5.5B Chinese text tokens, ~4.7B code tokens, and ~0.84B seed tokens for a total of ~15.5B tokens across quality-tiered, code-aware, and language-specific… See the full description on the dataset page:.",
+    "task": "AI Coding",
+    "license": "Apache-2.0",
+    "year": 2026,
+    "org": "WhitzardAgent",
+    "size": "10M<n<100M",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"WhitzardAgent/CyberSecurity-100B\")",
+    "benchmarks": "Hugging Face Likes: 301, Downloads: 7,204",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-100B",
+    "citations": [
+      {
+        "text": "WhitzardAgent/CyberSecurity-100B on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-100B"
+      }
+    ],
+    "description": "CyberSecurity-100B A large-scale, quality-filtered cybersecurity corpus extracted from Nemotron-CC-v2, Ultra-FineWeb, Fineweb-Edu-Chinese-V2.1, StarCoderData, and curated seed sources, designed for continual pre-training (CPT) of large language models on cybersecurity domain knowledge. Contains ~4.6B English text tokens, ~5.5B Chinese text tokens, ~4.7B code tokens, and ~0.84B seed tokens for a total of ~15.5B tokens across quality-tiered, code-aware, and language-specific… See the full description on the dataset page:.",
+    "created_at": "2026-12-26T11:24:05.965Z"
+  },
+  {
+    "name": "ZONOS3-Small",
+    "type": "Model",
+    "summary": "Open-weights NLP model developed by Zyphra.",
+    "task": "NLP",
+    "license": "Apache-2.0",
+    "year": 2026,
+    "org": "Zyphra",
+    "size": "Open Weights",
+    "architecture": "Zyphra any to any architecture with open weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"Zyphra/ZONOS3-Small\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"Zyphra/ZONOS3-Small\")",
+    "benchmarks": "Hugging Face Likes: 207, Downloads: 50,293",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+    "citations": [
+      {
+        "text": "Zyphra/ZONOS3-Small on Hugging Face",
+        "url": "https://huggingface.co/Zyphra/ZONOS3-Small"
+      }
+    ],
+    "description": "Open-weights NLP model developed by Zyphra.",
+    "created_at": "2026-12-26T11:24:05.965Z"
+  },
+  {
+    "name": "Qwen2.5 VL 72B Instruct",
+    "type": "Model",
+    "summary": "Qwen2.5-VL is proficient in recognizing common objects such as flowers, birds, fish, and insects. It is also highly capable of analyzing texts, charts, icons, graphics, and layouts within images.",
+    "task": "Multimodal",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Alibaba (Qwen)",
+    "size": "128k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 128k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"qwen/qwen2.5-vl-72b-instruct\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 128k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/qwen/qwen2.5-vl-72b-instruct",
+    "citations": [
+      {
+        "text": "Qwen2.5 VL 72B Instruct on OpenRouter",
+        "url": "https://openrouter.ai/qwen/qwen2.5-vl-72b-instruct"
+      }
+    ],
+    "description": "Qwen2.5-VL is proficient in recognizing common objects such as flowers, birds, fish, and insects. It is also highly capable of analyzing texts, charts, icons, graphics, and layouts within images.",
+    "created_at": "2026-12-26T11:24:05.965Z"
+  },
+  {
     "name": "Nano Banana Pro (Gemini 3 Pro Image Preview)",
     "type": "Model",
     "summary": "Nano Banana Pro is Google’s most advanced image-generation and editing model, built on Gemini 3 Pro.",
