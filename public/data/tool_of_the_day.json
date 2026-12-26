@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "tool": {
-    "name": "OpenMontage",
-    "org": "OpenMontage",
+    "name": "SiYuan",
+    "org": "B3log",
     "type": "Platform",
-    "task": "Video Generation",
+    "task": "Productivity",
     "license": "AGPL-3.0",
-    "year": 2026,
-    "size": "Agentic Video Studio",
-    "summary": "Open-source agentic video production platform enabling AI agents to script, generate, assemble, and edit full multi-track videos.",
-    "architecture": "Timeline-driven video composition engine controlled by AI agents and generative media tools.",
-    "usage": "git clone https://github.com/OpenMontageInc/OpenMontage",
-    "benchmarks": "GitHub Stars: 89,679, Forks: 12,290",
-    "limitations": "Video generation steps rely on external media model APIs or local GPUs.",
-    "url": "https://openmontage.video/",
+    "year": 2020,
+    "size": "Local Knowledge App",
+    "summary": "Privacy-first, self-hosted personal knowledge workspace combining block-based note-taking, bidirectional graphs, and AI agent integration.",
+    "architecture": "Local-first Markdown/JSON block database with cross-platform desktop/mobile clients and AI plugins.",
+    "usage": "Download from https://b3log.org/siyuan or run Docker server",
+    "benchmarks": "GitHub Stars: 47,748, Forks: 3,169",
+    "limitations": "End-to-end cloud sync features require S3 or SiYuan sync account.",
+    "url": "https://b3log.org/siyuan",
     "popular": true,
     "citations": [
       {
-        "text": "OpenMontage Official Site",
-        "url": "https://openmontage.video/"
+        "text": "SiYuan Official Site",
+        "url": "https://b3log.org/siyuan"
       },
       {
-        "text": "OpenMontageInc/OpenMontage on GitHub",
-        "url": "https://github.com/OpenMontageInc/OpenMontage"
+        "text": "siyuan-note/siyuan on GitHub",
+        "url": "https://github.com/siyuan-note/siyuan"
       }
     ],
     "approved": true,
-    "description": "Open-source agentic video production platform enabling AI agents to script, generate, assemble, and edit full multi-track videos."
+    "description": "Privacy-first, self-hosted personal knowledge workspace combining block-based note-taking, bidirectional graphs, and AI agent integration."
   }
 }

@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-25)
+### ⚡ AiVerse AI Radar (2026-12-26)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Tencent Hy4** (`Model`), **Nova 2 Lite** (`Model`) |
-| 🌟 **Tool of the Day** | **OpenMontage** (OpenMontage) — [Explore](https://openmontage.video/) |
+| 📥 **Queued for Review** | **Nano Banana Pro (Gemini 3 Pro Image Preview)** (`Model`) |
+| 🌟 **Tool of the Day** | **SiYuan** (B3log) — [Explore](https://b3log.org/siyuan) |
 | 🗄️ **Catalog Entries** | **1047** AI assets tracked (378 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Knowledge Distillation as Conditional Generation...](https://huggingface.co/papers/2507.14503) |
-| 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Fri, 25 Dec 2026 23:16:53 GMT` |
+| 📜 **Top Daily Paper** | [PhysBarrier-WM: Division-Free Polytope Control Bar...](https://huggingface.co/papers/2612.41052) |
+| 🛡️ **Catalog Links Checked** | **23/25** operational |
+| 🕒 **Last Synchronized** | `Sat, 26 Dec 2026 04:11:03 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

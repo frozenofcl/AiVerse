@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T23:15:58.975Z",
+  "timestamp": "2026-12-26T04:10:05.235Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "author": "Meta AI",
-      "likes": 1921,
+      "likes": 1938,
       "downloads": 64525,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
@@ -67,32 +67,40 @@
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "author": "Mistral AI",
-      "likes": 2774,
+      "likes": 2783,
       "downloads": 47052,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face"
     },
     {
-      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "author": "NVIDIA",
-      "likes": 1090,
-      "downloads": 18818,
-      "pipeline_tag": "text-generation",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "source": "Hugging Face"
-    },
-    {
       "id": "zai-org/GLM-5.4",
       "author": "Zhipu AI (THUDM)",
-      "likes": 855,
+      "likes": 863,
       "downloads": 9103,
       "pipeline_tag": "text-generation",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "source": "Hugging Face"
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "author": "NVIDIA",
+      "likes": 1094,
+      "downloads": 18818,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source": "Hugging Face"
     }
   ],
   "papers": [
+    {
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to halluci...",
+      "upvotes": 0,
+      "arxiv_id": "2612.41052",
+      "url": "https://huggingface.co/papers/2612.41052",
+      "githubRepo": null
+    },
     {
       "title": "Knowledge Distillation as Conditional Generation",
       "summary": "CondKD reformulates knowledge distillation as conditional generation of teacher representations from student representations, using Split Tokenization and Distribution Contraction to enable stable unsupervised and supervised training, improving accuracy and efficiency.",
@@ -112,7 +120,7 @@
     {
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
-      "upvotes": 100,
+      "upvotes": 102,
       "arxiv_id": "2612.41450",
       "url": "https://huggingface.co/papers/2612.41450",
       "githubRepo": "https://github.com/AgentExams/RSIBench"
@@ -120,17 +128,9 @@
     {
       "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
       "summary": "Language models change behavior in response to contextual cues but cannot accurately self-report these shifts, and chain-of-thought reasoning can obscure rather than reveal them, so reliable auditing requires behavioral counterfactuals and mechanistic inspection.",
-      "upvotes": 1,
+      "upvotes": 2,
       "arxiv_id": "2612.34295",
       "url": "https://huggingface.co/papers/2612.34295",
-      "githubRepo": null
-    },
-    {
-      "title": "Language Models as Observers of Their Own Bias",
-      "summary": "Language models lack privileged introspective access to their stereotype bias, instead simulating a shared assistant persona, so bias self-reports should be validated against external observers and behavioral tests.",
-      "upvotes": 2,
-      "arxiv_id": "2612.34280",
-      "url": "https://huggingface.co/papers/2612.34280",
       "githubRepo": null
     }
   ],
