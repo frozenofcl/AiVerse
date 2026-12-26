@@ -1,5 +1,31 @@
 [
   {
+    "name": "Nova Micro 1.0",
+    "type": "Model",
+    "summary": "Amazon Nova Micro 1.0 is a text-only model that delivers the lowest latency responses in the Amazon Nova family of models at a very low cost.",
+    "task": "NLP",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Amazon Web Services",
+    "size": "128k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 128k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"amazon/nova-micro-v1\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 128k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/amazon/nova-micro-v1",
+    "citations": [
+      {
+        "text": "Nova Micro 1.0 on OpenRouter",
+        "url": "https://openrouter.ai/amazon/nova-micro-v1"
+      }
+    ],
+    "description": "Amazon Nova Micro 1.0 is a text-only model that delivers the lowest latency responses in the Amazon Nova family of models at a very low cost.",
+    "created_at": "2026-12-26T22:35:00.079Z"
+  },
+  {
     "name": "daughter-eim1",
     "type": "Model",
     "summary": "Open-weights NLP model developed by Sauers.",

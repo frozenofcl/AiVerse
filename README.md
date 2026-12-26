@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-26)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Llama 3.3 70B Instruct** (`Model`), **daughter-eim1** (`Model`) |
+| 📥 **Queued for Review** | **Nova Micro 1.0** (`Model`) |
 | 🌟 **Tool of the Day** | **SiYuan** (B3log) — [Explore](https://b3log.org/siyuan) |
 | 🗄️ **Catalog Entries** | **1047** AI assets tracked (378 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
 | 📜 **Top Daily Paper** | [PhysBarrier-WM: Division-Free Polytope Control Bar...](https://huggingface.co/papers/2612.41052) |
-| 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Sat, 26 Dec 2026 17:14:44 GMT` |
+| 🛡️ **Catalog Links Checked** | **22/25** operational |
+| 🕒 **Last Synchronized** | `Sat, 26 Dec 2026 22:35:40 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

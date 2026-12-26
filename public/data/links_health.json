@@ -1,13 +1,23 @@
 {
-  "timestamp": "2026-12-26T17:13:43.761Z",
+  "timestamp": "2026-12-26T22:35:00.332Z",
   "checked": 25,
-  "healthy": 24,
-  "broken": 1,
+  "healthy": 22,
+  "broken": 3,
   "issues": [
     {
-      "name": "ERNIE Bot",
-      "url": "https://yiyan.baidu.com",
-      "status": "Timeout"
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai",
+      "status": 403
+    },
+    {
+      "name": "Pi",
+      "url": "https://pi.ai",
+      "status": 403
+    },
+    {
+      "name": "Phind",
+      "url": "https://www.phind.com",
+      "status": 403
     }
   ]
 }
