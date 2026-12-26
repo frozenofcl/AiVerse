@@ -8545,6 +8545,34 @@ export const entries: Entry[] = [
     "description": "Open-weights NLP model developed by XHToken."
   },
   {
+    "name": "SpokesX",
+    "org": "SpokesX",
+    "type": "AI",
+    "task": "Video Generation",
+    "license": "Proprietary",
+    "year": 2026,
+    "size": "N/A",
+    "summary": "AI spokesperson video creation and marketing workspace with brand workspaces, reusable AI actors, dual-mode video generation, pre-publish review, and 9 free browser planning tools.",
+    "architecture": "Web application combining brand-scoped asset workspaces, talking spokesperson and prompt-driven B-roll video synthesis, pre-publish review gates, and client-side WebVTT/SRT planning utilities.",
+    "usage": "Use the 9 free browser video planning tools at spokesx.com/tools without an account, or create a workspace to generate and review spokesperson and B-roll marketing videos.",
+    "benchmarks": "N/A",
+    "limitations": "AI video rendering requires a paid workspace subscription ($49/mo monthly or $35/mo billed annually); no public REST API or native social auto-posting yet.",
+    "url": "https://www.spokesx.com",
+    "citations": [
+      {
+        "text": "SpokesX official site",
+        "url": "https://www.spokesx.com"
+      },
+      {
+        "text": "SpokesX machine-readable product specification (llms.txt)",
+        "url": "https://www.spokesx.com/llms.txt"
+      }
+    ],
+    "popular": false,
+    "approved": true,
+    "description": "AI spokesperson video creation and marketing workspace with brand workspaces, reusable AI actors, dual-mode video generation, pre-publish review, and 9 free browser planning tools."
+  },
+  {
     "name": "SQuAD 2.0",
     "org": "Stanford AI",
     "type": "Dataset",
